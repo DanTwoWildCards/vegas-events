@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:06:42+00:00",
+ "generated": "2026-12-08T22:14:32+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -38,6 +38,16 @@
    "source": "vegas4locals",
    "ok": true,
    "count": 461
+  },
+  {
+   "source": "lees-family-forum",
+   "ok": false,
+   "error": "robots.txt disallows https://leesfamilyforum.com/events-filter/"
+  },
+  {
+   "source": "circa",
+   "ok": false,
+   "error": "robots.txt disallows https://www.circalasvegas.com/upcoming-events/"
   }
  ],
  "events": [
@@ -21872,10 +21882,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2026-12-20-7-pm/concert/18533640"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2026-12-20-7-pm/concert/18533640"
     }
    ],
    "id": "16f6baccdd92",
@@ -22651,6 +22657,26 @@
     }
    ],
    "id": "cc69a222998f",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
+   "start": "2026-12-20T19:00:00-08:00",
+   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2026-12-20-7-pm/17996221",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2026-12-20-7-pm/17996221"
+    }
+   ],
+   "id": "57ac9d2f1503",
    "date": "2026-12-20"
   },
   {
@@ -77622,7 +77648,7 @@
    "start": "2027-02-04T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Concerts",
@@ -77631,11 +77657,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
     }
    ],
    "id": "1cd9f5159cdf",
@@ -80396,29 +80422,13 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-02-06-7-pm/18159604"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-02-06-7-pm/18159604"
     }
    ],
    "id": "32426abb9f31",
-   "date": "2027-02-06"
-  },
-  {
-   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
-   "start": "2027-02-06T19:00:00-08:00",
-   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-06-7-pm/17996226",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-06-7-pm/17996226"
-    }
-   ],
-   "id": "71ee27f7464d",
    "date": "2027-02-06"
   },
   {
@@ -106564,6 +106574,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-28-7-pm/18362302"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-28-7-pm/18362302"
     }
    ],
    "id": "7dda084169bf",
@@ -106627,26 +106641,6 @@
     }
    ],
    "id": "5508776ca63f",
-   "date": "2027-02-28"
-  },
-  {
-   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
-   "start": "2027-02-28T19:00:00-08:00",
-   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-28-7-pm/18518740",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-28-7-pm/18518740"
-    }
-   ],
-   "id": "2fdf4abe1e12",
    "date": "2027-02-28"
   },
   {
@@ -112962,6 +112956,26 @@
    "date": "2027-03-06"
   },
   {
+   "title": "All Shook Up - Las Vegas",
+   "start": "2027-03-06T18:00:00-08:00",
+   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-06-6-pm/18306278",
+   "address": "375 East Harmon Avenue",
+   "postal_code": "89169",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-06-6-pm/18306278"
+    }
+   ],
+   "id": "31d6bf340000",
+   "date": "2027-03-06"
+  },
+  {
    "title": "Coachella Valley Firebirds at Henderson Silver Knights",
    "start": "2027-03-06T18:00:00-08:00",
    "venue": "Lee's Family Forum",
@@ -112993,10 +113007,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/donny-osmond-tickets/las-vegas-nevada-donny-pre-show-vip-lounge-2027-03-06-6-pm/concert/18537453"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/donny-osmond-tickets/las-vegas-nevada-donny-pre-show-vip-lounge-2027-03-06-6-pm/concert/18537453"
