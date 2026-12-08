@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:14:32+00:00",
+ "generated": "2026-12-08T22:16:08+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -41,13 +41,13 @@
   },
   {
    "source": "lees-family-forum",
-   "ok": false,
-   "error": "robots.txt disallows https://leesfamilyforum.com/events-filter/"
+   "ok": true,
+   "count": 24
   },
   {
    "source": "circa",
-   "ok": false,
-   "error": "robots.txt disallows https://www.circalasvegas.com/upcoming-events/"
+   "ok": true,
+   "count": 6
   }
  ],
  "events": [
@@ -2313,6 +2313,26 @@
     }
    ],
    "id": "3e1a8fcf3394",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Silver Knights vs Condors",
+   "start": "2026-12-09T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "5a3b16838817",
    "date": "2026-12-09"
   },
   {
@@ -8572,6 +8592,26 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Jack Jones Classic",
+   "start": "2026-12-12T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Other",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "28f9f8c14e63",
+   "date": "2026-12-12"
+  },
+  {
    "title": "LA Comedy Club",
    "start": "2026-12-12T18:00:00-08:00",
    "venue": "LA Comedy Club",
@@ -9052,26 +9092,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Motown Extreme",
-   "start": "2026-12-12T19:00:00-08:00",
-   "venue": "Motown Extreme Theater",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2026-12-12-7-pm/concert/18362601",
-   "address": "9175 S Las Vegas Blvd suite 120",
-   "postal_code": "89123",
-   "category": "Concerts",
-   "price": "",
-   "area": "Southwest",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2026-12-12-7-pm/concert/18362601"
-    }
-   ],
-   "id": "be17d223b5a9",
-   "date": "2026-12-12"
-  },
-  {
    "title": "Piff The Magic Dragon - Las Vegas",
    "start": "2026-12-12T19:00:00-08:00",
    "venue": "Flamingo Showroom at Flamingo Las Vegas",
@@ -9083,6 +9103,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2026-12-12-7-pm/18069547"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2026-12-12-7-pm/18069547"
@@ -11152,6 +11176,26 @@
    "date": "2026-12-13"
   },
   {
+   "title": "Jack Jones Classic",
+   "start": "2026-12-13T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Other",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "fde0eff82b5c",
+   "date": "2026-12-13"
+  },
+  {
    "title": "LA Comedy Club",
    "start": "2026-12-13T18:00:00-08:00",
    "venue": "LA Comedy Club",
@@ -12353,6 +12397,26 @@
     }
    ],
    "id": "4569fbdf0e64",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Jack Jones Classic",
+   "start": "2026-12-14T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Other",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "319817fadecd",
    "date": "2026-12-14"
   },
   {
@@ -17668,6 +17732,26 @@
    "date": "2026-12-18"
   },
   {
+   "title": "The Great Onesie Bar Crawl",
+   "start": "2026-12-18T15:00:00-08:00",
+   "venue": "Circa / Downtown",
+   "source": "circa",
+   "url": "https://greatonesie.org/",
+   "address": "8 Fremont St",
+   "postal_code": "89101",
+   "category": "Festivals & Seasonal",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "circa",
+     "url": "https://greatonesie.org/"
+    }
+   ],
+   "id": "f66ad138d55b",
+   "date": "2026-12-18"
+  },
+  {
    "title": "Paranormal Mind Reading Magic - Las Vegas",
    "start": "2026-12-18T16:00:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -18249,6 +18333,26 @@
     }
    ],
    "id": "50aa2ce39110",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Desert Dogs vs Knighthawks",
+   "start": "2026-12-18T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "2f0124211b2f",
    "date": "2026-12-18"
   },
   {
@@ -19065,6 +19169,26 @@
     }
    ],
    "id": "3d752ec50800",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Ugly Sweater Party",
+   "start": "2026-12-18T20:00:00-08:00",
+   "venue": "Circa / Downtown",
+   "source": "circa",
+   "url": "https://www.circalasvegas.com/drink-dine/legacy-club/ugly-sweater-party/",
+   "address": "8 Fremont St",
+   "postal_code": "89101",
+   "category": "Festivals & Seasonal",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "circa",
+     "url": "https://www.circalasvegas.com/drink-dine/legacy-club/ugly-sweater-party/"
+    }
+   ],
+   "id": "d178409693dc",
    "date": "2026-12-18"
   },
   {
@@ -20129,6 +20253,26 @@
     }
    ],
    "id": "99b0afc9bf58",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Silver Knights vs Reign",
+   "start": "2026-12-19T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "e262c0f6ab30",
    "date": "2026-12-19"
   },
   {
@@ -22045,6 +22189,26 @@
     }
    ],
    "id": "8d94f328de31",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Silver Knights vs Reign",
+   "start": "2026-12-20T17:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "8961a155aa6c",
    "date": "2026-12-20"
   },
   {
@@ -27570,6 +27734,26 @@
    ],
    "id": "d38835d9cd77",
    "date": "2026-12-23"
+  },
+  {
+   "title": "MATZOBALL",
+   "start": "2026-12-24T00:00:00-08:00",
+   "venue": "Circa / Downtown",
+   "source": "circa",
+   "url": "https://www.circalasvegas.com/drink-dine/legacy-club/matzoball/",
+   "address": "8 Fremont St",
+   "postal_code": "89101",
+   "category": "Other",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "circa",
+     "url": "https://www.circalasvegas.com/drink-dine/legacy-club/matzoball/"
+    }
+   ],
+   "id": "33b81adc142d",
+   "date": "2026-12-24"
   },
   {
    "title": "Ultimate Music Experience",
@@ -38536,6 +38720,26 @@
    "date": "2026-12-30"
   },
   {
+   "title": "Countdown In the Clouds",
+   "start": "2026-12-31T00:00:00-08:00",
+   "venue": "Circa / Downtown",
+   "source": "circa",
+   "url": "https://www.circalasvegas.com/legacy-club-nye/",
+   "address": "8 Fremont St",
+   "postal_code": "89101",
+   "category": "Nightlife",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "circa",
+     "url": "https://www.circalasvegas.com/legacy-club-nye/"
+    }
+   ],
+   "id": "d76b392b0997",
+   "date": "2026-12-31"
+  },
+  {
    "title": "Ultimate Music Experience",
    "start": "2026-12-31T03:30:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -46108,6 +46312,26 @@
    "date": "2027-01-06"
   },
   {
+   "title": "Silver Knights vs Reign",
+   "start": "2027-01-06T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "e26e8b744226",
+   "date": "2027-01-06"
+  },
+  {
    "title": "V - The Ultimate Variety Show - Las Vegas",
    "start": "2027-01-06T19:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -46925,6 +47149,26 @@
     }
    ],
    "id": "aba72e78773a",
+   "date": "2027-01-07"
+  },
+  {
+   "title": "Thrill vs Supernovas",
+   "start": "2027-01-07T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "d89ba9cda3b3",
    "date": "2027-01-07"
   },
   {
@@ -49032,6 +49276,26 @@
    "date": "2027-01-09"
   },
   {
+   "title": "Desert Dogs vs Firewolves",
+   "start": "2027-01-09T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "fbf544a187f0",
+   "date": "2027-01-09"
+  },
+  {
    "title": "Donny Edwards",
    "start": "2027-01-09T19:00:00-08:00",
    "venue": "South Point Hotel Casino",
@@ -50033,6 +50297,14 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-01-10-8-pm/18957924"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-01-10-8-pm/18957924"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-01-10-10-pm/18958055"
     }
    ],
@@ -50057,6 +50329,26 @@
     }
    ],
    "id": "289d0f12f3f5",
+   "date": "2027-01-10"
+  },
+  {
+   "title": "Thrill vs Forge",
+   "start": "2027-01-10T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "e23f2b443846",
    "date": "2027-01-10"
   },
   {
@@ -50393,30 +50685,6 @@
     }
    ],
    "id": "22049aac3992",
-   "date": "2027-01-10"
-  },
-  {
-   "title": "Mind2Mind - Las Vegas",
-   "start": "2027-01-10T20:00:00-08:00",
-   "venue": "Azul Lounge at Fontainebleau Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-10-8-pm/18599870",
-   "address": "111 N. Seventh St",
-   "postal_code": "89101",
-   "category": "Shows",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-10-8-pm/18599870"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-10-8-pm/18599870"
-    }
-   ],
-   "id": "4410f4a7f2ed",
    "date": "2027-01-10"
   },
   {
@@ -54032,7 +54300,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Concerts",
@@ -54041,11 +54309,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     }
    ],
    "id": "e812ef098014",
@@ -55373,6 +55641,26 @@
     }
    ],
    "id": "2ec7ff0f45c4",
+   "date": "2027-01-16"
+  },
+  {
+   "title": "Spirit of the West Championship",
+   "start": "2027-01-16T11:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Other",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "43ec2c20e12d",
    "date": "2027-01-16"
   },
   {
@@ -62680,6 +62968,30 @@
    "date": "2027-01-22"
   },
   {
+   "title": "Mat Franco - Las Vegas",
+   "start": "2027-01-22T19:00:00-08:00",
+   "venue": "The LINQ",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-01-22-7-pm/18362390",
+   "address": "3535 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-01-22-7-pm/18362390"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-01-22-7-pm/18362390"
+    }
+   ],
+   "id": "6a671fbe1350",
+   "date": "2027-01-22"
+  },
+  {
    "title": "Queen Selena - A Tribute to Selena",
    "start": "2027-01-22T19:00:00-08:00",
    "venue": "Pegasus Showroom - Alexis Park All Suite Resort",
@@ -62697,34 +63009,6 @@
     }
    ],
    "id": "90809b961bf9",
-   "date": "2027-01-22"
-  },
-  {
-   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
-   "start": "2027-01-22T19:00:00-08:00",
-   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-22-7-pm/18518695",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-22-7-pm/18518695"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-22-7-pm/18518695"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-22-9-30-pm/18518696"
-    }
-   ],
-   "id": "ad9564cbdc4f",
    "date": "2027-01-22"
   },
   {
@@ -63320,6 +63604,26 @@
    "date": "2027-01-22"
   },
   {
+   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
+   "start": "2027-01-22T21:30:00-08:00",
+   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-22-9-30-pm/18518696",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-22-9-30-pm/18518696"
+    }
+   ],
+   "id": "ad9564cbdc4f",
+   "date": "2027-01-22"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-22T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -63853,6 +64157,26 @@
     }
    ],
    "id": "26d1cbc3a868",
+   "date": "2027-01-23"
+  },
+  {
+   "title": "Silver Knights vs Wild",
+   "start": "2027-01-23T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "df7e0aa61189",
    "date": "2027-01-23"
   },
   {
@@ -65373,6 +65697,26 @@
     }
    ],
    "id": "6e7199cf5780",
+   "date": "2027-01-24"
+  },
+  {
+   "title": "Silver Knights vs Wild",
+   "start": "2027-01-24T17:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "bf9e81b83672",
    "date": "2027-01-24"
   },
   {
@@ -68501,6 +68845,26 @@
     }
    ],
    "id": "14e18471087a",
+   "date": "2027-01-27"
+  },
+  {
+   "title": "Silver Knights vs Barracuda",
+   "start": "2027-01-27T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "cc81de37131b",
    "date": "2027-01-27"
   },
   {
@@ -72296,6 +72660,26 @@
    "date": "2027-01-30"
   },
   {
+   "title": "Desert Dogs vs Bandits",
+   "start": "2027-01-30T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "6127fa27ba91",
+   "date": "2027-01-30"
+  },
+  {
    "title": "MJ Live - Las Vegas",
    "start": "2027-01-30T19:00:00-08:00",
    "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
@@ -73561,6 +73945,26 @@
     }
    ],
    "id": "5dac272820ea",
+   "date": "2027-01-31"
+  },
+  {
+   "title": "Thrill vs Pulse",
+   "start": "2027-01-31T17:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "06c4afff3d7f",
    "date": "2027-01-31"
   },
   {
@@ -77648,7 +78052,7 @@
    "start": "2027-02-04T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Concerts",
@@ -77657,11 +78061,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
     }
    ],
    "id": "1cd9f5159cdf",
@@ -78801,6 +79205,26 @@
     }
    ],
    "id": "edc71bb7ffa0",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Silver Knights vs Roadrunners",
+   "start": "2027-02-05T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "0cde474ffb7b",
    "date": "2027-02-05"
   },
   {
@@ -79976,6 +80400,26 @@
    "date": "2027-02-06"
   },
   {
+   "title": "Silver Knights vs Roadrunners",
+   "start": "2027-02-06T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "4b81ffa75c72",
+   "date": "2027-02-06"
+  },
+  {
    "title": "Tournament of Kings - Las Vegas",
    "start": "2027-02-06T18:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -80422,13 +80866,29 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-02-06-7-pm/18159604"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-02-06-7-pm/18159604"
     }
    ],
    "id": "32426abb9f31",
+   "date": "2027-02-06"
+  },
+  {
+   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
+   "start": "2027-02-06T19:00:00-08:00",
+   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-06-7-pm/17996226",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-06-7-pm/17996226"
+    }
+   ],
+   "id": "71ee27f7464d",
    "date": "2027-02-06"
   },
   {
@@ -85016,6 +85476,26 @@
    "date": "2027-02-11"
   },
   {
+   "title": "Thrill vs Valkyries",
+   "start": "2027-02-11T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "23e5394f9484",
+   "date": "2027-02-11"
+  },
+  {
    "title": "Tournament of Kings - Las Vegas",
    "start": "2027-02-11T18:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -86568,6 +87048,26 @@
    "date": "2027-02-12"
   },
   {
+   "title": "Desert Dogs vs Swarm",
+   "start": "2027-02-12T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "903ca7029a86",
+   "date": "2027-02-12"
+  },
+  {
    "title": "MJ Live - Las Vegas",
    "start": "2027-02-12T19:00:00-08:00",
    "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
@@ -88048,6 +88548,26 @@
    "date": "2027-02-13"
   },
   {
+   "title": "Thrill vs Rumble",
+   "start": "2027-02-13T18:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "a6028613ef5f",
+   "date": "2027-02-13"
+  },
+  {
    "title": "Tournament of Kings - Las Vegas",
    "start": "2027-02-13T18:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -89342,6 +89862,26 @@
    ],
    "id": "d3385ca9d3fb",
    "date": "2027-02-13"
+  },
+  {
+   "title": "2027 Big Game Bash Watch Parties",
+   "start": "2027-02-14T00:00:00-08:00",
+   "venue": "Circa / Downtown",
+   "source": "circa",
+   "url": "https://www.circalasvegas.com/big-game-bash/",
+   "address": "8 Fremont St",
+   "postal_code": "89101",
+   "category": "Other",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "circa",
+     "url": "https://www.circalasvegas.com/big-game-bash/"
+    }
+   ],
+   "id": "7815bee92920",
+   "date": "2027-02-14"
   },
   {
    "title": "Real Bodies - Las Vegas",
@@ -92508,6 +93048,26 @@
    "date": "2027-02-17"
   },
   {
+   "title": "Silver Knights vs Condors",
+   "start": "2027-02-17T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Sports",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "387fa585f117",
+   "date": "2027-02-17"
+  },
+  {
    "title": "V - The Ultimate Variety Show - Las Vegas",
    "start": "2027-02-17T19:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -93553,6 +94113,26 @@
     }
    ],
    "id": "5f59d4082b8a",
+   "date": "2027-02-18"
+  },
+  {
+   "title": "Harlem Globetrotters: Rivalry Tour",
+   "start": "2027-02-18T19:00:00-08:00",
+   "venue": "Lee's Family Forum",
+   "source": "lees-family-forum",
+   "url": "https://leesfamilyforum.com/events-filter/",
+   "address": "200 S Green Valley Pkwy",
+   "postal_code": "89012",
+   "category": "Other",
+   "price": "",
+   "area": "Henderson",
+   "sources": [
+    {
+     "name": "lees-family-forum",
+     "url": "https://leesfamilyforum.com/events-filter/"
+    }
+   ],
+   "id": "a99a3b2b8bda",
    "date": "2027-02-18"
   },
   {
@@ -106574,10 +107154,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-28-7-pm/18362302"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-28-7-pm/18362302"
     }
    ],
    "id": "7dda084169bf",
@@ -106641,6 +107217,26 @@
     }
    ],
    "id": "5508776ca63f",
+   "date": "2027-02-28"
+  },
+  {
+   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
+   "start": "2027-02-28T19:00:00-08:00",
+   "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-28-7-pm/18518740",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-28-7-pm/18518740"
+    }
+   ],
+   "id": "2fdf4abe1e12",
    "date": "2027-02-28"
   },
   {
@@ -112996,26 +113592,6 @@
    "date": "2027-03-06"
   },
   {
-   "title": "Donny Osmond",
-   "start": "2027-03-06T18:00:00-08:00",
-   "venue": "Donny Pre-show Vip Lounge",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/donny-osmond-tickets/las-vegas-nevada-donny-pre-show-vip-lounge-2027-03-06-6-pm/concert/18537453",
-   "address": "3475 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Concerts",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/donny-osmond-tickets/las-vegas-nevada-donny-pre-show-vip-lounge-2027-03-06-6-pm/concert/18537453"
-    }
-   ],
-   "id": "9174fd0c33e6",
-   "date": "2027-03-06"
-  },
-  {
    "title": "LA Comedy Club",
    "start": "2027-03-06T18:00:00-08:00",
    "venue": "LA Comedy Club",
@@ -113055,6 +113631,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-03-06-6-pm/18650744"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-03-06-6-pm/18650744"
@@ -115294,6 +115874,26 @@
    ],
    "id": "81ad94ae5606",
    "date": "2027-03-07"
+  },
+  {
+   "title": "2027 March Hoops Watch Parties",
+   "start": "2027-03-17T00:00:00-07:00",
+   "venue": "Circa / Downtown",
+   "source": "circa",
+   "url": "https://www.circalasvegas.com/march-hoops/",
+   "address": "8 Fremont St",
+   "postal_code": "89101",
+   "category": "Other",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "circa",
+     "url": "https://www.circalasvegas.com/march-hoops/"
+    }
+   ],
+   "id": "53da5f92bacf",
+   "date": "2027-03-17"
   }
  ]
 }
