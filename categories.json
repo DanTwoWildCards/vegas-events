@@ -1,0 +1,14 @@
+{
+ "_help": "Title substring (case-insensitive) -> category. Wins over every automatic rule. Categories: Concerts, Shows, Comedy, Sports, Family, Festivals & Seasonal, Nightlife, Other.",
+ "overrides": {
+  "piano man": "Shows",
+  "colin cloud": "Shows",
+  "spazmatics": "Shows",
+  "donny edwards": "Shows",
+  "motown extreme": "Shows",
+  "feeling good vegas": "Shows",
+  "sexxy": "Shows",
+  "cactus garden lights": "Festivals & Seasonal",
+  "enchant las vegas": "Family"
+ }
+}
