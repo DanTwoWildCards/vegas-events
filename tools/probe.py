@@ -15,6 +15,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
+import socket
+
+socket.setdefaulttimeout(30)  # robots.txt reads have no timeout of their own
 
 UA = "VegasEventsBot/0.1 (personal event aggregator; respects robots.txt)"
 VENDORS = ["ticketmaster.com", "livenation.com", "axs.com", "etix.com", "seetickets", "eventbrite",
@@ -88,6 +91,7 @@ def main():
         print(f"{r['status']:>3} robots={r['robots_ok']!s:5} ld={r['jsonld_events']:<3} "
               f"{','.join(flags) or '-':30} {','.join(r['vendors']) or '-':30} {r['name']}", file=sys.stderr)
         time.sleep(1.5)
+        sys.stdout.flush(); sys.stderr.flush()
     json.dump(report, sys.stdout, indent=1)
 
 

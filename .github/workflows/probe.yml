@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python tools/probe.py tools/venues.json > probe-report.json
+      - run: python -u tools/probe.py tools/venues.json > probe-report.json
       - uses: actions/upload-artifact@v4
         with:
           name: probe-report

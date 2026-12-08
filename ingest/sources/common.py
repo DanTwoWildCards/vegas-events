@@ -3,6 +3,9 @@ import time
 import urllib.parse
 import urllib.request
 import urllib.robotparser
+import socket
+
+socket.setdefaulttimeout(30)  # robots.txt reads have no timeout of their own
 from functools import lru_cache
 
 USER_AGENT = "VegasEventsBot/0.1 (personal event aggregator; respects robots.txt)"
