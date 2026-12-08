@@ -22,9 +22,19 @@ def _polite(host, min_gap=1.0):
 
 @lru_cache(maxsize=None)
 def _robots(origin):
+    # Fetch robots.txt with our own User-Agent: RobotFileParser.read() sends
+    # Python's default UA, which some firewalls refuse, and then treats the
+    # refusal as "disallow everything".
     rp = urllib.robotparser.RobotFileParser(origin + "/robots.txt")
+    req = urllib.request.Request(origin + "/robots.txt", headers={"User-Agent": USER_AGENT})
     try:
-        rp.read()
+        with urllib.request.urlopen(req, timeout=30) as r:
+            rp.parse(r.read().decode("utf-8", "replace").splitlines())
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            rp.disallow_all = True
+        else:
+            rp.allow_all = True  # no robots.txt: everything allowed
     except Exception:
         return None
     return rp
