@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:38:34+00:00",
+ "generated": "2026-12-08T21:45:15+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -31,8 +31,8 @@
   },
   {
    "source": "seatgeek",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "vegas4locals",
