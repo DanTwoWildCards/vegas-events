@@ -110,7 +110,7 @@ const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-$
 const parseD = s => {const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const addD = (d,n) => {const x=new Date(d);x.setDate(x.getDate()+n);return x};
 const fmtDay = s => parseD(s).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
-const fmtTime = iso => {const m=/T(\d\d):(\d\d)/.exec(iso||"");if(!m)return "";let h=+m[1];const ap=h>=12?"pm":"am";h=h%12||12;return m[2]==="00"?`${h}${ap}`:`${h}:${m[2]}${ap}`};
+const fmtTime = iso => {const m=/T(\d\d):(\d\d)/.exec(iso||"");if(!m||(m[1]==="00"&&m[2]==="00"))return "";let h=+m[1];const ap=h>=12?"pm":"am";h=h%12||12;return m[2]==="00"?`${h}${ap}`:`${h}:${m[2]}${ap}`};
 // "Vegas today": the date in Las Vegas, so a viewer in another zone still sees tonight's shows.
 const vegasToday = () => {const p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());return p};
 
