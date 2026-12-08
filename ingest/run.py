@@ -44,7 +44,10 @@ def main():
 
     merged = dedupe(events)
     for e in merged:
-        e["area"] = area_for(e["venue"], e["postal_code"], e["address"], e["lat"], e["lng"])
+        e["area"] = area_for(e["venue"], e["postal_code"], e["address"], e.get("lat"), e.get("lng"))
+    for e in merged:
+        for f in ("image", "lat", "lng", "end"):  # not used by the app; keeps events.json small
+            e.pop(f, None)
     merged.sort(key=lambda e: (e["start"], e["title"]))
 
     # Keep the last good data if every source failed (e.g. network outage).
@@ -84,8 +87,7 @@ def dedupe(events):
                 cur[f] = getattr(ev, f)
     for d in by_key.values():
         d.pop("_rank", None)
-        for f in ("image", "lat", "lng", "end"):  # not used by the app; keeps events.json small
-            d.pop(f, None)
+
     return list(by_key.values())
 
 
