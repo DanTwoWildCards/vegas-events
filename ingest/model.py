@@ -75,7 +75,7 @@ def guess_category(*labels):
     text = " ".join(l for l in labels if l).lower()
     rules = [
         ("Comedy", ["comedy", "comedian", "stand-up", "improv"]),
-        ("Sports", ["sport", "football", "hockey", "basketball", "baseball", "soccer", "rodeo", "boxing", "ufc", "mma", "racing", "golden knights", "raiders", "aces"]),
+        ("Sports", ["sport", "sports", "lacrosse", "volleyball", "wrestling", "nll", "nhl", "nfl", "nba", "wnba", "mls", "ncaa", "pbr", "nascar", "f1", "motocross", "supercross", "monster jam", "rugby", "tennis", "golf", "football", "hockey", "basketball", "baseball", "soccer", "rodeo", "boxing", "ufc", "mma", "racing", "golden knights", "raiders", "aces"]),
         ("Concerts", ["concerts", "music", "concert", "rock", "pop music", "country", "hip-hop", "jazz", "r&b", "edm", "dance/electronic"]),
         ("Shows", ["theatre", "theater", "show", "shows", "dinner show", "musical", "magic", "magician", "cirque", "broadway", "residency", "performance", "performances", "arts"]),
         ("Family", ["family", "kids", "children"]),

@@ -84,6 +84,8 @@ def dedupe(events):
                 cur[f] = getattr(ev, f)
     for d in by_key.values():
         d.pop("_rank", None)
+        for f in ("image", "lat", "lng", "end"):  # not used by the app; keeps events.json small
+            d.pop(f, None)
     return list(by_key.values())
 
 

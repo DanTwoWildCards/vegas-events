@@ -16,13 +16,21 @@ def fetch(days=90, **_):
     if not cid:
         print("  seatgeek: SEATGEEK_CLIENT_ID not set, skipping")
         return []
-    now = dt.date.today()
+    out = []
+    today = dt.date.today()
+    # The API stops paging around 5,000 results, so ask for two weeks at a time.
+    for offset in range(0, days, 14):
+        out += _window(cid, today + dt.timedelta(days=offset), today + dt.timedelta(days=min(offset + 14, days)))
+    return [e for e in out if e.start]
+
+
+def _window(cid, a, b):
     out, page = [], 1
     while True:
         data = get_json(API, {
             "client_id": cid, "lat": 36.1147, "lon": -115.1728, "range": "35mi",
-            "datetime_local.gte": now.isoformat(),
-            "datetime_local.lte": (now + dt.timedelta(days=days)).isoformat(),
+            "datetime_local.gte": a.isoformat(),
+            "datetime_local.lt": b.isoformat(),
             "per_page": 100, "page": page, "sort": "datetime_local.asc",
         }, min_gap=0.5)
         for e in data.get("events", []):
@@ -42,4 +50,4 @@ def fetch(days=90, **_):
         if page * 100 >= meta.get("total", 0) or page >= 50:
             break
         page += 1
-    return [e for e in out if e.start]
+    return out
