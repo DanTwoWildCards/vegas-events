@@ -43,10 +43,16 @@ def get(url, params=None, check_robots=False, min_gap=1.0, retries=3):
         _polite(host, min_gap)
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < retries - 1:
+            if e.code in (429, 502, 503, 504) and attempt < retries - 1:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise
+        except (TimeoutError, urllib.error.URLError) as e:
+            if attempt < retries - 1:
+                print(f"  retrying after {type(e).__name__}")
                 time.sleep(5 * (attempt + 1))
                 continue
             raise
