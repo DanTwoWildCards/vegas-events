@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vegas Valley Tonight</title>
+<meta name="claude:search" content="An events finder for the Las Vegas valley that lists concerts, shows, comedy, sports and seasonal events. Pick a day or range of days and tap areas of town on a tile map of the valley to filter the list. Styled like a casino marquee with red and bulb-yellow accents. Similar to a city events calendar or what's-on guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a local's what's-on guide, quick to scan
+   IDEA a showroom marquee letterboard listing tonight's acts
+   PICTURE tile map of the valley, each area a lit tile with its show count, tap to filter
+   COLOUR white ground, black ink, marquee red #d7261e leads, bulb yellow #ffcf3a only on selected; night #150d0c
+   TYPE Bungee for sign lettering + Figtree for text
+   LAYOUT title and date strip across the top; map left (sticky) and list right; phone stacks title, dates, map, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150d0c);--ink:light-dark(#141010,#f6efe9);--mute:light-dark(#6b5f5a,#b7a9a2);--line:light-dark(#e9e1dc,#33231f);--red:light-dark(#d7261e,#ff4b3e);--bulb:#ffcf3a;--panel:light-dark(#faf6f3,#1f1513);--tile:light-dark(#f3ebe6,#2a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--red);color:#fff;padding-bottom:18px}
+h1{font:400 clamp(32px,5vw,50px)/1.05 Bungee,Impact,sans-serif;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.sub{margin:0;opacity:.9;max-width:62ch}
+.dates{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scroll-snap-type:x proximity}
+.dates button{flex:none;scroll-snap-align:start;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:10px;padding:6px 12px;min-height:44px;font:600 15px Figtree,sans-serif;cursor:pointer;text-align:left;line-height:1.15}
+.dates button small{display:block;font-weight:400;font-size:13px;opacity:.85}
+.dates button[aria-pressed=true]{background:var(--bulb);border-color:var(--bulb);color:#141010}
+.dates button:focus-visible,.tile:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--bulb);outline-offset:2px}
+main.band{padding-top:24px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);align-items:start}
+.side{position:sticky;top:12px}
+h2{font:800 20px/1.2 Figtree,sans-serif;margin:0 0 10px}
+.map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(5,minmax(64px,auto));gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px}
+.tile{position:relative;border:0;border-radius:10px;background:var(--tile);color:var(--ink);padding:8px 10px;text-align:left;font:600 14px/1.15 Figtree,sans-serif;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;min-height:64px}
+.tile b{font:400 clamp(20px,2.6vw,28px)/1 Bungee,Impact,sans-serif;color:var(--red)}
+.tile.zero{opacity:.45}
+.tile[aria-pressed=true]{background:var(--red);color:#fff}
+.tile[aria-pressed=true] b{color:var(--bulb)}
+.tile[aria-pressed=true]::after{content:"";position:absolute;inset:3px;border-radius:8px;border:2px dotted var(--bulb);pointer-events:none}
+.maphint{font-size:13px;color:var(--mute);margin:8px 2px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font:600 14px Figtree,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{width:100%;margin-top:14px;font:16px Figtree,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+.summary{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:4px}
+.summary strong{font:400 26px/1 Bungee,Impact,sans-serif}
+.reset{background:none;border:0;color:var(--red);font:600 14px Figtree,sans-serif;cursor:pointer;padding:8px 0;min-height:40px}
+.day{font:800 15px Figtree,sans-serif;color:var(--red);margin:22px 0 4px;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:1}
+.ev{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.time{font:400 18px/1.2 Bungee,Impact,sans-serif;white-space:nowrap}
+.ttl{font-weight:800;font-size:17px;line-height:1.25}
+.ttl a{color:inherit;text-decoration:none}
+.ttl a:hover{text-decoration:underline}
+.meta{color:var(--mute);font-size:14px;margin-top:2px}
+.tag{display:inline-block;font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin:4px 6px 0 0;color:var(--ink)}
+.price{text-align:right;font-weight:600;white-space:nowrap;font-size:15px}
+.price a{display:inline-block;margin-top:6px;font-size:13px;color:var(--red)}
+.empty{padding:40px 0;color:var(--mute)}
+footer.band{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer ul{margin:6px 0 0;padding-left:18px}
+.ok{color:light-dark(#1f7a3a,#6fd08c)}.bad{color:var(--red)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+@media(max-width:600px){.ev{grid-template-columns:4.4em minmax(0,1fr)}.price{grid-column:2;text-align:left}.time{font-size:16px}.map{grid-template-rows:repeat(5,minmax(56px,auto))}.tile{font-size:13px;padding:6px 8px}}
+@media(prefers-reduced-motion:no-preference){.tile[aria-pressed=true]::after{animation:chase 1.2s linear infinite}@keyframes chase{50%{border-color:#fff}}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>What's on in the valley</h1>
+  <p class="sub">Concerts, shows, comedy, sports and seasonal events across Las Vegas. Pick your nights, then tap parts of town.</p>
+  <div class="dates" id="dates" role="group" aria-label="Dates"></div>
+</div></header>
+
+<main class="band"><div class="wrap grid">
+  <aside class="side">
+    <h2>Part of town</h2>
+    <div class="map" id="map" role="group" aria-label="Areas of the Las Vegas valley"></div>
+    <p class="maphint">Tiles sit roughly where each area is on the map. Tap several to combine them.</p>
+    <div class="chips" id="cats" role="group" aria-label="Categories"></div>
+    <input class="search" id="q" type="search" placeholder="Search acts or venues" aria-label="Search acts or venues">
+  </aside>
+  <section>
+    <div class="summary"><span><strong id="count">0</strong> <span id="countlbl">events</span></span><button class="reset" id="reset" type="button">Clear filters</button></div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <div id="status">Loading listings…</div>
+  <p>Times are Las Vegas local. Details change; confirm with the venue or ticket seller before you go.</p>
+</div></footer>
+
+<script>
+{
+const TILES = [ // [area, short label, col, row, colspan, rowspan]
+  ["Northwest","Northwest",1,1,1,1],["North Las Vegas","North LV",2,1,3,1],
+  ["Summerlin","Summerlin",1,2,1,2],["Downtown / Fremont","Downtown & Fremont",2,2,1,1],["East Las Vegas","East LV",3,2,2,1],
+  ["The Strip","The Strip",2,3,1,2],["Off-Strip / Paradise","Off-Strip & Paradise",3,3,2,1],
+  ["Southwest","Southwest",1,4,1,1],["Henderson","Henderson",3,4,2,1],
+  ["Other / Unknown","Elsewhere",1,5,3,1],["Boulder City","Boulder City",4,5,1,1]
+];
+const st = {from:null,to:null,areas:new Set(),cat:"All",q:""};
+let DATA = {events:[],sources:[]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const parseD = s => {const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const addD = (d,n) => {const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmtDay = s => parseD(s).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+const fmtTime = iso => {const m=/T(\d\d):(\d\d)/.exec(iso||"");if(!m)return "";let h=+m[1];const ap=h>=12?"pm":"am";h=h%12||12;return m[2]==="00"?`${h}${ap}`:`${h}:${m[2]}${ap}`};
+// "Vegas today": the date in Las Vegas, so a viewer in another zone still sees tonight's shows.
+const vegasToday = () => {const p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());return p};
+
+function presets(){
+  const t = parseD(vegasToday());
+  const dow = t.getDay(); const fri = addD(t,(5-dow+7)%7); const sun = addD(fri,2);
+  const wkFrom = dow===0||dow===6 ? t : fri;
+  const out = [{k:"today",l:"Tonight",s:t,e:t},{k:"tom",l:"Tomorrow",s:addD(t,1),e:addD(t,1)},
+    {k:"wknd",l:"This weekend",s:wkFrom,e:sun},{k:"7",l:"Next 7 days",s:t,e:addD(t,6)},{k:"30",l:"Next 30 days",s:t,e:addD(t,29)}];
+  for(let i=2;i<9;i++){const d=addD(t,i);out.push({k:"d"+i,l:d.toLocaleDateString("en-US",{weekday:"short"}),sub:d.toLocaleDateString("en-US",{month:"short",day:"numeric"}),s:d,e:d})}
+  return out;
+}
+function renderDates(){
+  const ps = presets();
+  $("dates").innerHTML = ps.map(p=>{
+    const on = st.from===ymd(p.s)&&st.to===ymd(p.e);
+    const n = DATA.events.filter(e=>e.date>=ymd(p.s)&&e.date<=ymd(p.e)).length;
+    return `<button type="button" data-s="${ymd(p.s)}" data-e="${ymd(p.e)}" aria-pressed="${on}">${esc(p.l)}<small>${p.sub?esc(p.sub)+" · ":""}${n} event${n===1?"":"s"}</small></button>`}).join("");
+}
+function base(){ // everything except the area filter, so tile counts show what tapping would add
+  const q = st.q.toLowerCase();
+  return DATA.events.filter(e=>e.date>=st.from&&e.date<=st.to&&(st.cat==="All"||e.category===st.cat)&&
+    (!q||(e.title+" "+e.venue).toLowerCase().includes(q)));
+}
+function renderMap(rows){
+  const counts = {}; rows.forEach(e=>counts[e.area]=(counts[e.area]||0)+1);
+  $("map").innerHTML = TILES.map(([a,l,c,r,cs,rs])=>{
+    const n = counts[a]||0;
+    return `<button type="button" class="tile${n?"":" zero"}" data-a="${esc(a)}" aria-pressed="${st.areas.has(a)}" style="grid-column:${c}/span ${cs};grid-row:${r}/span ${rs}"><span>${esc(l)}</span><b>${n}</b></button>`}).join("");
+}
+function renderCats(){
+  const cats = ["All",...(DATA.categories||[])];
+  $("cats").innerHTML = cats.map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${st.cat===c}">${esc(c)}</button>`).join("");
+}
+function renderList(rows){
+  rows = rows.filter(e=>!st.areas.size||st.areas.has(e.area));
+  $("count").textContent = rows.length;
+  $("countlbl").textContent = (rows.length===1?"event":"events") + (st.areas.size?` in ${[...st.areas].map(a=>TILES.find(t=>t[0]===a)[1]).join(", ")}`:" across the valley");
+  if(!rows.length){$("list").innerHTML=`<p class="empty">Nothing matches. Try more nights or another part of town.</p>`;return}
+  let html="", day="";
+  for(const e of rows){
+    if(e.date!==day){day=e.date;html+=`<h3 class="day">${esc(fmtDay(day))}</h3>`}
+    const link = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">Details</a>` : "";
+    const more = (e.sources||[]).length>1 ? ` · on ${e.sources.length} sites` : "";
+    html += `<article class="ev"><div class="time">${esc(fmtTime(e.start))||"All day"}</div>
+      <div><div class="ttl">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)}</div>
+      <div class="meta">${esc(e.venue)}</div><span class="tag">${esc(e.area)}</span><span class="tag">${esc(e.category)}</span></div>
+      <div class="price">${esc(e.price)}<br>${link}<span class="meta">${esc(more)}</span></div></article>`;
+  }
+  $("list").innerHTML = html;
+}
+function renderStatus(){
+  const g = DATA.generated ? new Date(DATA.generated).toLocaleString("en-US",{timeZone:"America/Los_Angeles",dateStyle:"medium",timeStyle:"short"})+" (Vegas time)" : "unknown";
+  $("status").innerHTML = `<strong>Last refreshed ${esc(g)}.</strong> Sources:<ul>${(DATA.sources||[]).map(s=>
+    `<li>${esc(s.source)}: ${s.ok?`<span class="ok">${esc(s.count)} events</span>${s.note?" ("+esc(s.note)+")":""}`:`<span class="bad">not running</span> (${esc(s.error)})`}</li>`).join("")}</ul>`;
+}
+function render(){ const rows=base(); renderDates(); renderMap(rows); renderCats(); renderList(rows); save(); }
+function save(){try{localStorage.setItem("vv-filters",JSON.stringify({areas:[...st.areas],cat:st.cat}))}catch(_){}}
+
+$("dates").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.from=b.dataset.s;st.to=b.dataset.e;render()});
+$("map").addEventListener("click",ev=>{const b=ev.target.closest(".tile");if(!b)return;const a=b.dataset.a;st.areas.has(a)?st.areas.delete(a):st.areas.add(a);render()});
+$("cats").addEventListener("click",ev=>{const b=ev.target.closest(".chip");if(!b)return;st.cat=b.dataset.c;render()});
+$("q").addEventListener("input",ev=>{st.q=ev.target.value.trim();render()});
+$("reset").addEventListener("click",()=>{st.areas.clear();st.cat="All";st.q="";$("q").value="";const t=parseD(vegasToday());st.from=ymd(t);st.to=ymd(addD(t,6));render()});
+
+function start(data){
+  DATA = data;
+  const t = parseD(vegasToday()); st.from=ymd(t); st.to=ymd(addD(t,6));
+  // If the snapshot is older than today, open on its own dates so the list is never blank.
+  const last = data.events.length ? data.events[data.events.length-1].date : null;
+  if(last && last<st.from){st.from=data.events[0].date;st.to=last}
+  try{const s=JSON.parse(localStorage.getItem("vv-filters")||"{}");(s.areas||[]).forEach(a=>st.areas.add(a));if(s.cat)st.cat=s.cat}catch(_){}
+  renderStatus(); render();
+}
+fetch("events.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(start)
+  .catch(err=>{$("status").textContent="Could not load listings ("+err.message+").";$("list").innerHTML='<p class="empty">Listings did not load.</p>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "name": "ticketmaster", "adapter": "ticketmaster", "tier": 1, "enabled": true,
+      "notes": "Official API. Needs TICKETMASTER_API_KEY. Backbone: most casino showrooms, arenas, Sphere."
+    },
+    {
+      "name": "seatgeek", "adapter": "seatgeek", "tier": 1, "enabled": true,
+      "notes": "Official API. Needs SEATGEEK_CLIENT_ID. Fills AXS-ticketed and resale-only gaps."
+    },
+    {
+      "name": "vegas4locals", "adapter": "tribe_events", "tier": 2, "enabled": true,
+      "base_url": "https://www.vegas4locals.com",
+      "notes": "Local aggregator on The Events Calendar (public REST + iCal). Strong for free, seasonal, community and off-Strip. Confirm terms before any public launch."
+    },
+    {
+      "name": "smith-center", "adapter": "jsonld", "tier": 3, "enabled": false,
+      "url": "https://www.thesmithcenter.com/calendar/", "default_venue": "The Smith Center",
+      "notes": "Venue page; verify JSON-LD and robots.txt before enabling."
+    },
+    {
+      "name": "fremont-street", "adapter": "jsonld", "tier": 3, "enabled": false,
+      "url": "https://vegasexperience.com/events/", "default_venue": "Fremont Street Experience",
+      "notes": "Free downtown concerts; verify markup before enabling."
+    },
+    {
+      "name": "city-of-henderson", "adapter": "ical", "tier": 3, "enabled": false,
+      "url": "TODO: Henderson events .ics URL",
+      "notes": "Municipal calendars (Henderson, City of LV, North LV, Clark County parks) usually offer iCal subscribe links."
+    }
+  ]
+}
