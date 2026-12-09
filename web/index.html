@@ -26,6 +26,11 @@ h1{font:400 clamp(32px,5vw,50px)/1.05 Bungee,Impact,sans-serif;letter-spacing:-.
 .sub{margin:0;opacity:.9;max-width:62ch}
 .dates{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scroll-snap-type:x proximity}
 .dates button{flex:none;scroll-snap-align:start;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:10px;padding:6px 12px;min-height:44px;font:600 15px Figtree,sans-serif;cursor:pointer;text-align:left;line-height:1.15}
+.range{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0 0;font-size:15px}
+.range label{display:flex;align-items:center;gap:6px;font-weight:600}
+.range input{font:16px Figtree,sans-serif;min-height:40px;padding:4px 8px;border-radius:8px;border:2px solid rgba(255,255,255,.55);background:#fff;color:#141010}
+.range input:focus-visible{outline:3px solid var(--bulb);outline-offset:2px}
+.more{display:block;margin:18px auto 0;min-height:44px;padding:8px 20px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:600 15px Figtree,sans-serif;cursor:pointer}
 .dates button small{display:block;font-weight:400;font-size:13px;opacity:.85}
 .dates button[aria-pressed=true]{background:var(--bulb);border-color:var(--bulb);color:#141010}
 .dates button:focus-visible,.tile:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--bulb);outline-offset:2px}
@@ -72,6 +77,10 @@ footer ul{margin:6px 0 0;padding-left:18px}
   <h1>What's on in the valley</h1>
   <p class="sub">Concerts, shows, comedy, sports and seasonal events across Las Vegas. Pick your nights, then tap parts of town.</p>
   <div class="dates" id="dates" role="group" aria-label="Dates"></div>
+  <div class="range" role="group" aria-label="Custom date range">
+    <label for="from">From <input type="date" id="from"></label>
+    <label for="to">To <input type="date" id="to"></label>
+  </div>
 </div></header>
 
 <main class="band"><div class="wrap grid">
@@ -102,7 +111,7 @@ const TILES = [ // [area, short label, col, row, colspan, rowspan]
   ["Southwest","Southwest",1,4,1,1],["Henderson","Henderson",3,4,2,1],
   ["Other / Unknown","Elsewhere",1,5,3,1],["Boulder City","Boulder City",4,5,1,1]
 ];
-const st = {from:null,to:null,areas:new Set(),cat:"All",q:""};
+const st = {from:null,to:null,areas:new Set(),cat:"All",q:"",limit:300};
 let DATA = {events:[],sources:[]};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -114,12 +123,13 @@ const fmtTime = iso => {const m=/T(\d\d):(\d\d)/.exec(iso||"");if(!m||(m[1]==="0
 // "Vegas today": the date in Las Vegas, so a viewer in another zone still sees tonight's shows.
 const vegasToday = () => {const p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());return p};
 
+const lastDay = t => {const l=DATA.events.length?DATA.events[DATA.events.length-1].date:null;return l&&l>ymd(t)?parseD(l):addD(t,365)};
 function presets(){
   const t = parseD(vegasToday());
   const dow = t.getDay(); const fri = addD(t,(5-dow+7)%7); const sun = addD(fri,2);
   const wkFrom = dow===0||dow===6 ? t : fri;
   const out = [{k:"today",l:"Tonight",s:t,e:t},{k:"tom",l:"Tomorrow",s:addD(t,1),e:addD(t,1)},
-    {k:"wknd",l:"This weekend",s:wkFrom,e:sun},{k:"7",l:"Next 7 days",s:t,e:addD(t,6)},{k:"30",l:"Next 30 days",s:t,e:addD(t,29)}];
+    {k:"wknd",l:"This weekend",s:wkFrom,e:sun},{k:"7",l:"Next 7 days",s:t,e:addD(t,6)},{k:"30",l:"Next 30 days",s:t,e:addD(t,29)},{k:"all",l:"All upcoming",s:t,e:lastDay(t)}];
   for(let i=2;i<9;i++){const d=addD(t,i);out.push({k:"d"+i,l:d.toLocaleDateString("en-US",{weekday:"short"}),sub:d.toLocaleDateString("en-US",{month:"short",day:"numeric"}),s:d,e:d})}
   return out;
 }
@@ -151,7 +161,8 @@ function renderList(rows){
   $("countlbl").textContent = (rows.length===1?"event":"events") + (st.areas.size?` in ${[...st.areas].map(a=>TILES.find(t=>t[0]===a)[1]).join(", ")}`:" across the valley");
   if(!rows.length){$("list").innerHTML=`<p class="empty">Nothing matches. Try more nights or another part of town.</p>`;return}
   let html="", day="";
-  for(const e of rows){
+  const shown = rows.slice(0, st.limit);
+  for(const e of shown){
     if(e.date!==day){day=e.date;html+=`<h3 class="day">${esc(fmtDay(day))}</h3>`}
     const link = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">Details</a>` : "";
     const more = (e.sources||[]).length>1 ? ` · on ${e.sources.length} sites` : "";
@@ -160,6 +171,7 @@ function renderList(rows){
       <div class="meta">${esc(e.venue)}</div><span class="tag">${esc(e.area)}</span><span class="tag">${esc(e.category)}</span></div>
       <div class="price">${esc(e.price)}<br>${link}<span class="meta">${esc(more)}</span></div></article>`;
   }
+  if(rows.length>shown.length) html += `<button type="button" class="more" id="more">Show ${Math.min(300,rows.length-shown.length)} more of ${rows.length-shown.length} remaining</button>`;
   $("list").innerHTML = html;
 }
 function renderStatus(){
@@ -167,12 +179,15 @@ function renderStatus(){
   $("status").innerHTML = `<strong>Last refreshed ${esc(g)}.</strong> Sources:<ul>${(DATA.sources||[]).map(s=>
     `<li>${esc(s.source)}: ${s.ok?`<span class="ok">${esc(s.count)} events</span>${s.note?" ("+esc(s.note)+")":""}`:`<span class="bad">not running</span> (${esc(s.error)})`}</li>`).join("")}</ul>`;
 }
-function render(){ const rows=base(); renderDates(); renderMap(rows); renderCats(); renderList(rows); save(); }
+function render(){ const rows=base(); $("from").value=st.from; $("to").value=st.to; renderDates(); renderMap(rows); renderCats(); renderList(rows); save(); }
 function save(){try{localStorage.setItem("vv-filters",JSON.stringify({areas:[...st.areas],cat:st.cat}))}catch(_){}}
 
-$("dates").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.from=b.dataset.s;st.to=b.dataset.e;render()});
-$("map").addEventListener("click",ev=>{const b=ev.target.closest(".tile");if(!b)return;const a=b.dataset.a;st.areas.has(a)?st.areas.delete(a):st.areas.add(a);render()});
-$("cats").addEventListener("click",ev=>{const b=ev.target.closest(".chip");if(!b)return;st.cat=b.dataset.c;render()});
+$("dates").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.from=b.dataset.s;st.to=b.dataset.e;st.limit=300;render()});
+const setRange=()=>{let f=$("from").value,t=$("to").value;if(!f||!t)return;if(t<f)[f,t]=[t,f];st.from=f;st.to=t;st.limit=300;render()};
+$("from").addEventListener("change",setRange);$("to").addEventListener("change",setRange);
+$("list").addEventListener("click",ev=>{if(ev.target.id!=="more")return;st.limit+=300;render()});
+$("map").addEventListener("click",ev=>{st.limit=300;const b=ev.target.closest(".tile");if(!b)return;const a=b.dataset.a;st.areas.has(a)?st.areas.delete(a):st.areas.add(a);render()});
+$("cats").addEventListener("click",ev=>{st.limit=300;const b=ev.target.closest(".chip");if(!b)return;st.cat=b.dataset.c;render()});
 $("q").addEventListener("input",ev=>{st.q=ev.target.value.trim();render()});
 $("reset").addEventListener("click",()=>{st.areas.clear();st.cat="All";st.q="";$("q").value="";const t=parseD(vegasToday());st.from=ymd(t);st.to=ymd(addD(t,6));render()});
 
