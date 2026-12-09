@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:12:19+00:00",
+ "generated": "2026-12-09T19:25:07+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,7 +32,7 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 6563
+   "count": 6562
   },
   {
    "source": "vegas4locals",
@@ -109,26 +109,6 @@
     }
    ],
    "id": "cfdcd4bca5ff",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Real Bodies - Las Vegas",
-   "start": "2026-12-09T11:00:00-08:00",
-   "venue": "Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/real-bodies-tickets/theater/2026-12-09-11-am/17874603",
-   "address": "3645 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/real-bodies-tickets/theater/2026-12-09-11-am/17874603"
-    }
-   ],
-   "id": "469919d094eb",
    "date": "2026-12-09"
   },
   {
@@ -7030,10 +7010,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2026-12-12-6-30-pm/concert/18533544"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2026-12-12-9-pm/concert/18533549"
     }
    ],
    "id": "24c3f86d25fd",
@@ -8295,6 +8271,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2026-12-12-9-pm/concert/18403832"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2026-12-12-9-pm/concert/18403832"
@@ -18918,10 +18898,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2026-12-19-7-pm/17996220"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2026-12-19-9-30-pm/18049874"
     }
    ],
    "id": "39f1fa59c630",
@@ -19346,6 +19322,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-19-8-pm/19043344"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-19-9-30-pm/19043674"
     },
     {
      "name": "seatgeek",
@@ -29344,26 +29324,6 @@
    "date": "2026-12-26"
   },
   {
-   "title": "An R-Rated Magic Show - Las Vegas",
-   "start": "2026-12-26T19:00:00-08:00",
-   "venue": "V4 Theater, Miracle Mile Shops at Planet Hollywood",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2026-12-26-7-pm/18212240",
-   "address": "3663 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2026-12-26-7-pm/18212240"
-    }
-   ],
-   "id": "4b1476127a52",
-   "date": "2026-12-26"
-  },
-  {
    "title": "Colin Cloud",
    "start": "2026-12-26T19:00:00-08:00",
    "venue": "Harrahs Cabaret at Harrah's Las Vegas",
@@ -29511,6 +29471,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2026-12-26-7-pm/concert/18214986"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2026-12-26-7-pm/concert/18214986"
@@ -32337,6 +32301,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2026-12-28-7-pm/18290031"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2026-12-28-9-pm/18290035"
     }
    ],
@@ -32859,10 +32827,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2026-12-28-7-pm/18200663"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2026-12-28-7-pm/18200663"
@@ -46598,6 +46562,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/blue-man-group-tickets/theater/2027-01-09-5-pm/18610855"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/blue-man-group-tickets/theater/2027-01-09-8-pm/18610538"
     }
    ],
    "id": "61164ff1b404",
@@ -47226,6 +47194,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/brad-garrett-tickets/comedy/2027-01-09-8-pm/18701227"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/brad-garrett-tickets/comedy/2027-01-09-8-pm/18701227"
     }
    ],
    "id": "35cdc274c039",
@@ -47357,30 +47329,6 @@
     }
    ],
    "id": "47b9af70d79a",
-   "date": "2027-01-09"
-  },
-  {
-   "title": "Zombie Burlesque - Las Vegas",
-   "start": "2027-01-09T20:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-01-09-8-pm/18775122",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-01-09-8-pm/18775122"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-01-09-8-pm/18775122"
-    }
-   ],
-   "id": "1f00f8043f8b",
    "date": "2027-01-09"
   },
   {
@@ -52032,7 +51980,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -52041,11 +51989,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     }
    ],
    "id": "e812ef098014",
@@ -76737,10 +76685,6 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-05-9-pm/18212529"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-05-11-pm/18518646"
     }
    ],
@@ -77561,6 +77505,26 @@
     }
    ],
    "id": "a11713ae185c",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Las Vegas Live Comedy Club",
+   "start": "2027-02-05T21:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/las-vegas-live-comedy-club-tickets/comedy/2027-02-05-9-pm/18907003",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/las-vegas-live-comedy-club-tickets/comedy/2027-02-05-9-pm/18907003"
+    }
+   ],
+   "id": "7e7af1353330",
    "date": "2027-02-05"
   },
   {
@@ -110853,11 +110817,11 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18220842"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18861243"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18861243"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18220842"
     }
    ],
    "id": "86cc40639589",
