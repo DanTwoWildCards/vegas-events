@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:38:55+00:00",
+ "generated": "2026-12-09T08:09:19+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -2500,6 +2500,26 @@
    "date": "2026-12-10"
   },
   {
+   "title": "MJ Live - Las Vegas",
+   "start": "2026-12-10T19:00:00-08:00",
+   "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/mj-live-tickets/theater/2026-12-10-7-pm/18372279",
+   "address": "3663 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mj-live-tickets/theater/2026-12-10-7-pm/18372279"
+    }
+   ],
+   "id": "e6d5630476bd",
+   "date": "2026-12-10"
+  },
+  {
    "title": "Marriage Can Be Murder",
    "start": "2026-12-10T19:00:00-08:00",
    "venue": "Masquerade at Rio Las Vegas",
@@ -2591,10 +2611,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-10-7-pm/18312532"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-10-7-pm/18312532"
@@ -12062,6 +12078,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mj-live-tickets/theater/2026-12-15-7-pm/17811619"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mj-live-tickets/theater/2026-12-15-7-pm/17811619"
     }
    ],
    "id": "cc302b76bd7e",
@@ -12085,30 +12105,6 @@
     }
    ],
    "id": "f15a5dbecc7d",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Now You See Me Live",
-   "start": "2026-12-15T19:00:00-08:00",
-   "venue": "David Copperfield Theater at MGM Grand",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-7-pm/18312552",
-   "address": "3799 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-7-pm/18312552"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-9-30-pm/18312553"
-    }
-   ],
-   "id": "f0d1bfce8e59",
    "date": "2026-12-15"
   },
   {
@@ -12597,6 +12593,26 @@
     }
    ],
    "id": "b39857fcf7c5",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Now You See Me Live",
+   "start": "2026-12-15T21:30:00-08:00",
+   "venue": "David Copperfield Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-9-30-pm/18312553",
+   "address": "3799 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-9-30-pm/18312553"
+    }
+   ],
+   "id": "f0d1bfce8e59",
    "date": "2026-12-15"
   },
   {
@@ -37452,6 +37468,26 @@
    "date": "2026-12-31"
   },
   {
+   "title": "Emo Night Brooklyn (18+)",
+   "start": "2026-12-31T21:30:00-08:00",
+   "venue": "Brooklyn Bowl Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/emo-night-tickets/las-vegas-nevada-brooklyn-bowl-las-vegas-2026-12-31-9-30-pm/concert/18739076",
+   "address": "3545 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/emo-night-tickets/las-vegas-nevada-brooklyn-bowl-las-vegas-2026-12-31-9-30-pm/concert/18739076"
+    }
+   ],
+   "id": "635bc5b5a4f3",
+   "date": "2026-12-31"
+  },
+  {
    "title": "RuPaul's Drag Race - Las Vegas",
    "start": "2026-12-31T21:30:00-08:00",
    "venue": "Flamingo Showroom at Flamingo Las Vegas",
@@ -37463,10 +37499,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/rupaul-s-drag-race-tickets/theater/2026-12-31-9-30-pm/17752623"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/rupaul-s-drag-race-tickets/theater/2026-12-31-9-30-pm/17752623"
@@ -40680,6 +40712,30 @@
    "date": "2027-01-03"
   },
   {
+   "title": "Drag Your Sass to Brunch - Las Vegas",
+   "start": "2027-01-03T12:00:00-08:00",
+   "venue": "Hamburger Mary's - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-03-12-pm/18966029",
+   "address": "1700 E Flamingo Rd",
+   "postal_code": "89119",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-03-12-pm/18966029"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-03-2-30-pm/18966025"
+    }
+   ],
+   "id": "c11d9e4e4146",
+   "date": "2027-01-03"
+  },
+  {
    "title": "Eiffel Tower Experience - Las Vegas",
    "start": "2027-01-03T12:00:00-08:00",
    "venue": "Le Theatre Des Arts at Paris Las Vegas",
@@ -40691,10 +40747,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/eiffel-tower-experience-tickets/family/2027-01-03-12-pm/18730341"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/eiffel-tower-experience-tickets/family/2027-01-03-12-pm/18730341"
@@ -40741,26 +40793,6 @@
     }
    ],
    "id": "0a2e886cb1f7",
-   "date": "2027-01-03"
-  },
-  {
-   "title": "Drag Your Sass to Brunch - Las Vegas",
-   "start": "2027-01-03T14:30:00-08:00",
-   "venue": "Hamburger Mary's - Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-03-2-30-pm/18966025",
-   "address": "1700 E Flamingo Rd",
-   "postal_code": "89119",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-03-2-30-pm/18966025"
-    }
-   ],
-   "id": "c11d9e4e4146",
    "date": "2027-01-03"
   },
   {
@@ -54336,7 +54368,7 @@
    "start": "2027-01-17T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -54345,11 +54377,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093"
     }
    ],
    "id": "903eaad7b46a",
@@ -63920,6 +63952,26 @@
    "date": "2027-01-25"
   },
   {
+   "title": "Blue Man Group - Las Vegas",
+   "start": "2027-01-25T20:00:00-08:00",
+   "venue": "Blue Man Theatre at Luxor",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/blue-man-group-tickets/theater/2027-01-25-8-pm/18610978",
+   "address": "3900 Las Vegas Boulevard S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/blue-man-group-tickets/theater/2027-01-25-8-pm/18610978"
+    }
+   ],
+   "id": "a4f82d87bc70",
+   "date": "2027-01-25"
+  },
+  {
    "title": "Carrot Top",
    "start": "2027-01-25T20:00:00-08:00",
    "venue": "Luxor Theater",
@@ -63991,10 +64043,6 @@
    "price": "",
    "area": "Downtown / Fremont",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-25-8-pm/18599891"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-25-8-pm/18599891"
@@ -90750,10 +90798,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-02-18-7-30-pm/18690653"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-02-18-7-30-pm/18690653"
     }
    ],
    "id": "eb45d0812a5f",
@@ -90797,6 +90841,26 @@
     }
    ],
    "id": "2700652afa40",
+   "date": "2027-02-18"
+  },
+  {
+   "title": "The King Comes Home - Elvis Presley Tribute - Las Vegas",
+   "start": "2027-02-18T19:30:00-08:00",
+   "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-18-7-30-pm/concert/18706171",
+   "address": "3000 Paradise",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-18-7-30-pm/concert/18706171"
+    }
+   ],
+   "id": "392321e6addc",
    "date": "2027-02-18"
   },
   {
@@ -95660,6 +95724,26 @@
    "date": "2027-02-22"
   },
   {
+   "title": "V - The Ultimate Variety Show - Las Vegas",
+   "start": "2027-02-22T19:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-22-7-pm/18200774",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-22-7-pm/18200774"
+    }
+   ],
+   "id": "475decfefd04",
+   "date": "2027-02-22"
+  },
+  {
    "title": "Wayne Newton",
    "start": "2027-02-22T19:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -95671,10 +95755,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/wayne-newton-tickets/las-vegas-nevada-bugsy-s-cabaret-at-flamingo-2027-02-22-7-pm/concert/18664170"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/wayne-newton-tickets/las-vegas-nevada-bugsy-s-cabaret-at-flamingo-2027-02-22-7-pm/concert/18664170"
@@ -109325,11 +109405,11 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18220842"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18861243"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18861243"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-7-30-pm/18220842"
     }
    ],
    "id": "86cc40639589",
