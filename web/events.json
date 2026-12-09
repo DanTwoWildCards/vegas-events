@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:09:19+00:00",
+ "generated": "2026-12-09T14:00:03+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,7 +32,7 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 6482
+   "count": 6563
   },
   {
    "source": "vegas4locals",
@@ -1245,6 +1245,26 @@
     }
    ],
    "id": "3107a9cc6dc0",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-09T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-09-8-pm/19043355",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-09-8-pm/19043355"
+    }
+   ],
+   "id": "a5ef45aa0727",
    "date": "2026-12-09"
   },
   {
@@ -3448,6 +3468,26 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-10T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-10-9-30-pm/19043356",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-10-9-30-pm/19043356"
+    }
+   ],
+   "id": "bdcff54283e8",
+   "date": "2026-12-10"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2026-12-10T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -5564,6 +5604,26 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-11T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-11-9-30-pm/19043357",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-11-9-30-pm/19043357"
+    }
+   ],
+   "id": "0acf317e9a9e",
+   "date": "2026-12-11"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2026-12-11T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -7278,6 +7338,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2026-12-12-7-pm/18570000"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2026-12-12-9-pm/18570103"
     }
    ],
    "id": "fe94f123bf8a",
@@ -7301,6 +7365,26 @@
     }
    ],
    "id": "91994b42c28b",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Marriage Can Be Murder",
+   "start": "2026-12-12T19:00:00-08:00",
+   "venue": "Masquerade at Rio Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/marriage-can-be-murder-tickets/comedy/2026-12-12-7-pm/18751797",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/marriage-can-be-murder-tickets/comedy/2026-12-12-7-pm/18751797"
+    }
+   ],
+   "id": "13306f992fc7",
    "date": "2026-12-12"
   },
   {
@@ -8200,6 +8284,26 @@
    "date": "2026-12-12"
   },
   {
+   "title": "King of Diamonds - The Neil Diamond Tribute",
+   "start": "2026-12-12T21:00:00-08:00",
+   "venue": "Pegasus Showroom - Alexis Park All Suite Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2026-12-12-9-pm/concert/18403832",
+   "address": "375 E Harmon Ave",
+   "postal_code": "89169",
+   "category": "Concerts",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2026-12-12-9-pm/concert/18403832"
+    }
+   ],
+   "id": "423dc3dbaef8",
+   "date": "2026-12-12"
+  },
+  {
    "title": "Las Vegas Live Comedy Club",
    "start": "2026-12-12T21:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -8260,6 +8364,26 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Micro Mania Midget Wrestling",
+   "start": "2026-12-12T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2026-12-12-9-30-pm/19042585",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2026-12-12-9-30-pm/19042585"
+    }
+   ],
+   "id": "26f6f0747200",
+   "date": "2026-12-12"
+  },
+  {
    "title": "RuPaul's Drag Race - Las Vegas",
    "start": "2026-12-12T21:30:00-08:00",
    "venue": "Flamingo Showroom at Flamingo Las Vegas",
@@ -8280,6 +8404,26 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-12T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-12-9-30-pm/19043358",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-12-9-30-pm/19043358"
+    }
+   ],
+   "id": "c2610491e94a",
+   "date": "2026-12-12"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2026-12-12T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -8297,6 +8441,26 @@
     }
    ],
    "id": "611bc626cf04",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Butch Bradley",
+   "start": "2026-12-12T22:00:00-08:00",
+   "venue": "LA Comedy Club",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2026-12-12-10-pm/19042078",
+   "address": "2000 South Las Vegas Boulevard",
+   "postal_code": "89104",
+   "category": "Comedy",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2026-12-12-10-pm/19042078"
+    }
+   ],
+   "id": "075b932f4b5e",
    "date": "2026-12-12"
   },
   {
@@ -8384,6 +8548,26 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Sexxy The Show",
+   "start": "2026-12-12T22:00:00-08:00",
+   "venue": "Mandalay Bay",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/sexxy-the-show-tickets/las-vegas-nevada-mandalay-bay-2026-12-12-10-pm/concert/18931495",
+   "address": "3950 South Las Vegas Boulevard",
+   "postal_code": "89119",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/sexxy-the-show-tickets/las-vegas-nevada-mandalay-bay-2026-12-12-10-pm/concert/18931495"
+    }
+   ],
+   "id": "578f01b80da9",
+   "date": "2026-12-12"
+  },
+  {
    "title": "Steve Trevino",
    "start": "2026-12-12T22:00:00-08:00",
    "venue": "David Copperfield Theater at MGM Grand",
@@ -8465,6 +8649,26 @@
     }
    ],
    "id": "4a9a2b9d5012",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Diplo (21+)",
+   "start": "2026-12-12T22:30:00-08:00",
+   "venue": "XS Nightclub at Encore",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/diplo-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2026-12-12-10-30-pm/concert/18950613",
+   "address": "3131 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/diplo-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2026-12-12-10-30-pm/concert/18950613"
+    }
+   ],
+   "id": "d704f73a3c82",
    "date": "2026-12-12"
   },
   {
@@ -8592,26 +8796,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Ultimate Music Experience",
-   "start": "2026-12-13T03:30:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2026-12-13-3-30-am/concert/18384700",
-   "address": "3850 Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2026-12-13-3-30-am/concert/18384700"
-    }
-   ],
-   "id": "eee3f0dd1d2d",
-   "date": "2026-12-13"
-  },
-  {
    "title": "Enchant Las Vegas 2026",
    "start": "2026-12-13T05:00:00-08:00",
    "venue": "Las Vegas Ballpark",
@@ -8689,6 +8873,26 @@
     }
    ],
    "id": "915b6905c98d",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Drag Brunch - Las Vegas",
+   "start": "2026-12-13T11:00:00-08:00",
+   "venue": "Hard Rock Cafe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/drag-brunch-tickets/entertainment/2026-12-13-11-am/18879528",
+   "address": "3771 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/drag-brunch-tickets/entertainment/2026-12-13-11-am/18879528"
+    }
+   ],
+   "id": "51c9869d4fee",
    "date": "2026-12-13"
   },
   {
@@ -8805,6 +9009,26 @@
     }
    ],
    "id": "1c0cccdbf554",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Ultimate Music Experience",
+   "start": "2026-12-13T12:00:00-08:00",
+   "venue": "Excalibur Hotel and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2026-12-13-12-pm/concert/18384700",
+   "address": "3850 Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2026-12-13-12-pm/concert/18384700"
+    }
+   ],
+   "id": "eee3f0dd1d2d",
    "date": "2026-12-13"
   },
   {
@@ -9009,6 +9233,26 @@
     }
    ],
    "id": "bcf93f45f42c",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Nathan Burton Comedy Magic",
+   "start": "2026-12-13T16:00:00-08:00",
+   "venue": "Nathan Burton Magic Show",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-13-4-pm/18979876",
+   "address": "3771 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-13-4-pm/18979876"
+    }
+   ],
+   "id": "a3fb0229a7c8",
    "date": "2026-12-13"
   },
   {
@@ -10172,6 +10416,26 @@
    "date": "2026-12-13"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-13T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-13-9-30-pm/19043681",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-13-9-30-pm/19043681"
+    }
+   ],
+   "id": "b99bd7312886",
+   "date": "2026-12-13"
+  },
+  {
    "title": "Ultimate Music Experience",
    "start": "2026-12-14T03:30:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -11288,6 +11552,26 @@
    "date": "2026-12-14"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-14T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-14-9-30-pm/19043680",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-14-9-30-pm/19043680"
+    }
+   ],
+   "id": "3897d4825465",
+   "date": "2026-12-14"
+  },
+  {
    "title": "ROUGE - The Sexiest Show in Vegas! - Las Vegas",
    "start": "2026-12-14T22:00:00-08:00",
    "venue": "The Strat Theater at Stratosphere",
@@ -12078,10 +12362,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mj-live-tickets/theater/2026-12-15-7-pm/17811619"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mj-live-tickets/theater/2026-12-15-7-pm/17811619"
     }
    ],
    "id": "cc302b76bd7e",
@@ -12105,6 +12385,30 @@
     }
    ],
    "id": "f15a5dbecc7d",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Now You See Me Live",
+   "start": "2026-12-15T19:00:00-08:00",
+   "venue": "David Copperfield Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-7-pm/18312552",
+   "address": "3799 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-7-pm/18312552"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-9-30-pm/18312553"
+    }
+   ],
+   "id": "f0d1bfce8e59",
    "date": "2026-12-15"
   },
   {
@@ -12596,23 +12900,23 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Now You See Me Live",
+   "title": "Steve Falcon",
    "start": "2026-12-15T21:30:00-08:00",
-   "venue": "David Copperfield Theater at MGM Grand",
+   "venue": "Underground Theater at MGM Grand",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-9-30-pm/18312553",
-   "address": "3799 South Las Vegas Boulevard",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-15-9-30-pm/19043679",
+   "address": "3799 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2026-12-15-9-30-pm/18312553"
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-15-9-30-pm/19043679"
     }
    ],
-   "id": "f0d1bfce8e59",
+   "id": "c781b54de9b7",
    "date": "2026-12-15"
   },
   {
@@ -13761,6 +14065,26 @@
     }
    ],
    "id": "8f08a804d0ef",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-16T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-16-8-pm/19043678",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-16-8-pm/19043678"
+    }
+   ],
+   "id": "7ba54edef76a",
    "date": "2026-12-16"
   },
   {
@@ -15225,6 +15549,30 @@
     }
    ],
    "id": "49564e16e57a",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-17T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-17-8-pm/19043677",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-17-8-pm/19043677"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-17-9-30-pm/19043676"
+    }
+   ],
+   "id": "120f30d4f533",
    "date": "2026-12-17"
   },
   {
@@ -16925,6 +17273,30 @@
     }
    ],
    "id": "fc29e69a1b58",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-18T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-18-8-pm/19043675",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-18-8-pm/19043675"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-18-9-30-pm/19043346"
+    }
+   ],
+   "id": "bdea6ea8f2ef",
    "date": "2026-12-18"
   },
   {
@@ -18960,6 +19332,30 @@
    "date": "2026-12-19"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-19T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-19-8-pm/19043344",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-19-8-pm/19043344"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-19-9-30-pm/19043674"
+    }
+   ],
+   "id": "7a8215ea9d0d",
+   "date": "2026-12-19"
+  },
+  {
    "title": "Thunder From Down Under - Las Vegas",
    "start": "2026-12-19T20:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -20848,6 +21244,30 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-20T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-20-8-pm/19043673",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-20-8-pm/19043673"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-20-9-30-pm/19043341"
+    }
+   ],
+   "id": "121fc346dc4a",
+   "date": "2026-12-20"
+  },
+  {
    "title": "Thunder From Down Under - Las Vegas",
    "start": "2026-12-20T20:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -22137,6 +22557,30 @@
     }
    ],
    "id": "b633fe035533",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-21T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-21-8-pm/19043343",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-21-8-pm/19043343"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-21-9-30-pm/19043672"
+    }
+   ],
+   "id": "f168a9248004",
    "date": "2026-12-21"
   },
   {
@@ -23553,6 +23997,30 @@
     }
    ],
    "id": "1ecbf2323345",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-22T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-22-8-pm/19043670",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-22-8-pm/19043670"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-22-9-30-pm/19043671"
+    }
+   ],
+   "id": "9ee22eb4d823",
    "date": "2026-12-22"
   },
   {
@@ -27752,6 +28220,26 @@
    "date": "2026-12-25"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-25T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-25-8-pm/19043669",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-25-8-pm/19043669"
+    }
+   ],
+   "id": "35dfe3f66c01",
+   "date": "2026-12-25"
+  },
+  {
    "title": "Zombie Burlesque - Las Vegas",
    "start": "2026-12-25T20:00:00-08:00",
    "venue": "V3 Theater at Planet Hollywood Resort and Casino",
@@ -29648,6 +30136,26 @@
    "date": "2026-12-26"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-26T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-26-9-30-pm/19043668",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-26-9-30-pm/19043668"
+    }
+   ],
+   "id": "e0e586d7f821",
+   "date": "2026-12-26"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2026-12-26T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -31456,6 +31964,26 @@
    "date": "2026-12-27"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-27T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-27-9-30-pm/19043667",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-27-9-30-pm/19043667"
+    }
+   ],
+   "id": "b91d2938dfb6",
+   "date": "2026-12-27"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2026-12-27T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -31806,6 +32334,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2026-12-28-5-pm/18518804"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2026-12-28-7-pm/18290031"
     },
     {
      "name": "seatgeek",
@@ -32324,26 +32856,6 @@
    "date": "2026-12-28"
   },
   {
-   "title": "V - The Ultimate Variety Show - Las Vegas",
-   "start": "2026-12-28T19:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2026-12-28-7-pm/18200663",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2026-12-28-7-pm/18200663"
-    }
-   ],
-   "id": "6a99d1bf6988",
-   "date": "2026-12-28"
-  },
-  {
    "title": "Vintage Vinyl Live - Las Vegas",
    "start": "2026-12-28T19:00:00-08:00",
    "venue": "Hard Rock Cafe Las Vegas",
@@ -32857,6 +33369,26 @@
     }
    ],
    "id": "01cd58153a04",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2026-12-28T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-28-9-30-pm/19043666",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-28-9-30-pm/19043666"
+    }
+   ],
+   "id": "d715615f91e8",
    "date": "2026-12-28"
   },
   {
@@ -34360,6 +34892,26 @@
    "date": "2026-12-29"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-29T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-29-9-30-pm/19043665",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-29-9-30-pm/19043665"
+    }
+   ],
+   "id": "bfbfb91dc65b",
+   "date": "2026-12-29"
+  },
+  {
    "title": "Laugh Factory with Willie Barcena",
    "start": "2026-12-29T22:00:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -35616,6 +36168,26 @@
    "date": "2026-12-30"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2026-12-30T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-30-8-pm/19043664",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-30-8-pm/19043664"
+    }
+   ],
+   "id": "7811468b5ce7",
+   "date": "2026-12-30"
+  },
+  {
    "title": "Taylor Dayne",
    "start": "2026-12-30T20:00:00-08:00",
    "venue": "Harrahs Showroom at Harrah's Las Vegas",
@@ -36640,6 +37212,26 @@
    "date": "2026-12-31"
   },
   {
+   "title": "Butch Bradley",
+   "start": "2026-12-31T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2026-12-31-6-30-pm/19040137",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2026-12-31-6-30-pm/19040137"
+    }
+   ],
+   "id": "b89096b05c31",
+   "date": "2026-12-31"
+  },
+  {
    "title": "Piano Man",
    "start": "2026-12-31T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -36801,26 +37393,6 @@
     }
    ],
    "id": "8ad342c5d00a",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Neon 93.1 New Year's Eve Party",
-   "start": "2026-12-31T19:00:00-08:00",
-   "venue": "Sams Town Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/neon-931-new-years-eve-party-tickets/las-vegas-nevada-sams-town-las-vegas-2026-12-31-7-pm/music-festival/19033437",
-   "address": "5111 Boulder Highway",
-   "postal_code": "89122",
-   "category": "Concerts",
-   "price": "",
-   "area": "East Las Vegas",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/neon-931-new-years-eve-party-tickets/las-vegas-nevada-sams-town-las-vegas-2026-12-31-7-pm/music-festival/19033437"
-    }
-   ],
-   "id": "45a3d3b7b7c3",
    "date": "2026-12-31"
   },
   {
@@ -37258,10 +37830,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2026-12-31-8-30-pm/17964672"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2026-12-31-10-30-pm/17964673"
     }
    ],
    "id": "1985dd29d6a5",
@@ -43556,6 +44124,26 @@
    "date": "2027-01-06"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-06T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-06-8-pm/19043663",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-06-8-pm/19043663"
+    }
+   ],
+   "id": "491fa273b0fb",
+   "date": "2027-01-06"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-06T20:00:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
@@ -44561,6 +45149,26 @@
     }
    ],
    "id": "ee02967086fb",
+   "date": "2027-01-07"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-07T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-07-9-30-pm/19043662",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-07-9-30-pm/19043662"
+    }
+   ],
+   "id": "66d854607739",
    "date": "2027-01-07"
   },
   {
@@ -45609,6 +46217,26 @@
     }
    ],
    "id": "f53320493f77",
+   "date": "2027-01-08"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-08T21:15:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-08-9-15-pm/19043661",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-08-9-15-pm/19043661"
+    }
+   ],
+   "id": "07306453ae93",
    "date": "2027-01-08"
   },
   {
@@ -46844,6 +47472,26 @@
    "date": "2027-01-09"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-09T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-09-9-30-pm/19043660",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-09-9-30-pm/19043660"
+    }
+   ],
+   "id": "4a67b9ff71fa",
+   "date": "2027-01-09"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-09T21:30:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -47781,6 +48429,26 @@
     }
    ],
    "id": "8da3385a75b6",
+   "date": "2027-01-10"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-10T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-10-9-30-pm/19043659",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-10-9-30-pm/19043659"
+    }
+   ],
+   "id": "ae9097caae28",
    "date": "2027-01-10"
   },
   {
@@ -49944,6 +50612,26 @@
    "date": "2027-01-13"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-13T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-13-8-pm/19043658",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-13-8-pm/19043658"
+    }
+   ],
+   "id": "ec99a5e29cda",
+   "date": "2027-01-13"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-13T20:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -51100,6 +51788,26 @@
    "date": "2027-01-14"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-14T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-14-9-30-pm/19043657",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-14-9-30-pm/19043657"
+    }
+   ],
+   "id": "42629c0266aa",
+   "date": "2027-01-14"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2027-01-14T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -51308,7 +52016,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -51317,11 +52025,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     }
    ],
    "id": "e812ef098014",
@@ -52497,6 +53205,26 @@
     }
    ],
    "id": "8306143b5e2d",
+   "date": "2027-01-15"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-15T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-15-9-30-pm/19043656",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-15-9-30-pm/19043656"
+    }
+   ],
+   "id": "93adcf926aae",
    "date": "2027-01-15"
   },
   {
@@ -54052,6 +54780,26 @@
    "date": "2027-01-16"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-16T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-16-9-30-pm/19043655",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-16-9-30-pm/19043655"
+    }
+   ],
+   "id": "04da1bb2b4d2",
+   "date": "2027-01-16"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2027-01-16T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -54368,7 +55116,7 @@
    "start": "2027-01-17T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -54377,11 +55125,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095"
     }
    ],
    "id": "903eaad7b46a",
@@ -55004,30 +55752,6 @@
    "date": "2027-01-17"
   },
   {
-   "title": "Magic Mike Live (18+)",
-   "start": "2027-01-17T19:30:00-08:00",
-   "venue": "SAHARA Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-17-7-30-pm/18684266",
-   "address": "2535 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-17-7-30-pm/18684266"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-17-10-pm/18684264"
-    }
-   ],
-   "id": "260c205aee07",
-   "date": "2027-01-17"
-  },
-  {
    "title": "Shin Lim - Las Vegas",
    "start": "2027-01-17T19:30:00-08:00",
    "venue": "Palazzo Theatre at The Venetian Resort",
@@ -55059,6 +55783,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-01-17-7-30-pm/concert/18307163"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-01-17-7-30-pm/concert/18307163"
@@ -55377,6 +56105,46 @@
     }
    ],
    "id": "f4d33db4ced5",
+   "date": "2027-01-17"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-17T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-17-9-30-pm/19043654",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-17-9-30-pm/19043654"
+    }
+   ],
+   "id": "39895dd54c9f",
+   "date": "2027-01-17"
+  },
+  {
+   "title": "Magic Mike Live (18+)",
+   "start": "2027-01-17T22:00:00-08:00",
+   "venue": "SAHARA Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-17-10-pm/18684264",
+   "address": "2535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-17-10-pm/18684264"
+    }
+   ],
+   "id": "260c205aee07",
    "date": "2027-01-17"
   },
   {
@@ -56085,6 +56853,26 @@
     }
    ],
    "id": "5d5d1b1bcc8e",
+   "date": "2027-01-18"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-18T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-18-9-30-pm/19043653",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-18-9-30-pm/19043653"
+    }
+   ],
+   "id": "de5dd142b6c5",
    "date": "2027-01-18"
   },
   {
@@ -57836,6 +58624,26 @@
    "date": "2027-01-20"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-20T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-20-8-pm/19043652",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-20-8-pm/19043652"
+    }
+   ],
+   "id": "c262430e161f",
+   "date": "2027-01-20"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-20T20:00:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
@@ -59124,6 +59932,26 @@
    "date": "2027-01-21"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-21T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-21-9-30-pm/19043651",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-21-9-30-pm/19043651"
+    }
+   ],
+   "id": "b7c600ad2343",
+   "date": "2027-01-21"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2027-01-21T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -59990,6 +60818,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-22-10-pm/18684261"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-22-10-pm/18684261"
     }
    ],
    "id": "b7c4e7eb211a",
@@ -60492,6 +61324,26 @@
    "date": "2027-01-22"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-22T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-22-9-30-pm/19043650",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-22-9-30-pm/19043650"
+    }
+   ],
+   "id": "e03e9a1d8415",
+   "date": "2027-01-22"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-22T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -60509,26 +61361,6 @@
     }
    ],
    "id": "dfe1e8545159",
-   "date": "2027-01-22"
-  },
-  {
-   "title": "X Country - Las Vegas",
-   "start": "2027-01-22T22:00:00-08:00",
-   "venue": "Harrahs Cabaret at Harrah's Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/x-country-tickets/dance/2027-01-22-10-pm/18638492",
-   "address": "3475 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/x-country-tickets/dance/2027-01-22-10-pm/18638492"
-    }
-   ],
-   "id": "ff5e5eb9e2cf",
    "date": "2027-01-22"
   },
   {
@@ -65932,6 +66764,26 @@
    "date": "2027-01-27"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-27T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-27-8-pm/19043649",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-27-8-pm/19043649"
+    }
+   ],
+   "id": "ed781e557846",
+   "date": "2027-01-27"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-27T20:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -67265,6 +68117,26 @@
     }
    ],
    "id": "ac32d708dce1",
+   "date": "2027-01-28"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-28T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-28-9-30-pm/19043648",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-28-9-30-pm/19043648"
+    }
+   ],
+   "id": "3ffa4ddf2c3b",
    "date": "2027-01-28"
   },
   {
@@ -68685,6 +69557,26 @@
     }
    ],
    "id": "a158d2121877",
+   "date": "2027-01-29"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-29T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-29-9-30-pm/19043647",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-29-9-30-pm/19043647"
+    }
+   ],
+   "id": "d129be5f8c02",
    "date": "2027-01-29"
   },
   {
@@ -70304,6 +71196,26 @@
    "date": "2027-01-30"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-01-30T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-30-9-30-pm/19043646",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-30-9-30-pm/19043646"
+    }
+   ],
+   "id": "97e491769d0b",
+   "date": "2027-01-30"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2027-01-30T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -71485,6 +72397,26 @@
     }
    ],
    "id": "9477964b0fe4",
+   "date": "2027-01-31"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-01-31T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-31-9-30-pm/19043645",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-01-31-9-30-pm/19043645"
+    }
+   ],
+   "id": "f626c2505dc4",
    "date": "2027-01-31"
   },
   {
@@ -72680,6 +73612,26 @@
    "date": "2027-02-02"
   },
   {
+   "title": "Seth Rudetsky - Las Vegas",
+   "start": "2027-02-02T19:00:00-08:00",
+   "venue": "Myron's at The Smith Center - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/seth-rudetsky-tickets/theater/2027-02-02-7-pm/18985330",
+   "address": "361 Symphony Park Avenue",
+   "postal_code": "89106",
+   "category": "Shows",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/seth-rudetsky-tickets/theater/2027-02-02-7-pm/18985330"
+    }
+   ],
+   "id": "c1cb7ba042b1",
+   "date": "2027-02-02"
+  },
+  {
    "title": "V - The Ultimate Variety Show - Las Vegas",
    "start": "2027-02-02T19:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -73840,6 +74792,26 @@
    "date": "2027-02-03"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-03T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-03-8-pm/19043644",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-03-8-pm/19043644"
+    }
+   ],
+   "id": "4b164486d20e",
+   "date": "2027-02-03"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-02-03T20:00:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
@@ -74796,7 +75768,7 @@
    "start": "2027-02-04T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -74805,11 +75777,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
     }
    ],
    "id": "1cd9f5159cdf",
@@ -75117,6 +76089,26 @@
     }
    ],
    "id": "9b6765ab7028",
+   "date": "2027-02-04"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-04T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-04-9-30-pm/19043643",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-04-9-30-pm/19043643"
+    }
+   ],
+   "id": "4b65016f12ed",
    "date": "2027-02-04"
   },
   {
@@ -75713,6 +76705,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-05-9-pm/18212529"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-05-11-pm/18518646"
     }
    ],
@@ -76093,6 +77089,26 @@
     }
    ],
    "id": "41649eaf7331",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Dogstar",
+   "start": "2027-02-05T19:30:00-08:00",
+   "venue": "The Stage at Zouk",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/dogstar-tickets/las-vegas-nevada-the-stage-at-zouk-2027-02-05-7-30-pm/concert/19043736",
+   "address": "3000 South Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/dogstar-tickets/las-vegas-nevada-the-stage-at-zouk-2027-02-05-7-30-pm/concert/19043736"
+    }
+   ],
+   "id": "72cdc6e605ca",
    "date": "2027-02-05"
   },
   {
@@ -76516,26 +77532,6 @@
    "date": "2027-02-05"
   },
   {
-   "title": "Las Vegas Live Comedy Club",
-   "start": "2027-02-05T21:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/las-vegas-live-comedy-club-tickets/comedy/2027-02-05-9-pm/18907003",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/las-vegas-live-comedy-club-tickets/comedy/2027-02-05-9-pm/18907003"
-    }
-   ],
-   "id": "7e7af1353330",
-   "date": "2027-02-05"
-  },
-  {
    "title": "Jeff Arcuri",
    "start": "2027-02-05T21:30:00-08:00",
    "venue": "Palazzo Theatre at The Venetian Resort",
@@ -76553,6 +77549,26 @@
     }
    ],
    "id": "160e56021135",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-05T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-05-9-30-pm/19043642",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-05-9-30-pm/19043642"
+    }
+   ],
+   "id": "11517094f68b",
    "date": "2027-02-05"
   },
   {
@@ -78188,6 +79204,26 @@
    "date": "2027-02-06"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-06T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-06-9-30-pm/19043641",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-06-9-30-pm/19043641"
+    }
+   ],
+   "id": "6592030f0fb3",
+   "date": "2027-02-06"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-02-06T21:30:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -79357,6 +80393,26 @@
     }
    ],
    "id": "59981f58b264",
+   "date": "2027-02-07"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-07T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-07-9-30-pm/19043640",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-07-9-30-pm/19043640"
+    }
+   ],
+   "id": "00d0419a3235",
    "date": "2027-02-07"
   },
   {
@@ -81704,6 +82760,26 @@
    "date": "2027-02-10"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-10T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-10-8-pm/19043639",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-10-8-pm/19043639"
+    }
+   ],
+   "id": "cab88e6744f4",
+   "date": "2027-02-10"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-02-10T20:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -83017,6 +84093,26 @@
     }
    ],
    "id": "b5bd1aa73440",
+   "date": "2027-02-11"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-11T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-11-9-30-pm/19043638",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-11-9-30-pm/19043638"
+    }
+   ],
+   "id": "1127c19cf6c1",
    "date": "2027-02-11"
   },
   {
@@ -84501,6 +85597,26 @@
     }
    ],
    "id": "e6f786ac133d",
+   "date": "2027-02-12"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-12T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-12-9-30-pm/19043637",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-12-9-30-pm/19043637"
+    }
+   ],
+   "id": "48a77f8bb8c8",
    "date": "2027-02-12"
   },
   {
@@ -86196,6 +87312,26 @@
    "date": "2027-02-13"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-13T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-13-9-30-pm/19043636",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-13-9-30-pm/19043636"
+    }
+   ],
+   "id": "5bbfe780dfe2",
+   "date": "2027-02-13"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-02-13T21:30:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
@@ -87881,6 +89017,26 @@
     }
    ],
    "id": "5a84148fef03",
+   "date": "2027-02-15"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-15T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-15-9-30-pm/19043633",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-15-9-30-pm/19043633"
+    }
+   ],
+   "id": "5ae5b88b4e89",
    "date": "2027-02-15"
   },
   {
@@ -89768,6 +90924,26 @@
    "date": "2027-02-17"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-17T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-17-8-pm/19043631",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-17-8-pm/19043631"
+    }
+   ],
+   "id": "1b2d66edf954",
+   "date": "2027-02-17"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-02-17T20:00:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
@@ -91212,6 +92388,26 @@
    "date": "2027-02-18"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-18T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-18-9-30-pm/19043629",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-18-9-30-pm/19043629"
+    }
+   ],
+   "id": "c08e5e2999c3",
+   "date": "2027-02-18"
+  },
+  {
    "title": "X Rocks - Las Vegas",
    "start": "2027-02-18T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -92060,7 +93256,7 @@
    "date": "2027-02-19"
   },
   {
-   "title": "The Fab Fourever - Beatles Tribute",
+   "title": "The Fab Four: Tribute to the Beatles' A Hard Day's Night",
    "start": "2027-02-19T19:00:00-08:00",
    "venue": "South Point Hotel Casino",
    "source": "seatgeek",
@@ -92076,7 +93272,7 @@
      "url": "https://seatgeek.com/fourever-fab-a-tribute-to-the-beatles-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-19-7-pm/concert/18774690"
     }
    ],
-   "id": "8ddfcbfff125",
+   "id": "90ab904eb2c7",
    "date": "2027-02-19"
   },
   {
@@ -92440,6 +93636,26 @@
    "date": "2027-02-19"
   },
   {
+   "title": "Fortune Feimster",
+   "start": "2027-02-19T20:00:00-08:00",
+   "venue": "Pearl Concert Theater at Palms Casino Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/fortune-feimster-tickets/comedy/2027-02-19-8-pm/19037791",
+   "address": "4321 West Flamingo Road",
+   "postal_code": "89103",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/fortune-feimster-tickets/comedy/2027-02-19-8-pm/19037791"
+    }
+   ],
+   "id": "369f81fb246b",
+   "date": "2027-02-19"
+  },
+  {
    "title": "Mary J. Blige (Rescheduled from 9/6/26)",
    "start": "2027-02-19T20:00:00-08:00",
    "venue": "Dolby Live at Park MGM",
@@ -92705,6 +93921,26 @@
     }
    ],
    "id": "84cfd51f63b1",
+   "date": "2027-02-19"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-19T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-19-9-30-pm/19043628",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-19-9-30-pm/19043628"
+    }
+   ],
+   "id": "62309a6efc07",
    "date": "2027-02-19"
   },
   {
@@ -93584,7 +94820,7 @@
    "date": "2027-02-20"
   },
   {
-   "title": "The Fab Fourever - Beatles Tribute",
+   "title": "The Fab Four: Tribute to the Beatles' A Hard Day's Night",
    "start": "2027-02-20T19:00:00-08:00",
    "venue": "South Point Hotel Casino",
    "source": "seatgeek",
@@ -93600,7 +94836,7 @@
      "url": "https://seatgeek.com/fourever-fab-a-tribute-to-the-beatles-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-20-7-pm/concert/18774698"
     }
    ],
-   "id": "a05a38f26314",
+   "id": "7dca941f3bc6",
    "date": "2027-02-20"
   },
   {
@@ -94920,7 +96156,7 @@
    "date": "2027-02-21"
   },
   {
-   "title": "The Fab Fourever - Beatles Tribute",
+   "title": "The Fab Four: Tribute to the Beatles' A Hard Day's Night",
    "start": "2027-02-21T19:00:00-08:00",
    "venue": "South Point Hotel Casino",
    "source": "seatgeek",
@@ -94936,7 +96172,7 @@
      "url": "https://seatgeek.com/fourever-fab-a-tribute-to-the-beatles-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-21-7-pm/concert/18774695"
     }
    ],
-   "id": "b6d8e0617298",
+   "id": "aeb30c21d35b",
    "date": "2027-02-21"
   },
   {
@@ -97284,26 +98520,6 @@
    "date": "2027-02-24"
   },
   {
-   "title": "BattleBots - Las Vegas",
-   "start": "2027-02-24T18:00:00-08:00",
-   "venue": "BattleBots Arena Behind Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/battlebots-tickets/theater/2027-02-24-6-pm/18651330",
-   "address": "4165 Koval Lane",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/battlebots-tickets/theater/2027-02-24-6-pm/18651330"
-    }
-   ],
-   "id": "aafd43893903",
-   "date": "2027-02-24"
-  },
-  {
    "title": "Donny Osmond",
    "start": "2027-02-24T18:00:00-08:00",
    "venue": "Donny Pre-show Vip Lounge",
@@ -97315,6 +98531,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/donny-osmond-tickets/las-vegas-nevada-donny-pre-show-vip-lounge-2027-02-24-6-pm/concert/18537444"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/donny-osmond-tickets/las-vegas-nevada-donny-pre-show-vip-lounge-2027-02-24-6-pm/concert/18537444"
@@ -98009,6 +99229,26 @@
     }
    ],
    "id": "bd49e1d50995",
+   "date": "2027-02-24"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-24T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-24-8-pm/19043627",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-24-8-pm/19043627"
+    }
+   ],
+   "id": "b50869719dcb",
    "date": "2027-02-24"
   },
   {
@@ -99341,6 +100581,26 @@
     }
    ],
    "id": "653c4e09af10",
+   "date": "2027-02-25"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-25T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-25-9-30-pm/19043626",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-25-9-30-pm/19043626"
+    }
+   ],
+   "id": "02ec4d89f32d",
    "date": "2027-02-25"
   },
   {
@@ -100932,6 +102192,26 @@
    "date": "2027-02-26"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-02-26T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-26-9-30-pm/19043625",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-26-9-30-pm/19043625"
+    }
+   ],
+   "id": "7c994470e09e",
+   "date": "2027-02-26"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-26T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -101936,6 +103216,26 @@
    "date": "2027-02-27"
   },
   {
+   "title": "The Budos Band",
+   "start": "2027-02-27T19:00:00-08:00",
+   "venue": "Sinwave",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-budos-band-tickets/las-vegas-nevada-sinwave-2027-02-27-7-pm/concert/19043076",
+   "address": "1412 S Main St",
+   "postal_code": "89104",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-budos-band-tickets/las-vegas-nevada-sinwave-2027-02-27-7-pm/concert/19043076"
+    }
+   ],
+   "id": "baf02f2acd1c",
+   "date": "2027-02-27"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-02-27T19:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -102609,6 +103909,26 @@
     }
    ],
    "id": "47129a12eb4c",
+   "date": "2027-02-27"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-27T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-27-9-30-pm/19043624",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-27-9-30-pm/19043624"
+    }
+   ],
+   "id": "6810735f1762",
    "date": "2027-02-27"
   },
   {
@@ -103789,6 +105109,26 @@
     }
    ],
    "id": "247eb7beea3b",
+   "date": "2027-02-28"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-02-28T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-28-9-30-pm/19043623",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-02-28-9-30-pm/19043623"
+    }
+   ],
+   "id": "3cec254cc921",
    "date": "2027-02-28"
   },
   {
@@ -106280,6 +107620,26 @@
    "date": "2027-03-03"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-03-03T20:00:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-03-8-pm/19043622",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-03-8-pm/19043622"
+    }
+   ],
+   "id": "e0febd07cabd",
+   "date": "2027-03-03"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-03-03T20:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -107613,6 +108973,26 @@
     }
    ],
    "id": "71cfe697f6cf",
+   "date": "2027-03-04"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-03-04T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-04-9-30-pm/19043621",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-04-9-30-pm/19043621"
+    }
+   ],
+   "id": "96561f39fe61",
    "date": "2027-03-04"
   },
   {
@@ -109133,6 +110513,26 @@
     }
    ],
    "id": "eef335cef766",
+   "date": "2027-03-05"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-03-05T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-05-9-30-pm/19043620",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-05-9-30-pm/19043620"
+    }
+   ],
+   "id": "a72a02c449ab",
    "date": "2027-03-05"
   },
   {
@@ -110728,6 +112128,26 @@
    "date": "2027-03-06"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-03-06T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-06-9-30-pm/19043619",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-06-9-30-pm/19043619"
+    }
+   ],
+   "id": "bbd4f850e98a",
+   "date": "2027-03-06"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-03-06T21:30:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater Parking",
@@ -111940,6 +113360,26 @@
    "date": "2027-03-07"
   },
   {
+   "title": "Steve Falcon",
+   "start": "2027-03-07T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-07-9-30-pm/19043618",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-07-9-30-pm/19043618"
+    }
+   ],
+   "id": "e66710f32f71",
+   "date": "2027-03-07"
+  },
+  {
    "title": "Kev Orkian",
    "start": "2027-03-07T22:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -112721,6 +114161,26 @@
     }
    ],
    "id": "c18671473398",
+   "date": "2027-03-08"
+  },
+  {
+   "title": "Steve Falcon",
+   "start": "2027-03-08T21:30:00-08:00",
+   "venue": "Underground Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-08-9-30-pm/19043616",
+   "address": "3799 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-08-9-30-pm/19043616"
+    }
+   ],
+   "id": "4ac777199438",
    "date": "2027-03-08"
   },
   {
