@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:06:15+00:00",
+ "generated": "2026-12-19T13:00:35+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,7 +32,7 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 7235
+   "count": 7292
   },
   {
    "source": "vegas4locals",
@@ -90,30 +90,6 @@
    ],
    "id": "d178409693dc",
    "date": "2026-12-18"
-  },
-  {
-   "title": "The Players Era Womens Basketball Showcase - All Session Pass",
-   "start": "2026-12-19T03:30:00-08:00",
-   "venue": "Michelob ULTRA Arena at Mandalay Bay Resort & Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/players-era-womens-championship-tickets/ncaa-womens-basketball/2026-12-19-3-30-am/18548710",
-   "address": "3950 S Las Vegas Blvd, Mandalay Bay Rd",
-   "postal_code": "89119",
-   "category": "Sports",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/players-era-womens-championship-tickets/ncaa-womens-basketball/2026-12-19-3-30-am/18548710"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/players-era-womens-championship-tickets/ncaa-womens-basketball/2026-12-19-3-pm/18548712"
-    }
-   ],
-   "id": "718564da22b0",
-   "date": "2026-12-19"
   },
   {
    "title": "Enchant Las Vegas 2026",
@@ -569,6 +545,26 @@
     }
    ],
    "id": "32a311feb814",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "The Players Era Womens Basketball Showcase - Session 1",
+   "start": "2026-12-19T15:00:00-08:00",
+   "venue": "Michelob ULTRA Arena at Mandalay Bay Resort & Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/players-era-womens-championship-tickets/ncaa-womens-basketball/2026-12-19-3-pm/18548712",
+   "address": "3950 S Las Vegas Blvd, Mandalay Bay Rd",
+   "postal_code": "89119",
+   "category": "Sports",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/players-era-womens-championship-tickets/ncaa-womens-basketball/2026-12-19-3-pm/18548712"
+    }
+   ],
+   "id": "718564da22b0",
    "date": "2026-12-19"
   },
   {
@@ -3886,10 +3882,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/criss-angel-tickets/theater/2026-12-20-7-pm/18177909"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/criss-angel-tickets/theater/2026-12-20-7-pm/18177909"
     }
    ],
    "id": "80275fd1630f",
@@ -4189,6 +4181,26 @@
     }
    ],
    "id": "57ac9d2f1503",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "V - The Ultimate Variety Show - Las Vegas",
+   "start": "2026-12-20T19:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2026-12-20-7-pm/18200647",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2026-12-20-7-pm/18200647"
+    }
+   ],
+   "id": "dec19f26da36",
    "date": "2026-12-20"
   },
   {
@@ -7017,10 +7029,6 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2026-12-22-8-pm/18403225"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2026-12-22-10-pm/18403224"
     }
    ],
@@ -7771,6 +7779,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-22-8-pm/19043670"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2026-12-22-8-pm/19043670"
@@ -11010,10 +11022,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/chippendales-tickets/dance/2026-12-24-10-pm/17885594"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/chippendales-tickets/dance/2026-12-24-10-pm/17885594"
     }
    ],
    "id": "d8bb8c8e8518",
@@ -11281,6 +11289,26 @@
     }
    ],
    "id": "495c5fa68dbd",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "X Burlesque - Las Vegas",
+   "start": "2026-12-24T22:00:00-08:00",
+   "venue": "Bugsy's Cabaret at Flamingo",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/x-burlesque-tickets/theater/2026-12-24-10-pm/17839906",
+   "address": "3555 Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/x-burlesque-tickets/theater/2026-12-24-10-pm/17839906"
+    }
+   ],
+   "id": "b92a25198213",
    "date": "2026-12-24"
   },
   {
@@ -13782,10 +13810,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2026-12-26-9-pm/concert/18533631"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2026-12-26-9-pm/concert/18533631"
     }
    ],
    "id": "6bb140c00e06",
@@ -13830,6 +13854,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2026-12-26-6-30-pm/17768061"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2026-12-26-9-pm/17768062"
     },
     {
      "name": "seatgeek",
@@ -15149,6 +15177,26 @@
     }
    ],
    "id": "2258b623bb53",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "MYTHM",
+   "start": "2026-12-26T23:55:00-08:00",
+   "venue": "Discopussy",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/mythm-tickets/las-vegas-nevada-discopussy-2026-12-26-11-55-pm/concert/19079169",
+   "address": "512 Fremont St",
+   "postal_code": "89101",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mythm-tickets/las-vegas-nevada-discopussy-2026-12-26-11-55-pm/concert/19079169"
+    }
+   ],
+   "id": "7aa4c71f893c",
    "date": "2026-12-26"
   },
   {
@@ -16622,13 +16670,29 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/tape-face-tickets/comedy/2026-12-27-7-30-pm/17971533"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tape-face-tickets/comedy/2026-12-27-7-30-pm/17971533"
     }
    ],
    "id": "c47d5b901a3b",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "The Mentalist - Las Vegas",
+   "start": "2026-12-27T19:30:00-08:00",
+   "venue": "V2 Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-mentalist-tickets/theater/2026-12-27-7-30-pm/18213535",
+   "address": "3363 Las Vegas Blvd. Sout",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-mentalist-tickets/theater/2026-12-27-7-30-pm/18213535"
+    }
+   ],
+   "id": "0d99102d5b81",
    "date": "2026-12-27"
   },
   {
@@ -17101,6 +17165,26 @@
     }
    ],
    "id": "e1dfca5f3d64",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Drinkurwater",
+   "start": "2026-12-27T23:55:00-08:00",
+   "venue": "Discopussy",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/drinkurwater-tickets/las-vegas-nevada-discopussy-2026-12-27-11-55-pm/concert/19074732",
+   "address": "512 Fremont St",
+   "postal_code": "89101",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/drinkurwater-tickets/las-vegas-nevada-discopussy-2026-12-27-11-55-pm/concert/19074732"
+    }
+   ],
+   "id": "496e5228e53b",
    "date": "2026-12-27"
   },
   {
@@ -18308,26 +18392,6 @@
    "date": "2026-12-28"
   },
   {
-   "title": "Carrot Top",
-   "start": "2026-12-28T20:00:00-08:00",
-   "venue": "Atrium Showroom at Luxor Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/carrot-top-tickets/comedy/2026-12-28-8-pm/17668113",
-   "address": "3900 Las Vegas Blvd Soouth",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/carrot-top-tickets/comedy/2026-12-28-8-pm/17668113"
-    }
-   ],
-   "id": "45246fa44503",
-   "date": "2026-12-28"
-  },
-  {
    "title": "Chippendales - Las Vegas",
    "start": "2026-12-28T20:00:00-08:00",
    "venue": "Chippendales Theater at Planet Hollywood",
@@ -18399,6 +18463,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/penn-teller-tickets/comedy/2026-12-28-8-pm/18166298"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/penn-teller-tickets/comedy/2026-12-28-8-pm/18166298"
@@ -24388,6 +24456,30 @@
    "date": "2027-01-01"
   },
   {
+   "title": "Popovich Comedy Pet Theater",
+   "start": "2027-01-01T14:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-01-2-30-pm/19103387",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-01-2-30-pm/19103387"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-01-4-pm/18717265"
+    }
+   ],
+   "id": "a5bc5c04cb55",
+   "date": "2027-01-01"
+  },
+  {
    "title": "Mac King",
    "start": "2027-01-01T15:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -24513,26 +24605,6 @@
     }
    ],
    "id": "56f35cdbaf6c",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
-   "start": "2027-01-01T16:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-01-4-pm/18717265",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-01-4-pm/18717265"
-    }
-   ],
-   "id": "a5bc5c04cb55",
    "date": "2027-01-01"
   },
   {
@@ -24806,10 +24878,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2027-01-01-6-30-pm/concert/18670217"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/awakening-tickets/las-vegas-nevada-awakening-theater-at-wynn-las-vegas-2027-01-01-9-pm/concert/18896794"
     },
     {
      "name": "seatgeek",
@@ -25338,6 +25406,14 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-10-pm/18618232"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-10-pm/19103225"
     }
    ],
    "id": "842b1fc2580b",
@@ -25832,6 +25908,26 @@
    "date": "2027-01-01"
   },
   {
+   "title": "Las Vegas Live Comedy Club",
+   "start": "2027-01-01T21:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/las-vegas-live-comedy-club-tickets/comedy/2027-01-01-9-pm/18906982",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/las-vegas-live-comedy-club-tickets/comedy/2027-01-01-9-pm/18906982"
+    }
+   ],
+   "id": "4b04d2b515b5",
+   "date": "2027-01-01"
+  },
+  {
    "title": "Sexxy The Show",
    "start": "2027-01-01T21:00:00-08:00",
    "venue": "Mandalay Bay",
@@ -26168,6 +26264,30 @@
    "date": "2027-01-02"
   },
   {
+   "title": "Popovich Comedy Pet Theater",
+   "start": "2027-01-02T14:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-02-2-30-pm/19103388",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-02-2-30-pm/19103388"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-02-4-pm/18717266"
+    }
+   ],
+   "id": "dfb37ccba87f",
+   "date": "2027-01-02"
+  },
+  {
    "title": "Mac King",
    "start": "2027-01-02T15:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -26293,26 +26413,6 @@
     }
    ],
    "id": "e11a227e01b7",
-   "date": "2027-01-02"
-  },
-  {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
-   "start": "2027-01-02T16:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-02-4-pm/18717266",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-02-4-pm/18717266"
-    }
-   ],
-   "id": "dfb37ccba87f",
    "date": "2027-01-02"
   },
   {
@@ -28128,20 +28228,24 @@
    "date": "2027-01-03"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-03T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-03-2-30-pm/18717267",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-03-2-30-pm/18717267",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-03-2-30-pm/18717267"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-03-2-30-pm/18717267"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-03-4-pm/19103386"
     }
    ],
    "id": "5a9219ac626c",
@@ -29268,6 +29372,26 @@
    "date": "2027-01-04"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-01-04T06:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-04-6-30-am/19100010",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-04-6-30-am/19100010"
+    }
+   ],
+   "id": "e3196fe6adb5",
+   "date": "2027-01-04"
+  },
+  {
    "title": "Eiffel Tower Experience - Las Vegas",
    "start": "2027-01-04T12:00:00-08:00",
    "venue": "Le Theatre Des Arts at Paris Las Vegas",
@@ -29569,26 +29693,6 @@
     }
    ],
    "id": "3fb00622a13f",
-   "date": "2027-01-04"
-  },
-  {
-   "title": "Laugh Factory",
-   "start": "2027-01-04T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-04-6-30-pm/19100010",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-04-6-30-pm/19100010"
-    }
-   ],
-   "id": "e3196fe6adb5",
    "date": "2027-01-04"
   },
   {
@@ -30121,6 +30225,26 @@
     }
    ],
    "id": "f935b5b5c91f",
+   "date": "2027-01-04"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-01-04T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-04-9-30-pm/19104183",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-04-9-30-pm/19104183"
+    }
+   ],
+   "id": "5072990ce93a",
    "date": "2027-01-04"
   },
   {
@@ -31852,6 +31976,26 @@
    "date": "2027-01-06"
   },
   {
+   "title": "Don Toliver",
+   "start": "2027-01-06T22:30:00-08:00",
+   "venue": "XS Nightclub at Encore",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/don-toliver-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-06-10-30-pm/concert/19095268",
+   "address": "3131 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/don-toliver-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-06-10-30-pm/concert/19095268"
+    }
+   ],
+   "id": "a33ffeca2eb5",
+   "date": "2027-01-06"
+  },
+  {
    "title": "Omaha Supernovas at Vegas Thrill",
    "start": "2027-01-07T03:30:00-08:00",
    "venue": "Lee's Family Forum",
@@ -33004,6 +33148,26 @@
    "date": "2027-01-07"
   },
   {
+   "title": "RL Grime",
+   "start": "2027-01-07T22:30:00-08:00",
+   "venue": "Zouk Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rl-grime-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-07-10-30-pm/concert/19079052",
+   "address": "3000 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rl-grime-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-07-10-30-pm/concert/19079052"
+    }
+   ],
+   "id": "c68197db9a62",
+   "date": "2027-01-07"
+  },
+  {
    "title": "Real Bodies - Las Vegas",
    "start": "2027-01-08T03:30:00-08:00",
    "venue": "Horseshoe Las Vegas",
@@ -33132,20 +33296,20 @@
    "date": "2027-01-08"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-08T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-08-2-30-pm/18906614",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-08-2-30-pm/18906614",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-08-2-30-pm/18906614"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-08-2-30-pm/18906614"
     }
    ],
    "id": "e30d1db65a84",
@@ -34152,26 +34316,6 @@
    "date": "2027-01-08"
   },
   {
-   "title": "Club 90s",
-   "start": "2027-01-08T21:00:00-08:00",
-   "venue": "Brooklyn Bowl Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/club-90s-tickets/las-vegas-nevada-brooklyn-bowl-las-vegas-2027-01-08-9-pm/concert/19049278",
-   "address": "3545 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Concerts",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/club-90s-tickets/las-vegas-nevada-brooklyn-bowl-las-vegas-2027-01-08-9-pm/concert/19049278"
-    }
-   ],
-   "id": "ecec78447434",
-   "date": "2027-01-08"
-  },
-  {
    "title": "Delirious Comedy Club",
    "start": "2027-01-08T21:00:00-08:00",
    "venue": "Delirious Comedy Club - Silver Sevens Hotel and Casino",
@@ -34389,6 +34533,26 @@
     }
    ],
    "id": "5f7505f7c3e4",
+   "date": "2027-01-08"
+  },
+  {
+   "title": "Ty Dolla $ign",
+   "start": "2027-01-08T22:30:00-08:00",
+   "venue": "Zouk Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ty-dolla-ign-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-08-10-30-pm/concert/19079051",
+   "address": "3000 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ty-dolla-ign-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-08-10-30-pm/concert/19079051"
+    }
+   ],
+   "id": "b176d1a27307",
    "date": "2027-01-08"
   },
   {
@@ -34616,20 +34780,20 @@
    "date": "2027-01-09"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-09T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-09-2-30-pm/18906609",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-09-2-30-pm/18906609",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-09-2-30-pm/18906609"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-09-2-30-pm/18906609"
     }
    ],
    "id": "461f25fccdce",
@@ -36328,20 +36492,20 @@
    "date": "2027-01-10"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-10T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-10-2-30-pm/18906612",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-10-2-30-pm/18906612",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-10-2-30-pm/18906612"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-10-2-30-pm/18906612"
     }
    ],
    "id": "846a200518ca",
@@ -38032,6 +38196,26 @@
    "date": "2027-01-11"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
+   "start": "2027-01-11T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-11-9-30-pm/19104182",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-11-9-30-pm/19104182"
+    }
+   ],
+   "id": "459b8a679e66",
+   "date": "2027-01-11"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-11T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -38152,20 +38336,20 @@
    "date": "2027-01-12"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-12T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-12-2-30-pm/18781790",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-12-2-30-pm/18781790",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-12-2-30-pm/18781790"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-12-2-30-pm/18781790"
     }
    ],
    "id": "276b5c8e8086",
@@ -38270,10 +38454,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-12-5-30-pm/18418272"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-12-7-pm/18756895"
     }
    ],
    "id": "4849cbd2a2c2",
@@ -39632,7 +39812,7 @@
    "start": "2027-01-13T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -39641,11 +39821,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
     }
    ],
    "id": "6ab9ee86f243",
@@ -41516,20 +41696,20 @@
    "date": "2027-01-15"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-15T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-15-2-30-pm/18781822",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-15-2-30-pm/18781822",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-15-2-30-pm/18781822"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-15-2-30-pm/18781822"
     }
    ],
    "id": "6f12930ebbc3",
@@ -42745,30 +42925,14 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-01-15-8-pm/18498934"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-01-15-10-pm/18498803"
     }
    ],
    "id": "71cfcce17fd0",
-   "date": "2027-01-15"
-  },
-  {
-   "title": "Zombie Burlesque - Las Vegas",
-   "start": "2027-01-15T20:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-01-15-8-pm/18775126",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-01-15-8-pm/18775126"
-    }
-   ],
-   "id": "f2e4cc83e14c",
    "date": "2027-01-15"
   },
   {
@@ -43080,6 +43244,26 @@
    "date": "2027-01-15"
   },
   {
+   "title": "Devault",
+   "start": "2027-01-15T22:30:00-08:00",
+   "venue": "LIV Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/devault-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-15-10-30-pm/concert/19079102",
+   "address": "2777 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/devault-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-15-10-30-pm/concert/19079102"
+    }
+   ],
+   "id": "75f9db28e190",
+   "date": "2027-01-15"
+  },
+  {
    "title": "Fantasy - Las Vegas",
    "start": "2027-01-15T22:30:00-08:00",
    "venue": "Luxor Theater",
@@ -43332,20 +43516,20 @@
    "date": "2027-01-16"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-16T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-16-2-30-pm/18781768",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-16-2-30-pm/18781768",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-16-2-30-pm/18781768"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-16-2-30-pm/18781768"
     }
    ],
    "id": "9110c5bb7f70",
@@ -45084,6 +45268,26 @@
    "date": "2027-01-16"
   },
   {
+   "title": "Kehlani",
+   "start": "2027-01-16T22:30:00-08:00",
+   "venue": "LIV Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/kehlani-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-16-10-30-pm/concert/19079104",
+   "address": "2777 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/kehlani-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-16-10-30-pm/concert/19079104"
+    }
+   ],
+   "id": "ee65a240dd31",
+   "date": "2027-01-16"
+  },
+  {
    "title": "Sofi Tukker",
    "start": "2027-01-16T22:30:00-08:00",
    "venue": "XS Nightclub at Encore",
@@ -45320,20 +45524,20 @@
    "date": "2027-01-17"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-17T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-17-2-30-pm/18905793",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-17-2-30-pm/18905793",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-17-2-30-pm/18905793"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-17-2-30-pm/18905793"
     }
    ],
    "id": "852483efe792",
@@ -47524,6 +47728,26 @@
    "date": "2027-01-18"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
+   "start": "2027-01-18T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-18-9-30-pm/19104181",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-18-9-30-pm/19104181"
+    }
+   ],
+   "id": "4818a99a1004",
+   "date": "2027-01-18"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-01-18T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -47684,20 +47908,20 @@
    "date": "2027-01-19"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-19T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-19-2-30-pm/18781824",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-19-2-30-pm/18781824",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-19-2-30-pm/18781824"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-19-2-30-pm/18781824"
     }
    ],
    "id": "8a6d5e8fb074",
@@ -47802,10 +48026,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-19-5-30-pm/18418281"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-19-7-pm/18777410"
     }
    ],
    "id": "fb5297418753",
@@ -50146,10 +50366,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-21-5-30-pm/18418283"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-21-7-pm/18777411"
     }
    ],
    "id": "67c0d36b3335",
@@ -50832,7 +51048,7 @@
    "start": "2027-01-21T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706105",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706103",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -50841,11 +51057,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706105"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706103"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706103"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706105"
     }
    ],
    "id": "d78fd6635b01",
@@ -51544,20 +51760,20 @@
    "date": "2027-01-22"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-22T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-22-2-30-pm/18781778",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-22-2-30-pm/18781778",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-22-2-30-pm/18781778"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-22-2-30-pm/18781778"
     }
    ],
    "id": "2d1a13a8926b",
@@ -52716,26 +52932,6 @@
    "date": "2027-01-22"
   },
   {
-   "title": "Spin Doctors",
-   "start": "2027-01-22T20:00:00-08:00",
-   "venue": "The Showroom at the Golden Nugget Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/spin-doctors-tickets/las-vegas-nevada-the-showroom-at-the-golden-nugget-las-vegas-2027-01-22-8-pm/concert/18717098",
-   "address": "301 Fremont Street",
-   "postal_code": "89101",
-   "category": "Concerts",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/spin-doctors-tickets/las-vegas-nevada-the-showroom-at-the-golden-nugget-las-vegas-2027-01-22-8-pm/concert/18717098"
-    }
-   ],
-   "id": "929a41e45bb8",
-   "date": "2027-01-22"
-  },
-  {
    "title": "Thunder From Down Under - Las Vegas",
    "start": "2027-01-22T20:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -53068,6 +53264,26 @@
    "date": "2027-01-22"
   },
   {
+   "title": "Tape B",
+   "start": "2027-01-22T22:30:00-08:00",
+   "venue": "Zouk Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/tape-b-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-22-10-30-pm/concert/19079053",
+   "address": "3000 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/tape-b-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-22-10-30-pm/concert/19079053"
+    }
+   ],
+   "id": "e4c713a0381d",
+   "date": "2027-01-22"
+  },
+  {
    "title": "Real Bodies - Las Vegas",
    "start": "2027-01-23T03:30:00-08:00",
    "venue": "Horseshoe Las Vegas",
@@ -53304,20 +53520,20 @@
    "date": "2027-01-23"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-23T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-23-2-30-pm/18781800",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-23-2-30-pm/18781800",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-23-2-30-pm/18781800"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-23-2-30-pm/18781800"
     }
    ],
    "id": "ad9b1f5e5a74",
@@ -54280,6 +54496,26 @@
    "date": "2027-01-23"
   },
   {
+   "title": "Gordie Brown",
+   "start": "2027-01-23T19:30:00-08:00",
+   "venue": "The Showroom at the Golden Nugget Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-01-23-7-30-pm/18848719",
+   "address": "301 Fremont Street",
+   "postal_code": "89101",
+   "category": "Comedy",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-01-23-7-30-pm/18848719"
+    }
+   ],
+   "id": "f9d6a9fa463a",
+   "date": "2027-01-23"
+  },
+  {
    "title": "Magic Mike Live (18+)",
    "start": "2027-01-23T19:30:00-08:00",
    "venue": "SAHARA Las Vegas",
@@ -54359,10 +54595,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-01-23-7-30-pm/concert/18307174"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-01-23-7-30-pm/concert/18307174"
@@ -55112,6 +55344,26 @@
    "date": "2027-01-23"
   },
   {
+   "title": "Meek Mill",
+   "start": "2027-01-23T22:30:00-08:00",
+   "venue": "Zouk Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/meek-mill-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-23-10-30-pm/concert/19079054",
+   "address": "3000 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/meek-mill-tickets/las-vegas-nevada-zouk-nightclub-2-2027-01-23-10-30-pm/concert/19079054"
+    }
+   ],
+   "id": "7b8731558fe5",
+   "date": "2027-01-23"
+  },
+  {
    "title": "Metro Boomin",
    "start": "2027-01-23T22:30:00-08:00",
    "venue": "LIV Nightclub - Las Vegas",
@@ -55396,20 +55648,20 @@
    "date": "2027-01-24"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-24T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-24-2-30-pm/18905798",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-24-2-30-pm/18905798",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-24-2-30-pm/18905798"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-24-2-30-pm/18905798"
     }
    ],
    "id": "c9acc303ce4c",
@@ -55885,30 +56137,14 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-24-7-pm/18760156"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-24-9-30-pm/18759818"
     }
    ],
    "id": "a2a520e7eba7",
-   "date": "2027-01-24"
-  },
-  {
-   "title": "Criss Angel - Las Vegas",
-   "start": "2027-01-24T19:00:00-08:00",
-   "venue": "Criss Angel Theater at Planet Hollywood",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/criss-angel-tickets/theater/2027-01-24-7-pm/18640514",
-   "address": "3667 Las Vegas Boulevard South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/criss-angel-tickets/theater/2027-01-24-7-pm/18640514"
-    }
-   ],
-   "id": "4082ffff177d",
    "date": "2027-01-24"
   },
   {
@@ -55926,29 +56162,13 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-01-24-7-pm/18987077"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-01-24-7-pm/18987077"
     }
    ],
    "id": "ea6a39480781",
-   "date": "2027-01-24"
-  },
-  {
-   "title": "ELVIS: Spirit of the King",
-   "start": "2027-01-24T19:00:00-08:00",
-   "venue": "Notoriety",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/elvis-spirit-of-the-king-tickets/las-vegas-nevada-notoriety-2027-01-24-7-pm/concert/18973527",
-   "address": "450 East Fremont Street",
-   "postal_code": "89101",
-   "category": "Shows",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/elvis-spirit-of-the-king-tickets/las-vegas-nevada-notoriety-2027-01-24-7-pm/concert/18973527"
-    }
-   ],
-   "id": "db7397433313",
    "date": "2027-01-24"
   },
   {
@@ -56027,6 +56247,10 @@
    "price": "",
    "area": "Southwest",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-01-24-7-pm/concert/18977721"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-01-24-7-pm/concert/18977721"
@@ -56113,26 +56337,6 @@
     }
    ],
    "id": "7306eaf8d891",
-   "date": "2027-01-24"
-  },
-  {
-   "title": "WOW - The Vegas Spectacular - Las Vegas",
-   "start": "2027-01-24T19:00:00-08:00",
-   "venue": "Rio Showroom at Rio Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-01-24-7-pm/18762665",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-01-24-7-pm/18762665"
-    }
-   ],
-   "id": "d09a77913761",
    "date": "2027-01-24"
   },
   {
@@ -56584,6 +56788,46 @@
    "date": "2027-01-24"
   },
   {
+   "title": "Don Toliver",
+   "start": "2027-01-24T22:30:00-08:00",
+   "venue": "XS Nightclub at Encore",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/don-toliver-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-24-10-30-pm/concert/19095274",
+   "address": "3131 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/don-toliver-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-24-10-30-pm/concert/19095274"
+    }
+   ],
+   "id": "faae4a53514d",
+   "date": "2027-01-24"
+  },
+  {
+   "title": "One Bite Pizza Fest - Las Vegas",
+   "start": "2027-01-25T03:30:00-08:00",
+   "venue": "Las Vegas Festival Grounds",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/one-bite-pizza-fest-tickets/entertainment/2027-01-25-3-30-am/19103427",
+   "address": "2880 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/one-bite-pizza-fest-tickets/entertainment/2027-01-25-3-30-am/19103427"
+    }
+   ],
+   "id": "37023769bb49",
+   "date": "2027-01-25"
+  },
+  {
    "title": "Real Bodies - Las Vegas",
    "start": "2027-01-25T03:30:00-08:00",
    "venue": "Horseshoe Las Vegas",
@@ -56601,6 +56845,26 @@
     }
    ],
    "id": "87807f837e5d",
+   "date": "2027-01-25"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-01-25T06:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-25-6-30-am/19100042",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-25-6-30-am/19100042"
+    }
+   ],
+   "id": "78c439b0663a",
    "date": "2027-01-25"
   },
   {
@@ -56689,6 +56953,46 @@
     }
    ],
    "id": "5a65cfac7866",
+   "date": "2027-01-25"
+  },
+  {
+   "title": "Dave Portnoy's One Bite Pizza Festival - Las Vegas",
+   "start": "2027-01-25T12:30:00-08:00",
+   "venue": "Luxor Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/dave-portnoy-s-one-bite-pizza-festival-tickets/entertainment/2027-01-25-12-30-pm/19098986",
+   "address": "3900 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/dave-portnoy-s-one-bite-pizza-festival-tickets/entertainment/2027-01-25-12-30-pm/19098986"
+    }
+   ],
+   "id": "dd658cd53294",
+   "date": "2027-01-25"
+  },
+  {
+   "title": "Nathan Burton Comedy Magic",
+   "start": "2027-01-25T15:00:00-08:00",
+   "venue": "Nathan Burton Magic Show",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2027-01-25-3-pm/18979405",
+   "address": "3771 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2027-01-25-3-pm/18979405"
+    }
+   ],
+   "id": "3ee5e1be533b",
    "date": "2027-01-25"
   },
   {
@@ -56925,26 +57229,6 @@
     }
    ],
    "id": "34eba5135aba",
-   "date": "2027-01-25"
-  },
-  {
-   "title": "Laugh Factory",
-   "start": "2027-01-25T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-25-6-30-pm/19100042",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-25-6-30-pm/19100042"
-    }
-   ],
-   "id": "78c439b0663a",
    "date": "2027-01-25"
   },
   {
@@ -57596,6 +57880,26 @@
    "date": "2027-01-25"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-01-25T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-25-9-30-pm/19104180",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-25-9-30-pm/19104180"
+    }
+   ],
+   "id": "065888be2119",
+   "date": "2027-01-25"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-25T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -57756,20 +58060,20 @@
    "date": "2027-01-26"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-26T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-26-2-30-pm/18781802",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-26-2-30-pm/18781802",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-26-2-30-pm/18781802"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-26-2-30-pm/18781802"
     }
    ],
    "id": "73b1255c9b54",
@@ -61560,7 +61864,7 @@
    "start": "2027-01-29T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -61569,31 +61873,31 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127"
     }
    ],
    "id": "092a6a65e513",
    "date": "2027-01-29"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-29T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-29-2-30-pm/18781820",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-29-2-30-pm/18781820",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-29-2-30-pm/18781820"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-29-2-30-pm/18781820"
     }
    ],
    "id": "3be855137aab",
@@ -61634,10 +61938,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2027-01-29-3-pm/18979379"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2027-01-29-3-pm/18979379"
     }
    ],
    "id": "579945c600bc",
@@ -61661,6 +61961,26 @@
     }
    ],
    "id": "8e2c12bdc5e1",
+   "date": "2027-01-29"
+  },
+  {
+   "title": "Zuffa Boxing 15",
+   "start": "2027-01-29T15:00:00-08:00",
+   "venue": "The Cosmopolitan of Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/zuffa-boxing-tickets/boxing/2027-01-29-3-pm/19092856",
+   "address": "3708 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Sports",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/zuffa-boxing-tickets/boxing/2027-01-29-3-pm/19092856"
+    }
+   ],
+   "id": "5b61d14a2aca",
    "date": "2027-01-29"
   },
   {
@@ -61790,10 +62110,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-29-5-30-pm/18418291"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-01-29-7-pm/18777381"
     }
    ],
    "id": "31e9347996bb",
@@ -63128,6 +63444,26 @@
    "date": "2027-01-29"
   },
   {
+   "title": "James Hype",
+   "start": "2027-01-29T22:30:00-08:00",
+   "venue": "XS Nightclub at Encore",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/james-hype-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-29-10-30-pm/concert/19103942",
+   "address": "3131 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/james-hype-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-29-10-30-pm/concert/19103942"
+    }
+   ],
+   "id": "e39b02278250",
+   "date": "2027-01-29"
+  },
+  {
    "title": "Sam Feldt",
    "start": "2027-01-29T22:30:00-08:00",
    "venue": "LIV Nightclub - Las Vegas",
@@ -63408,20 +63744,20 @@
    "date": "2027-01-30"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-30T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-30-2-30-pm/18781731",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-30-2-30-pm/18781731",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-30-2-30-pm/18781731"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-30-2-30-pm/18781731"
     }
    ],
    "id": "2160945da458",
@@ -65236,6 +65572,26 @@
    "date": "2027-01-30"
   },
   {
+   "title": "Cassian",
+   "start": "2027-01-30T22:30:00-08:00",
+   "venue": "LIV Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/cassian-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-30-10-30-pm/concert/19089511",
+   "address": "2777 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/cassian-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-30-10-30-pm/concert/19089511"
+    }
+   ],
+   "id": "e56d5e1faac1",
+   "date": "2027-01-30"
+  },
+  {
    "title": "Fantasy - Las Vegas",
    "start": "2027-01-30T22:30:00-08:00",
    "venue": "Luxor Theater",
@@ -65516,7 +65872,7 @@
    "start": "2027-01-31T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -65525,31 +65881,31 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135"
     }
    ],
    "id": "2cee5434af3b",
    "date": "2027-01-31"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-01-31T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-31-2-30-pm/18905777",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-31-2-30-pm/18905777",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-01-31-2-30-pm/18905777"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-01-31-2-30-pm/18905777"
     }
    ],
    "id": "a8a06113e1f8",
@@ -67592,6 +67948,26 @@
    "date": "2027-02-01"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-01T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-01-9-30-pm/19104178",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-01-9-30-pm/19104178"
+    }
+   ],
+   "id": "4b124f307e34",
+   "date": "2027-02-01"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-01T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -67712,20 +68088,20 @@
    "date": "2027-02-02"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-02T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-02-2-30-pm/18781804",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-02-2-30-pm/18781804",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-02-2-30-pm/18781804"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-02-2-30-pm/18781804"
     }
    ],
    "id": "7172ce73f9e1",
@@ -67945,6 +68321,26 @@
     }
    ],
    "id": "76755fd28cb6",
+   "date": "2027-02-02"
+  },
+  {
+   "title": "AJ McLean",
+   "start": "2027-02-02T19:00:00-08:00",
+   "venue": "House of Blues - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/a-j-mclean-tickets/las-vegas-nevada-house-of-blues-las-vegas-2027-02-02-7-pm/concert/19102763",
+   "address": "3950 South Las Vegas Boulevard",
+   "postal_code": "89119",
+   "category": "Concerts",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/a-j-mclean-tickets/las-vegas-nevada-house-of-blues-las-vegas-2027-02-02-7-pm/concert/19102763"
+    }
+   ],
+   "id": "c71c19a729cc",
    "date": "2027-02-02"
   },
   {
@@ -68537,6 +68933,26 @@
     }
    ],
    "id": "89db30cba684",
+   "date": "2027-02-02"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
+   "start": "2027-02-02T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-02-9-30-pm/19104176",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-02-9-30-pm/19104176"
+    }
+   ],
+   "id": "d26a7a3ef36e",
    "date": "2027-02-02"
   },
   {
@@ -69688,6 +70104,26 @@
    "date": "2027-02-03"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-03T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-03-9-30-pm/19104175",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-03-9-30-pm/19104175"
+    }
+   ],
+   "id": "e05ee2fb515e",
+   "date": "2027-02-03"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-03T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -70446,6 +70882,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-04-7-pm/18362287"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-04-7-pm/18362287"
     }
    ],
    "id": "2d9ce4e946d8",
@@ -70516,26 +70956,6 @@
    "date": "2027-02-04"
   },
   {
-   "title": "V - The Ultimate Variety Show - Las Vegas",
-   "start": "2027-02-04T19:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-04-7-pm/18200738",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-04-7-pm/18200738"
-    }
-   ],
-   "id": "58f0ad9e6036",
-   "date": "2027-02-04"
-  },
-  {
    "title": "WOW - The Vegas Spectacular - Las Vegas",
    "start": "2027-02-04T19:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -70573,6 +70993,26 @@
     }
    ],
    "id": "fb3b11923072",
+   "date": "2027-02-04"
+  },
+  {
+   "title": "All Motown - Las Vegas",
+   "start": "2027-02-04T19:30:00-08:00",
+   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/all-motown-tickets/theater/2027-02-04-7-30-pm/18305197",
+   "address": "375 East Harmon Avenue",
+   "postal_code": "89169",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/all-motown-tickets/theater/2027-02-04-7-30-pm/18305197"
+    }
+   ],
+   "id": "8556c68898ad",
    "date": "2027-02-04"
   },
   {
@@ -70660,7 +71100,7 @@
    "start": "2027-02-04T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -70669,11 +71109,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
     }
    ],
    "id": "1cd9f5159cdf",
@@ -70691,10 +71131,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-04-7-30-pm/18213599"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-04-7-30-pm/18213599"
@@ -71068,6 +71504,26 @@
    "date": "2027-02-04"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-04T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-04-9-30-pm/19104174",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-04-9-30-pm/19104174"
+    }
+   ],
+   "id": "a3a49a9920c5",
+   "date": "2027-02-04"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-04T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -71344,20 +71800,20 @@
    "date": "2027-02-05"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-05T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-05-2-30-pm/18781792",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-05-2-30-pm/18781792",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-05-2-30-pm/18781792"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-05-2-30-pm/18781792"
     }
    ],
    "id": "7c972e1dfbcf",
@@ -71530,10 +71986,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-02-05-8-pm/18295723"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-02-05-8-pm/18295723"
     }
    ],
    "id": "7061ea3802f1",
@@ -71665,6 +72117,26 @@
     }
    ],
    "id": "8602062f99d5",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-05T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-05-6-pm/19099373",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-05-6-pm/19099373"
+    }
+   ],
+   "id": "b7c30bab6b38",
    "date": "2027-02-05"
   },
   {
@@ -72304,26 +72776,6 @@
    "date": "2027-02-05"
   },
   {
-   "title": "Sinatra Live!",
-   "start": "2027-02-05T19:30:00-08:00",
-   "venue": "Alexis Garden Showroom at Alexis Park All Suite Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-02-05-7-30-pm/concert/18307197",
-   "address": "375 E Harmon Ave",
-   "postal_code": "89169",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-02-05-7-30-pm/concert/18307197"
-    }
-   ],
-   "id": "eeff0345152e",
-   "date": "2027-02-05"
-  },
-  {
    "title": "Soul of Motown - Las Vegas",
    "start": "2027-02-05T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
@@ -72338,29 +72790,13 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-02-05-7-30-pm/18692906"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-02-05-7-30-pm/18692906"
     }
    ],
    "id": "4b1b42f1ffcb",
-   "date": "2027-02-05"
-  },
-  {
-   "title": "Tape Face",
-   "start": "2027-02-05T19:30:00-08:00",
-   "venue": "Underground Theater at MGM Grand",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-02-05-7-30-pm/18657517",
-   "address": "3799 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-02-05-7-30-pm/18657517"
-    }
-   ],
-   "id": "3d94126db62b",
    "date": "2027-02-05"
   },
   {
@@ -72375,6 +72811,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-05-7-30-pm/18213601"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-05-7-30-pm/18213601"
@@ -72461,6 +72901,26 @@
     }
    ],
    "id": "94f8b85b2b66",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Carrot Top",
+   "start": "2027-02-05T20:00:00-08:00",
+   "venue": "Luxor Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/carrot-top-tickets/comedy/2027-02-05-8-pm/18517625",
+   "address": "3900 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/carrot-top-tickets/comedy/2027-02-05-8-pm/18517625"
+    }
+   ],
+   "id": "136b6642f8d0",
    "date": "2027-02-05"
   },
   {
@@ -72700,6 +73160,26 @@
    "date": "2027-02-05"
   },
   {
+   "title": "Hardwired - Metallica Tribute Band",
+   "start": "2027-02-05T21:00:00-08:00",
+   "venue": "The Place",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/hardwired-metallica-tribute-band-tickets/las-vegas-nevada-the-place-27-2027-02-05-9-pm/concert/19079015",
+   "address": "2123 Paradise Rd",
+   "postal_code": "89101",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/hardwired-metallica-tribute-band-tickets/las-vegas-nevada-the-place-27-2027-02-05-9-pm/concert/19079015"
+    }
+   ],
+   "id": "1cf9424916a5",
+   "date": "2027-02-05"
+  },
+  {
    "title": "Las Vegas Live Comedy Club",
    "start": "2027-02-05T21:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -72757,6 +73237,26 @@
     }
    ],
    "id": "160e56021135",
+   "date": "2027-02-05"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-05T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-05-9-30-pm/19104173",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-05-9-30-pm/19104173"
+    }
+   ],
+   "id": "020bb768ce17",
    "date": "2027-02-05"
   },
   {
@@ -73128,7 +73628,7 @@
    "start": "2027-02-06T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706153",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706152",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -73137,31 +73637,31 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706153"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706152"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706152"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706153"
     }
    ],
    "id": "3b87b1b5a2d0",
    "date": "2027-02-06"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-06T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-06-2-30-pm/18781784",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-06-2-30-pm/18781784",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-06-2-30-pm/18781784"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-06-2-30-pm/18781784"
     }
    ],
    "id": "59f5f6ce6b2e",
@@ -73488,6 +73988,26 @@
    "date": "2027-02-06"
   },
   {
+   "title": "Ghost Stories",
+   "start": "2027-02-06T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-06-6-pm/19099363",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-06-6-pm/19099363"
+    }
+   ],
+   "id": "3680bb707eb5",
+   "date": "2027-02-06"
+  },
+  {
    "title": "Jimmy Failla",
    "start": "2027-02-06T18:00:00-08:00",
    "venue": "Durango Casino and Resort Agave Ballroom",
@@ -73502,6 +74022,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/jimmy-failla-tickets/comedy/2027-02-06-6-pm/18662183"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/jimmy-failla-tickets/comedy/2027-02-06-8-pm/19104572"
     }
    ],
    "id": "97b786962ecf",
@@ -73908,26 +74432,6 @@
    "date": "2027-02-06"
   },
   {
-   "title": "Jimmy Webb",
-   "start": "2027-02-06T19:00:00-08:00",
-   "venue": "Myron's at The Smith Center - Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/jimmy-webb-tickets/las-vegas-nevada-myrons-at-the-smith-center-las-vegas-2027-02-06-7-pm/concert/18650182",
-   "address": "361 Symphony Park Avenue",
-   "postal_code": "89106",
-   "category": "Concerts",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jimmy-webb-tickets/las-vegas-nevada-myrons-at-the-smith-center-las-vegas-2027-02-06-7-pm/concert/18650182"
-    }
-   ],
-   "id": "389664e33731",
-   "date": "2027-02-06"
-  },
-  {
    "title": "MJ Live - Las Vegas",
    "start": "2027-02-06T19:00:00-08:00",
    "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
@@ -74083,6 +74587,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-02-06-7-pm/18159604"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-02-06-7-pm/18159604"
@@ -74800,6 +75308,26 @@
    "date": "2027-02-06"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-06T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-06-9-30-pm/19104172",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-06-9-30-pm/19104172"
+    }
+   ],
+   "id": "5ed2b3efc0c1",
+   "date": "2027-02-06"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-06T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -74977,6 +75505,26 @@
     }
    ],
    "id": "814790679fd9",
+   "date": "2027-02-06"
+  },
+  {
+   "title": "Levity",
+   "start": "2027-02-06T22:30:00-08:00",
+   "venue": "LIV Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/levity-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-02-06-10-30-pm/concert/19079106",
+   "address": "2777 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/levity-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-02-06-10-30-pm/concert/19079106"
+    }
+   ],
+   "id": "0aa36c7c5965",
    "date": "2027-02-06"
   },
   {
@@ -75180,20 +75728,20 @@
    "date": "2027-02-07"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-07T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-07-2-30-pm/18905787",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-07-2-30-pm/18905787",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-07-2-30-pm/18905787"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-07-2-30-pm/18905787"
     }
    ],
    "id": "486f548ec3dd",
@@ -75433,6 +75981,26 @@
     }
    ],
    "id": "fe21e5dc00aa",
+   "date": "2027-02-07"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-07T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-07-6-pm/19099384",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-07-6-pm/19099384"
+    }
+   ],
+   "id": "795e37a31544",
    "date": "2027-02-07"
   },
   {
@@ -76333,6 +76901,26 @@
     }
    ],
    "id": "ff76560edc48",
+   "date": "2027-02-07"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-07T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-07-9-30-pm/19104171",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-07-9-30-pm/19104171"
+    }
+   ],
+   "id": "b051d0315f9c",
    "date": "2027-02-07"
   },
   {
@@ -77316,6 +77904,26 @@
    "date": "2027-02-08"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-08T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-08-9-30-pm/19104170",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-08-9-30-pm/19104170"
+    }
+   ],
+   "id": "3b44b1a0d8f5",
+   "date": "2027-02-08"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-08T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -77396,20 +78004,20 @@
    "date": "2027-02-09"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-09T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-09-2-30-pm/18781739",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-09-2-30-pm/18781739",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-09-2-30-pm/18781739"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-09-2-30-pm/18781739"
     }
    ],
    "id": "4dcd3ccbe4c4",
@@ -78284,6 +78892,26 @@
    "date": "2027-02-09"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-09T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-09-9-30-pm/19104169",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-09-9-30-pm/19104169"
+    }
+   ],
+   "id": "72008ec52393",
+   "date": "2027-02-09"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-09T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -79064,7 +79692,7 @@
    "start": "2027-02-10T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -79073,11 +79701,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
     }
    ],
    "id": "edaab9f41a13",
@@ -79365,6 +79993,26 @@
     }
    ],
    "id": "c03f8ca6bd2d",
+   "date": "2027-02-10"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-10T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-10-9-30-pm/19104168",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-10-9-30-pm/19104168"
+    }
+   ],
+   "id": "237f3d333b53",
    "date": "2027-02-10"
   },
   {
@@ -79710,10 +80358,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-11-5-30-pm/18418303"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-11-7-pm/18777416"
     }
    ],
    "id": "fb68b711348c",
@@ -80804,6 +81448,26 @@
    "date": "2027-02-11"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-11T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-11-9-30-pm/19104167",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-11-9-30-pm/19104167"
+    }
+   ],
+   "id": "37fa3ed85583",
+   "date": "2027-02-11"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-11T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -80948,6 +81612,26 @@
    "date": "2027-02-12"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-12T03:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-12-3-30-am/19104149",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-12-3-30-am/19104149"
+    }
+   ],
+   "id": "0452af134020",
+   "date": "2027-02-12"
+  },
+  {
    "title": "Real Bodies - Las Vegas",
    "start": "2027-02-12T03:30:00-08:00",
    "venue": "Horseshoe Las Vegas",
@@ -81056,20 +81740,20 @@
    "date": "2027-02-12"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-12T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-12-2-30-pm/18781737",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-12-2-30-pm/18781737",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-12-2-30-pm/18781737"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-12-2-30-pm/18781737"
     }
    ],
    "id": "0f55b571dbfd",
@@ -81329,6 +82013,26 @@
     }
    ],
    "id": "41ff341e3342",
+   "date": "2027-02-12"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-12T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-12-6-pm/19099376",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-12-6-pm/19099376"
+    }
+   ],
+   "id": "595369923016",
    "date": "2027-02-12"
   },
   {
@@ -82720,6 +83424,26 @@
    "date": "2027-02-13"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-13T03:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-13-3-30-am/19104151",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-13-3-30-am/19104151"
+    }
+   ],
+   "id": "7f6096bff8a6",
+   "date": "2027-02-13"
+  },
+  {
    "title": "NorCal Rumble at Vegas Thrill",
    "start": "2027-02-13T03:30:00-08:00",
    "venue": "Lee's Family Forum",
@@ -82920,20 +83644,20 @@
    "date": "2027-02-13"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-13T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-13-2-30-pm/18781725",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-13-2-30-pm/18781725",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-13-2-30-pm/18781725"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-13-2-30-pm/18781725"
     }
    ],
    "id": "f4bd1d1ac1f7",
@@ -83220,6 +83944,26 @@
    "date": "2027-02-13"
   },
   {
+   "title": "Ghost Stories",
+   "start": "2027-02-13T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-13-6-pm/19099369",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-13-6-pm/19099369"
+    }
+   ],
+   "id": "d9547dd9dcee",
+   "date": "2027-02-13"
+  },
+  {
    "title": "Jerry Seinfeld",
    "start": "2027-02-13T18:00:00-08:00",
    "venue": "Encore at Wynn Las Vegas",
@@ -83357,6 +84101,26 @@
     }
    ],
    "id": "0227f55579ac",
+   "date": "2027-02-13"
+  },
+  {
+   "title": "XO",
+   "start": "2027-02-13T18:00:00-08:00",
+   "venue": "Craig Ranch Regional Park",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/xo-tickets/north-las-vegas-nevada-craig-ranch-regional-park-2027-02-13-6-pm/concert/19100685",
+   "address": "628 West Craig Road",
+   "postal_code": "89032",
+   "category": "Concerts",
+   "price": "",
+   "area": "North Las Vegas",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/xo-tickets/north-las-vegas-nevada-craig-ranch-regional-park-2027-02-13-6-pm/concert/19100685"
+    }
+   ],
+   "id": "1ba5e88b4c2e",
    "date": "2027-02-13"
   },
   {
@@ -84932,20 +85696,20 @@
    "date": "2027-02-14"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-14T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-14-2-30-pm/18905781",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-14-2-30-pm/18905781",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-14-2-30-pm/18905781"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-14-2-30-pm/18905781"
     }
    ],
    "id": "aa53a9124cb2",
@@ -85133,6 +85897,26 @@
     }
    ],
    "id": "4c240d4868e0",
+   "date": "2027-02-14"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-14T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-14-6-pm/19099380",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-14-6-pm/19099380"
+    }
+   ],
+   "id": "827ad907f357",
    "date": "2027-02-14"
   },
   {
@@ -85696,6 +86480,26 @@
    "date": "2027-02-14"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-14T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-14-9-30-pm/19104166",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-14-9-30-pm/19104166"
+    }
+   ],
+   "id": "773cac3c21fa",
+   "date": "2027-02-14"
+  },
+  {
    "title": "ROUGE - The Sexiest Show in Vegas! - Las Vegas",
    "start": "2027-02-14T22:00:00-08:00",
    "venue": "The Strat Theater at Stratosphere",
@@ -85773,6 +86577,26 @@
     }
    ],
    "id": "7dddd3b60424",
+   "date": "2027-02-15"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-02-15T06:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-15-6-30-am/19100027",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-15-6-30-am/19100027"
+    }
+   ],
+   "id": "8c9ab55862be",
    "date": "2027-02-15"
   },
   {
@@ -86173,26 +86997,6 @@
     }
    ],
    "id": "d43f71e07b7e",
-   "date": "2027-02-15"
-  },
-  {
-   "title": "Laugh Factory",
-   "start": "2027-02-15T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-15-6-30-pm/19100027",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-15-6-30-pm/19100027"
-    }
-   ],
-   "id": "8c9ab55862be",
    "date": "2027-02-15"
   },
   {
@@ -86808,6 +87612,26 @@
    "date": "2027-02-15"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-15T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-15-9-30-pm/19104165",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-15-9-30-pm/19104165"
+    }
+   ],
+   "id": "554499a228de",
+   "date": "2027-02-15"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-15T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -86976,20 +87800,20 @@
    "date": "2027-02-16"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-16T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-16-2-30-pm/18781810",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-16-2-30-pm/18781810",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-16-2-30-pm/18781810"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-16-2-30-pm/18781810"
     }
    ],
    "id": "181338baf22d",
@@ -87905,6 +88729,26 @@
     }
    ],
    "id": "5e931cf30312",
+   "date": "2027-02-16"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-16T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-16-9-30-pm/19104164",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-16-9-30-pm/19104164"
+    }
+   ],
+   "id": "86103df3968d",
    "date": "2027-02-16"
   },
   {
@@ -89172,6 +90016,26 @@
    "date": "2027-02-17"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-17T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-17-9-30-pm/19104163",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-17-9-30-pm/19104163"
+    }
+   ],
+   "id": "d98feec4abf0",
+   "date": "2027-02-17"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-17T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -89958,10 +90822,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/human-nature-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-18-7-pm/concert/18774684"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/human-nature-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-18-7-pm/concert/18774684"
     }
    ],
    "id": "2c79a9b9c70b",
@@ -90025,6 +90885,30 @@
     }
    ],
    "id": "75d428d51394",
+   "date": "2027-02-18"
+  },
+  {
+   "title": "Now You See Me Live - Las Vegas",
+   "start": "2027-02-18T19:00:00-08:00",
+   "venue": "David Copperfield Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-18-7-pm/19002413",
+   "address": "3799 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-18-7-pm/19002413"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-18-9-30-pm/19002291"
+    }
+   ],
+   "id": "01063bbc836c",
    "date": "2027-02-18"
   },
   {
@@ -90676,23 +91560,23 @@
    "date": "2027-02-18"
   },
   {
-   "title": "Now You See Me Live - Las Vegas",
+   "title": "Micro Mania Tour Midget Wrestling",
    "start": "2027-02-18T21:30:00-08:00",
-   "venue": "David Copperfield Theater at MGM Grand",
+   "venue": "The Nerd",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-18-9-30-pm/19002291",
-   "address": "3799 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-18-9-30-pm/19104162",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
    "price": "",
-   "area": "The Strip",
+   "area": "Downtown / Fremont",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-18-9-30-pm/19002291"
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-18-9-30-pm/19104162"
     }
    ],
-   "id": "01063bbc836c",
+   "id": "b15db54554f3",
    "date": "2027-02-18"
   },
   {
@@ -90944,20 +91828,20 @@
    "date": "2027-02-19"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-19T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-19-2-30-pm/18781772",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-19-2-30-pm/18781772",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-19-2-30-pm/18781772"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-19-2-30-pm/18781772"
     }
    ],
    "id": "30a4ed8d612f",
@@ -91257,6 +92141,26 @@
     }
    ],
    "id": "59366478abf9",
+   "date": "2027-02-19"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-19T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-19-6-pm/19099364",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-19-6-pm/19099364"
+    }
+   ],
+   "id": "71102881bb17",
    "date": "2027-02-19"
   },
   {
@@ -92456,6 +93360,26 @@
    "date": "2027-02-19"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-19T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-19-9-30-pm/19104161",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-19-9-30-pm/19104161"
+    }
+   ],
+   "id": "5be6eb851cd5",
+   "date": "2027-02-19"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-19T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -92704,20 +93628,20 @@
    "date": "2027-02-20"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-20T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-20-2-30-pm/18781818",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-20-2-30-pm/18781818",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-20-2-30-pm/18781818"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-20-2-30-pm/18781818"
     }
    ],
    "id": "8e02cf363c3a",
@@ -93068,6 +93992,26 @@
    "date": "2027-02-20"
   },
   {
+   "title": "Ghost Stories",
+   "start": "2027-02-20T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-20-6-pm/19099390",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-20-6-pm/19099390"
+    }
+   ],
+   "id": "bb3d5ec26bfc",
+   "date": "2027-02-20"
+  },
+  {
    "title": "LA Comedy Club",
    "start": "2027-02-20T18:00:00-08:00",
    "venue": "LA Comedy Club",
@@ -93280,30 +94224,6 @@
    "date": "2027-02-20"
   },
   {
-   "title": "Atomic Saloon Show (18+)",
-   "start": "2027-02-20T19:00:00-08:00",
-   "venue": "Atomic Saloon in the Grand Canal Shoppes",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-7-pm/18240997",
-   "address": "3377 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-7-pm/18240997"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-9-pm/18240996"
-    }
-   ],
-   "id": "390531bf869e",
-   "date": "2027-02-20"
-  },
-  {
    "title": "Barry Manilow (Rescheduled from 8/29/2026)",
    "start": "2027-02-20T19:00:00-08:00",
    "venue": "Westgate Las Vegas Resort & Casino",
@@ -93439,6 +94359,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-20-7-pm/19002272"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-20-7-pm/19002272"
@@ -94200,6 +95124,26 @@
    "date": "2027-02-20"
   },
   {
+   "title": "Atomic Saloon Show (18+)",
+   "start": "2027-02-20T21:00:00-08:00",
+   "venue": "Atomic Saloon in the Grand Canal Shoppes",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-9-pm/18240996",
+   "address": "3377 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-9-pm/18240996"
+    }
+   ],
+   "id": "390531bf869e",
+   "date": "2027-02-20"
+  },
+  {
    "title": "King of Diamonds - The Neil Diamond Tribute",
    "start": "2027-02-20T21:00:00-08:00",
    "venue": "Athena Showlounge - Alexis Park All Suite Resort",
@@ -94277,6 +95221,26 @@
     }
    ],
    "id": "daf0034f8a71",
+   "date": "2027-02-20"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-20T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-20-9-30-pm/19104160",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-20-9-30-pm/19104160"
+    }
+   ],
+   "id": "a68524ed2587",
    "date": "2027-02-20"
   },
   {
@@ -94840,6 +95804,26 @@
    "date": "2027-02-21"
   },
   {
+   "title": "Ghost Stories",
+   "start": "2027-02-21T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-21-6-pm/19099391",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-21-6-pm/19099391"
+    }
+   ],
+   "id": "2c1f60923ee4",
+   "date": "2027-02-21"
+  },
+  {
    "title": "LA Comedy Club",
    "start": "2027-02-21T18:00:00-08:00",
    "venue": "LA Comedy Club",
@@ -95126,29 +96110,13 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mj-live-tickets/theater/2027-02-21-7-pm/18406058"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mj-live-tickets/theater/2027-02-21-7-pm/18406058"
     }
    ],
    "id": "6532215f4c61",
-   "date": "2027-02-21"
-  },
-  {
-   "title": "Mat Franco - Las Vegas",
-   "start": "2027-02-21T19:00:00-08:00",
-   "venue": "The LINQ",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-21-7-pm/18362307",
-   "address": "3535 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-21-7-pm/18362307"
-    }
-   ],
-   "id": "460743a35d36",
    "date": "2027-02-21"
   },
   {
@@ -95740,6 +96708,26 @@
    "date": "2027-02-21"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-21T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-21-9-30-pm/19104159",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-21-9-30-pm/19104159"
+    }
+   ],
+   "id": "6758d5e916fb",
+   "date": "2027-02-21"
+  },
+  {
    "title": "Laugh Factory with Jerry Garcia (Comedian)",
    "start": "2027-02-21T22:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -95942,10 +96930,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-22-5-30-pm/18418319"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-22-7-pm/18777391"
     }
    ],
    "id": "2c2bd5a0511c",
@@ -96704,6 +97688,26 @@
    "date": "2027-02-22"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-22T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-22-9-30-pm/19104158",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-22-9-30-pm/19104158"
+    }
+   ],
+   "id": "1ada4af6bc69",
+   "date": "2027-02-22"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-22T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -96824,20 +97828,20 @@
    "date": "2027-02-23"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-23T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-23-2-30-pm/18781729",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-23-2-30-pm/18781729",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-23-2-30-pm/18781729"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-23-2-30-pm/18781729"
     }
    ],
    "id": "7172f38b3407",
@@ -97780,6 +98784,26 @@
    "date": "2027-02-23"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-23T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-23-9-30-pm/19104157",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-23-9-30-pm/19104157"
+    }
+   ],
+   "id": "e2613d2102d8",
+   "date": "2027-02-23"
+  },
+  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-23T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -98042,10 +99066,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-24-5-30-pm/18418320"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-24-7-pm/18777392"
     }
    ],
    "id": "b8b4c161b566",
@@ -99024,6 +100044,26 @@
    "date": "2027-02-24"
   },
   {
+   "title": "King of Diamonds - The Neil Diamond Tribute",
+   "start": "2027-02-24T21:00:00-08:00",
+   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-athena-showlounge-alexis-park-all-suite-resort-2027-02-24-9-pm/concert/18782905",
+   "address": "375 East Harmon Avenue",
+   "postal_code": "89169",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-athena-showlounge-alexis-park-all-suite-resort-2027-02-24-9-pm/concert/18782905"
+    }
+   ],
+   "id": "b58e9ebe983f",
+   "date": "2027-02-24"
+  },
+  {
    "title": "ROUGE - The Sexiest Show in Vegas! - Las Vegas",
    "start": "2027-02-24T21:00:00-08:00",
    "venue": "The Strat Theater at Stratosphere",
@@ -99035,10 +100075,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-02-24-9-pm/18771026"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-02-24-9-pm/18771026"
@@ -99065,6 +100101,26 @@
     }
    ],
    "id": "684c72e3088b",
+   "date": "2027-02-24"
+  },
+  {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-24T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-24-9-30-pm/19104156",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-24-9-30-pm/19104156"
+    }
+   ],
+   "id": "3e3033a50902",
    "date": "2027-02-24"
   },
   {
@@ -99410,10 +100466,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-25-5-30-pm/18418321"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-02-25-7-pm/18777393"
     }
    ],
    "id": "c3d47785a0f5",
@@ -100460,7 +101512,7 @@
    "date": "2027-02-25"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Laugh Factory with Kev Adams",
    "start": "2027-02-25T20:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
@@ -100474,13 +101526,9 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-25-8-30-pm/18687792"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-25-10-30-pm/18687948"
     }
    ],
-   "id": "82c9ee178717",
+   "id": "37fee4635e9e",
    "date": "2027-02-25"
   },
   {
@@ -100604,6 +101652,26 @@
    "date": "2027-02-25"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-25T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-25-9-30-pm/19104155",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-25-9-30-pm/19104155"
+    }
+   ],
+   "id": "a5871497f79c",
+   "date": "2027-02-25"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-25T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -100701,6 +101769,26 @@
     }
    ],
    "id": "9ac278086c75",
+   "date": "2027-02-25"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-02-25T22:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-25-10-30-pm/18687948",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-25-10-30-pm/18687948"
+    }
+   ],
+   "id": "82c9ee178717",
    "date": "2027-02-25"
   },
   {
@@ -100852,20 +101940,20 @@
    "date": "2027-02-26"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-26T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-26-2-30-pm/18781770",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-26-2-30-pm/18781770",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-26-2-30-pm/18781770"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-26-2-30-pm/18781770"
     }
    ],
    "id": "a221154581bc",
@@ -101189,6 +102277,26 @@
     }
    ],
    "id": "acafb954e148",
+   "date": "2027-02-26"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-26T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-26-6-pm/19099387",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-26-6-pm/19099387"
+    }
+   ],
+   "id": "21a840e55678",
    "date": "2027-02-26"
   },
   {
@@ -101766,10 +102874,10 @@
   {
    "title": "Better Than Ezra",
    "start": "2027-02-26T19:30:00-08:00",
-   "venue": "The Stage at Zouk",
+   "venue": "Zouk Nightclub - Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/better-than-ezra-tickets/las-vegas-nevada-the-stage-at-zouk-2027-02-26-7-30-pm/concert/19096477",
-   "address": "3000 South Las Vegas Blvd",
+   "url": "https://seatgeek.com/better-than-ezra-tickets/las-vegas-nevada-zouk-nightclub-2-2027-02-26-7-30-pm/concert/19096477",
+   "address": "3000 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Concerts",
    "price": "",
@@ -101777,10 +102885,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/better-than-ezra-tickets/las-vegas-nevada-the-stage-at-zouk-2027-02-26-7-30-pm/concert/19096477"
+     "url": "https://seatgeek.com/better-than-ezra-tickets/las-vegas-nevada-zouk-nightclub-2-2027-02-26-7-30-pm/concert/19096477"
     }
    ],
-   "id": "75c6b3775713",
+   "id": "586e72a28c31",
    "date": "2027-02-26"
   },
   {
@@ -102440,6 +103548,26 @@
    "date": "2027-02-26"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-26T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-26-9-30-pm/19104154",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-26-9-30-pm/19104154"
+    }
+   ],
+   "id": "42dbe3be9c62",
+   "date": "2027-02-26"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-26T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -102557,6 +103685,26 @@
     }
    ],
    "id": "32ef3c9c087c",
+   "date": "2027-02-26"
+  },
+  {
+   "title": "Will Sparks",
+   "start": "2027-02-26T22:30:00-08:00",
+   "venue": "Zouk Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/will-sparks-tickets/las-vegas-nevada-zouk-nightclub-2-2027-02-26-10-30-pm/concert/19079055",
+   "address": "3000 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/will-sparks-tickets/las-vegas-nevada-zouk-nightclub-2-2027-02-26-10-30-pm/concert/19079055"
+    }
+   ],
+   "id": "956114672713",
    "date": "2027-02-26"
   },
   {
@@ -102808,20 +103956,20 @@
    "date": "2027-02-27"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-02-27T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-27-2-30-pm/18781735",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-27-2-30-pm/18781735",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-02-27-2-30-pm/18781735"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-02-27-2-30-pm/18781735"
     }
    ],
    "id": "b09b324244c8",
@@ -103229,6 +104377,26 @@
     }
    ],
    "id": "d36b71d497c0",
+   "date": "2027-02-27"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-27T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-27-6-pm/19099360",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-27-6-pm/19099360"
+    }
+   ],
+   "id": "dae427f7620d",
    "date": "2027-02-27"
   },
   {
@@ -104528,6 +105696,26 @@
    "date": "2027-02-27"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-27T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-27-9-30-pm/19104153",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-27-9-30-pm/19104153"
+    }
+   ],
+   "id": "02ab667683ed",
+   "date": "2027-02-27"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-27T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -104725,6 +105913,26 @@
     }
    ],
    "id": "fd32e16db485",
+   "date": "2027-02-27"
+  },
+  {
+   "title": "Pawsa",
+   "start": "2027-02-27T22:30:00-08:00",
+   "venue": "LIV Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/pawsa-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-02-27-10-30-pm/concert/19104499",
+   "address": "2777 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/pawsa-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-02-27-10-30-pm/concert/19104499"
+    }
+   ],
+   "id": "5963a7a8d155",
    "date": "2027-02-27"
   },
   {
@@ -105189,6 +106397,26 @@
     }
    ],
    "id": "9a59702783bf",
+   "date": "2027-02-28"
+  },
+  {
+   "title": "Ghost Stories",
+   "start": "2027-02-28T18:00:00-08:00",
+   "venue": "Mandalay Bay Beach",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-28-6-pm/19099361",
+   "address": "3950 S Las Vegas Blvd",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ghost-stories-tickets/comedy/2027-02-28-6-pm/19099361"
+    }
+   ],
+   "id": "329b83b89e4c",
    "date": "2027-02-28"
   },
   {
@@ -106088,6 +107316,26 @@
    "date": "2027-02-28"
   },
   {
+   "title": "Micro Mania Tour Midget Wrestling",
+   "start": "2027-02-28T21:30:00-08:00",
+   "venue": "The Nerd",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-28-9-30-pm/19104152",
+   "address": "450 Fremont Street",
+   "postal_code": "89101",
+   "category": "Sports",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-28-9-30-pm/19104152"
+    }
+   ],
+   "id": "1d91ce83f917",
+   "date": "2027-02-28"
+  },
+  {
    "title": "Steve Falcon",
    "start": "2027-02-28T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -106125,6 +107373,26 @@
     }
    ],
    "id": "3b7470da4b6a",
+   "date": "2027-03-01"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-03-01T06:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-01-6-30-am/19100000",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-01-6-30-am/19100000"
+    }
+   ],
+   "id": "eff46e8ed2cc",
    "date": "2027-03-01"
   },
   {
@@ -106294,10 +107562,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-03-01-5-30-pm/18418331"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-03-01-7-pm/18777418"
     }
    ],
    "id": "5a5d782e5b49",
@@ -106461,26 +107725,6 @@
     }
    ],
    "id": "4b918f167ee3",
-   "date": "2027-03-01"
-  },
-  {
-   "title": "Laugh Factory",
-   "start": "2027-03-01T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-01-6-30-pm/19100000",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-01-6-30-pm/19100000"
-    }
-   ],
-   "id": "eff46e8ed2cc",
    "date": "2027-03-01"
   },
   {
@@ -107172,20 +108416,20 @@
    "date": "2027-03-02"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-02T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-02-2-30-pm/18781808",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-02-2-30-pm/18781808",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-02-2-30-pm/18781808"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-02-2-30-pm/18781808"
     }
    ],
    "id": "7d6f6c5634d0",
@@ -108272,20 +109516,20 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-03T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-03-2-30-pm/18781727",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-03-2-30-pm/18781727",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-03-2-30-pm/18781727"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-03-2-30-pm/18781727"
     }
    ],
    "id": "1e2c3374e39a",
@@ -108908,11 +110152,11 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Buena Vista Social Club - Musical - Las Vegas",
+   "title": "Buena Vista Social Club - The Musical - Las Vegas",
    "start": "2027-03-03T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -108921,11 +110165,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
     }
    ],
    "id": "39134dbb2320",
@@ -109588,20 +110832,20 @@
    "date": "2027-03-04"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-04T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-04-2-30-pm/18781786",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-04-2-30-pm/18781786",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-04-2-30-pm/18781786"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-04-2-30-pm/18781786"
     }
    ],
    "id": "8093b823f4c6",
@@ -109796,6 +111040,26 @@
    "date": "2027-03-04"
   },
   {
+   "title": "All Shook Up - Las Vegas",
+   "start": "2027-03-04T18:00:00-08:00",
+   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-04-6-pm/18306274",
+   "address": "375 East Harmon Avenue",
+   "postal_code": "89169",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-04-6-pm/18306274"
+    }
+   ],
+   "id": "4593b03c1963",
+   "date": "2027-03-04"
+  },
+  {
    "title": "An Elvis Christmas \u2013 All Shook Up",
    "start": "2027-03-04T18:00:00-08:00",
    "venue": "The Modern Showrooms at Alexis Park",
@@ -109871,10 +111135,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-04-6-pm/19054789"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-04-6-pm/19054789"
@@ -111232,20 +112492,20 @@
    "date": "2027-03-05"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-05T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-05-2-30-pm/18781747",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-05-2-30-pm/18781747",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-05-2-30-pm/18781747"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-05-2-30-pm/18781747"
     }
    ],
    "id": "10184ece5c7f",
@@ -111721,10 +112981,6 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-05-7-pm/18399592"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-05-9-pm/18399613"
     },
     {
@@ -111733,26 +112989,6 @@
     }
    ],
    "id": "1c6ffc376fff",
-   "date": "2027-03-05"
-  },
-  {
-   "title": "An R-Rated Magic Show",
-   "start": "2027-03-05T19:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2027-03-05-7-pm/18704680",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2027-03-05-7-pm/18704680"
-    }
-   ],
-   "id": "d9c8cb6ef411",
    "date": "2027-03-05"
   },
   {
@@ -112016,11 +113252,35 @@
    "date": "2027-03-05"
   },
   {
+   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
+   "start": "2027-03-05T19:00:00-08:00",
+   "venue": "Rio Hotel and Casino - Empire Strips Back Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-03-05-7-pm/18518747",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-03-05-7-pm/18518747"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-03-05-9-30-pm/18518750"
+    }
+   ],
+   "id": "67726f8baf56",
+   "date": "2027-03-05"
+  },
+  {
    "title": "V - The Ultimate Variety Show - Las Vegas",
    "start": "2027-03-05T19:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-05-7-pm/19059581",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-05-7-pm/18704680",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Shows",
@@ -112029,7 +113289,7 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-05-7-pm/19059581"
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-05-7-pm/18704680"
     }
    ],
    "id": "db1147bfa532",
@@ -112076,11 +113336,11 @@
    "date": "2027-03-05"
   },
   {
-   "title": "Buena Vista Social Club - Musical - Las Vegas",
+   "title": "Buena Vista Social Club - The Musical - Las Vegas",
    "start": "2027-03-05T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18220840",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18861240",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -112089,11 +113349,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18220840"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18861240"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18861240"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18220840"
     }
    ],
    "id": "7d3bf84bd96a",
@@ -112688,26 +113948,6 @@
    "date": "2027-03-05"
   },
   {
-   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
-   "start": "2027-03-05T21:30:00-08:00",
-   "venue": "Rio Hotel and Casino - Empire Strips Back Theater",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-03-05-9-30-pm/18518750",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-03-05-9-30-pm/18518750"
-    }
-   ],
-   "id": "67726f8baf56",
-   "date": "2027-03-05"
-  },
-  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-03-05T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -112765,6 +114005,26 @@
     }
    ],
    "id": "849fca09eb02",
+   "date": "2027-03-05"
+  },
+  {
+   "title": "Ian Asher",
+   "start": "2027-03-05T22:30:00-08:00",
+   "venue": "LIV Nightclub - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/ian-asher-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-03-05-10-30-pm/concert/19079108",
+   "address": "2777 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/ian-asher-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-03-05-10-30-pm/concert/19079108"
+    }
+   ],
+   "id": "dc3cbb1b6273",
    "date": "2027-03-05"
   },
   {
@@ -113092,20 +114352,20 @@
    "date": "2027-03-06"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-06T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-06-2-30-pm/18781774",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-06-2-30-pm/18781774",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-06-2-30-pm/18781774"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-06-2-30-pm/18781774"
     }
    ],
    "id": "4e00855fdfbc",
@@ -113717,7 +114977,7 @@
    "venue": "Beverly Theater",
    "source": "seatgeek",
    "url": "https://seatgeek.com/bungalow-collect-tickets/las-vegas-nevada-beverly-theater-2027-03-06-7-pm/concert/19096281",
-   "address": "515 S 6th St",
+   "address": null,
    "postal_code": "89101",
    "category": "Concerts",
    "price": "",
@@ -114580,20 +115840,20 @@
    "start": "2027-03-06T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Comedy",
+   "category": "Shows",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
+     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
     }
    ],
    "id": "152ddd4db27b",
@@ -117580,20 +118840,20 @@
    "date": "2027-03-09"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-09T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-09-2-30-pm/18781766",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-09-2-30-pm/18781766",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-09-2-30-pm/18781766"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-09-2-30-pm/18781766"
     }
    ],
    "id": "a9ee8a325e5d",
@@ -118828,20 +120088,20 @@
    "date": "2027-03-10"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-10T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-10-2-30-pm/18781794",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-10-2-30-pm/18781794",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-10-2-30-pm/18781794"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-10-2-30-pm/18781794"
     }
    ],
    "id": "28d6830d7ae4",
@@ -120216,20 +121476,20 @@
    "date": "2027-03-11"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-11T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-11-2-30-pm/18781798",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-11-2-30-pm/18781798",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-11-2-30-pm/18781798"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-11-2-30-pm/18781798"
     }
    ],
    "id": "c4deff76a69c",
@@ -121892,20 +123152,20 @@
    "date": "2027-03-12"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-12T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-12-2-30-pm/18781788",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-12-2-30-pm/18781788",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-12-2-30-pm/18781788"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-12-2-30-pm/18781788"
     }
    ],
    "id": "6d02f8cb7d6f",
@@ -122328,26 +123588,6 @@
    "date": "2027-03-12"
   },
   {
-   "title": "An R-Rated Magic Show",
-   "start": "2027-03-12T19:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2027-03-12-7-pm/18722023",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2027-03-12-7-pm/18722023"
-    }
-   ],
-   "id": "62ecccb9379c",
-   "date": "2027-03-12"
-  },
-  {
    "title": "Atomic Saloon Show - Las Vegas",
    "start": "2027-03-12T19:00:00-08:00",
    "venue": "Grand Canal Shoppes at the Venetian Las Vegas",
@@ -122359,6 +123599,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-03-12-7-pm/18372550"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-03-12-7-pm/18372550"
@@ -122652,26 +123896,6 @@
    "date": "2027-03-12"
   },
   {
-   "title": "Tesla",
-   "start": "2027-03-12T19:00:00-08:00",
-   "venue": "House of Blues - Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/tesla-tickets/las-vegas-nevada-house-of-blues-las-vegas-2027-03-12-7-pm/concert/18652817",
-   "address": "3950 South Las Vegas Boulevard",
-   "postal_code": "89119",
-   "category": "Concerts",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tesla-tickets/las-vegas-nevada-house-of-blues-las-vegas-2027-03-12-7-pm/concert/18652817"
-    }
-   ],
-   "id": "0f625306e3fd",
-   "date": "2027-03-12"
-  },
-  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-03-12T19:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -122700,7 +123924,7 @@
    "start": "2027-03-12T19:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-12-7-pm/19059722",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-12-7-pm/18722023",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Shows",
@@ -122709,7 +123933,7 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-12-7-pm/19059722"
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-12-7-pm/18722023"
     }
    ],
    "id": "f348cee474f3",
@@ -123716,20 +124940,20 @@
    "date": "2027-03-13"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-13T14:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-13-2-30-pm/18781782",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-13-2-30-pm/18781782",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-13-2-30-pm/18781782"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-13-2-30-pm/18781782"
     }
    ],
    "id": "138366b96e8a",
@@ -127002,10 +128226,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-03-15-5-30-pm/18418341"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/vegas-the-show-tickets/theater/2027-03-15-7-pm/18777400"
     }
    ],
    "id": "eba4c3be3902",
@@ -127904,20 +129124,20 @@
    "date": "2027-03-16"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-16T14:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-16-2-30-pm/18781795",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-16-2-30-pm/18781795",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-16-2-30-pm/18781795"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-16-2-30-pm/18781795"
     }
    ],
    "id": "4350a6d35309",
@@ -128940,20 +130160,20 @@
    "date": "2027-03-17"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-17T14:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-17-2-30-pm/18781733",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-17-2-30-pm/18781733",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-17-2-30-pm/18781733"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-17-2-30-pm/18781733"
     }
    ],
    "id": "903eeda000bc",
@@ -130168,20 +131388,20 @@
    "date": "2027-03-18"
   },
   {
-   "title": "Popovich Comedy Pet Theater - Las Vegas",
+   "title": "Popovich Comedy Pet Theater",
    "start": "2027-03-18T14:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-18-2-30-pm/18781780",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-18-2-30-pm/18781780",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/theater/2027-03-18-2-30-pm/18781780"
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2027-03-18-2-30-pm/18781780"
     }
    ],
    "id": "afaa020f2997",
