@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:27:26+00:00",
+ "generated": "2026-12-22T13:17:52+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,7 +32,7 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 7243
+   "count": 7252
   },
   {
    "source": "vegas4locals",
@@ -9650,10 +9650,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2026-12-27-8-pm/18449104"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2026-12-27-10-pm/18375781"
     }
    ],
    "id": "89526407b4af",
@@ -10735,6 +10731,10 @@
    "price": "",
    "area": "Downtown / Fremont",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2026-12-27-10-pm/18223482"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2026-12-27-10-pm/18223482"
@@ -19720,6 +19720,26 @@
    "date": "2027-01-01"
   },
   {
+   "title": "Carlos Mencia",
+   "start": "2027-01-01T21:30:00-08:00",
+   "venue": "Jimmy Kimmel's Comedy Club at the Linq Promenade",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/carlos-mencia-tickets/comedy/2027-01-01-9-30-pm/19116679",
+   "address": "3535 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/carlos-mencia-tickets/comedy/2027-01-01-9-30-pm/19116679"
+    }
+   ],
+   "id": "503de4154128",
+   "date": "2027-01-01"
+  },
+  {
    "title": "Micro Mania Midget Wrestling",
    "start": "2027-01-01T21:30:00-08:00",
    "venue": "The Nerd",
@@ -21610,10 +21630,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-01-02-10-30-pm/18770932"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-01-02-10-30-pm/18770932"
     }
    ],
    "id": "6032277043f5",
@@ -21905,6 +21921,26 @@
     }
    ],
    "id": "ccdbe4c36904",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Sofi Tukker",
+   "start": "2027-01-02T22:30:00-08:00",
+   "venue": "XS Nightclub at Encore",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/sofi-tukker-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-02-10-30-pm/concert/19019216",
+   "address": "3131 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/sofi-tukker-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2027-01-02-10-30-pm/concert/19019216"
+    }
+   ],
+   "id": "78f97212f92a",
    "date": "2027-01-02"
   },
   {
@@ -22298,6 +22334,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/sammy-obeid-tickets/comedy/2027-01-03-5-pm/18988089"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/sammy-obeid-tickets/comedy/2027-01-03-7-30-pm/19117141"
     }
    ],
    "id": "cd83ce61b947",
@@ -23208,26 +23248,6 @@
    "date": "2027-01-04"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-04T06:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-04-6-30-am/19100010",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-04-6-30-am/19100010"
-    }
-   ],
-   "id": "e3196fe6adb5",
-   "date": "2027-01-04"
-  },
-  {
    "title": "Eiffel Tower Experience - Las Vegas",
    "start": "2027-01-04T12:00:00-08:00",
    "venue": "Le Theatre Des Arts at Paris Las Vegas",
@@ -23552,27 +23572,23 @@
    "date": "2027-01-04"
   },
   {
-   "title": "Absinthe - Las Vegas",
-   "start": "2027-01-04T19:00:00-08:00",
-   "venue": "Spiegeltent at Caesars Palace",
+   "title": "Rich Little",
+   "start": "2027-01-04T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-04-7-pm/18212380",
-   "address": "3570 Las Vegas Boulevard South",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-04-6-30-pm/19100010",
+   "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-04-7-pm/18212380"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-04-9-pm/18212383"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-04-6-30-pm/19100010"
     }
    ],
-   "id": "8768d151096d",
+   "id": "5ec0d5b679d0",
    "date": "2027-01-04"
   },
   {
@@ -23671,6 +23687,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-01-04-7-pm/18762733"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-01-04-7-pm/18762733"
@@ -24001,6 +24021,26 @@
     }
    ],
    "id": "2e611af9798e",
+   "date": "2027-01-04"
+  },
+  {
+   "title": "Absinthe - Las Vegas",
+   "start": "2027-01-04T21:00:00-08:00",
+   "venue": "Spiegeltent at Caesars Palace",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-04-9-pm/18212383",
+   "address": "3570 Las Vegas Boulevard South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-04-9-pm/18212383"
+    }
+   ],
+   "id": "8768d151096d",
    "date": "2027-01-04"
   },
   {
@@ -24336,26 +24376,6 @@
    "date": "2027-01-05"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-05T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-05-6-30-pm/19100008",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-05-6-30-pm/19100008"
-    }
-   ],
-   "id": "953c682fbaf0",
-   "date": "2027-01-05"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-05T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -24373,6 +24393,26 @@
     }
    ],
    "id": "a4aaa01aa08e",
+   "date": "2027-01-05"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-05T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-05-6-30-pm/19100008",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-05-6-30-pm/19100008"
+    }
+   ],
+   "id": "601c70d26933",
    "date": "2027-01-05"
   },
   {
@@ -25120,26 +25160,6 @@
    "date": "2027-01-06"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-06T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-06-6-30-pm/19100026",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-06-6-30-pm/19100026"
-    }
-   ],
-   "id": "16e47d1ab88a",
-   "date": "2027-01-06"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-06T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -25157,6 +25177,26 @@
     }
    ],
    "id": "02a72d6cc978",
+   "date": "2027-01-06"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-06T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-06-6-30-pm/19100026",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-06-6-30-pm/19100026"
+    }
+   ],
+   "id": "6fbb05b140d6",
    "date": "2027-01-06"
   },
   {
@@ -30904,26 +30944,6 @@
    "date": "2027-01-10"
   },
   {
-   "title": "Shin Lim - Las Vegas",
-   "start": "2027-01-10T19:00:00-08:00",
-   "venue": "Palazzo Theatre at The Venetian Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-01-10-7-pm/18159556",
-   "address": "3325 Las Vegas Blvd. South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-01-10-7-pm/18159556"
-    }
-   ],
-   "id": "b781026cc43a",
-   "date": "2027-01-10"
-  },
-  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-10T19:00:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater",
@@ -31041,6 +31061,26 @@
     }
    ],
    "id": "13c415ad0d21",
+   "date": "2027-01-10"
+  },
+  {
+   "title": "Shin Lim - Las Vegas",
+   "start": "2027-01-10T19:30:00-08:00",
+   "venue": "Palazzo Theatre at The Venetian Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-01-10-7-30-pm/18159556",
+   "address": "3325 Las Vegas Blvd. South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/shin-lim-tickets/theater/2027-01-10-7-30-pm/18159556"
+    }
+   ],
+   "id": "b781026cc43a",
    "date": "2027-01-10"
   },
   {
@@ -31616,30 +31656,6 @@
    "date": "2027-01-11"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-11T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-11-6-30-pm/19100043",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-11-6-30-pm/19100043"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-11-8-30-pm/18687958"
-    }
-   ],
-   "id": "ba0d2e9a7859",
-   "date": "2027-01-11"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-11T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -31657,6 +31673,26 @@
     }
    ],
    "id": "9e54e536a80b",
+   "date": "2027-01-11"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-11T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-11-6-30-pm/19100043",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-11-6-30-pm/19100043"
+    }
+   ],
+   "id": "0cc48f4d02de",
    "date": "2027-01-11"
   },
   {
@@ -32112,6 +32148,26 @@
    "date": "2027-01-11"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-01-11T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-11-8-30-pm/18687958",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-11-8-30-pm/18687958"
+    }
+   ],
+   "id": "ba0d2e9a7859",
+   "date": "2027-01-11"
+  },
+  {
    "title": "King of Diamonds - The Neil Diamond Tribute",
    "start": "2027-01-11T21:00:00-08:00",
    "venue": "Athena Showlounge - Alexis Park All Suite Resort",
@@ -32524,11 +32580,11 @@
    "date": "2027-01-12"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-01-12T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-12-6-30-pm/19100040",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-12-6-30-pm/19100040",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -32537,14 +32593,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-12-6-30-pm/19100040"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-12-8-30-pm/18687994"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-12-6-30-pm/19100040"
     }
    ],
-   "id": "4f54d0c643cf",
+   "id": "0c509f4d93c6",
    "date": "2027-01-12"
   },
   {
@@ -33000,6 +33052,26 @@
    "date": "2027-01-12"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-01-12T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-12-8-30-pm/18687994",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-12-8-30-pm/18687994"
+    }
+   ],
+   "id": "4f54d0c643cf",
+   "date": "2027-01-12"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-01-12T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -33412,30 +33484,6 @@
    "date": "2027-01-13"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-13T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-13-6-30-pm/19100041",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-13-6-30-pm/19100041"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-13-8-30-pm/18688132"
-    }
-   ],
-   "id": "a215993b03c8",
-   "date": "2027-01-13"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-13T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -33453,6 +33501,26 @@
     }
    ],
    "id": "6a2e030ad185",
+   "date": "2027-01-13"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-13T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-13-6-30-pm/19100041",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-13-6-30-pm/19100041"
+    }
+   ],
+   "id": "edf8d06311e2",
    "date": "2027-01-13"
   },
   {
@@ -33748,7 +33816,7 @@
    "start": "2027-01-13T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -33757,11 +33825,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
     }
    ],
    "id": "6ab9ee86f243",
@@ -33949,6 +34017,26 @@
     }
    ],
    "id": "2521e46b9396",
+   "date": "2027-01-13"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-01-13T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-13-8-30-pm/18688132",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-13-8-30-pm/18688132"
+    }
+   ],
+   "id": "a215993b03c8",
    "date": "2027-01-13"
   },
   {
@@ -41188,30 +41276,6 @@
    "date": "2027-01-18"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-18T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-18-6-30-pm/19100025",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-18-6-30-pm/19100025"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-18-8-30-pm/18688212"
-    }
-   ],
-   "id": "5d5d1b1bcc8e",
-   "date": "2027-01-18"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-18T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -41229,6 +41293,26 @@
     }
    ],
    "id": "b371d13923fa",
+   "date": "2027-01-18"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-18T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-18-6-30-pm/19100025",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-18-6-30-pm/19100025"
+    }
+   ],
+   "id": "3bb5e8d8f580",
    "date": "2027-01-18"
   },
   {
@@ -41720,6 +41804,26 @@
    "date": "2027-01-18"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-01-18T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-18-8-30-pm/18688212",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-18-8-30-pm/18688212"
+    }
+   ],
+   "id": "5d5d1b1bcc8e",
+   "date": "2027-01-18"
+  },
+  {
    "title": "King of Diamonds - The Neil Diamond Tribute",
    "start": "2027-01-18T21:00:00-08:00",
    "venue": "Athena Showlounge - Alexis Park All Suite Resort",
@@ -42196,11 +42300,11 @@
    "date": "2027-01-19"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-01-19T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-19-6-30-pm/19100005",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-19-6-30-pm/19100005",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -42209,14 +42313,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-19-6-30-pm/19100005"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-19-8-30-pm/18687966"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-19-6-30-pm/19100005"
     }
    ],
-   "id": "cfa8b55aedcf",
+   "id": "8415ecdb79ec",
    "date": "2027-01-19"
   },
   {
@@ -42752,6 +42852,26 @@
    "date": "2027-01-19"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-01-19T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-19-8-30-pm/18687966",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-19-8-30-pm/18687966"
+    }
+   ],
+   "id": "cfa8b55aedcf",
+   "date": "2027-01-19"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-01-19T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -43276,30 +43396,6 @@
    "date": "2027-01-20"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-20T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-20-6-30-pm/19100030",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-20-6-30-pm/19100030"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-20-8-30-pm/18688106"
-    }
-   ],
-   "id": "2fd3d9061d26",
-   "date": "2027-01-20"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-20T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -43317,6 +43413,26 @@
     }
    ],
    "id": "fcd90446edf7",
+   "date": "2027-01-20"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-20T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-20-6-30-pm/19100030",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-20-6-30-pm/19100030"
+    }
+   ],
+   "id": "f5621448eead",
    "date": "2027-01-20"
   },
   {
@@ -43913,6 +44029,26 @@
     }
    ],
    "id": "d4133139ca22",
+   "date": "2027-01-20"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-01-20T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-20-8-30-pm/18688106",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-20-8-30-pm/18688106"
+    }
+   ],
+   "id": "2fd3d9061d26",
    "date": "2027-01-20"
   },
   {
@@ -48646,6 +48782,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-23-10-pm/18684279"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-23-10-pm/18684279"
     }
    ],
    "id": "9a419fb3a5df",
@@ -49038,10 +49178,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-01-23-8-pm/18498968"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-01-23-10-pm/18498765"
     }
    ],
    "id": "05a34c078198",
@@ -49756,7 +49892,7 @@
    "start": "2027-01-24T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706115",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706117",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -49765,11 +49901,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706115"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706117"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706117"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706115"
     }
    ],
    "id": "38d9e1900c21",
@@ -51088,26 +51224,6 @@
    "date": "2027-01-25"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-25T06:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-25-6-30-am/19100042",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-25-6-30-am/19100042"
-    }
-   ],
-   "id": "78c439b0663a",
-   "date": "2027-01-25"
-  },
-  {
    "title": "The Wizard of Oz at Sphere - Las Vegas",
    "start": "2027-01-25T11:00:00-08:00",
    "venue": "Sphere",
@@ -51489,6 +51605,26 @@
     }
    ],
    "id": "46d1eef5056a",
+   "date": "2027-01-25"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-25T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-25-6-30-pm/19100042",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-25-6-30-pm/19100042"
+    }
+   ],
+   "id": "ceef081eae5d",
    "date": "2027-01-25"
   },
   {
@@ -52532,11 +52668,11 @@
    "date": "2027-01-26"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-01-26T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-26-6-30-pm/19100023",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-26-6-30-pm/19100023",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -52545,10 +52681,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-26-6-30-pm/19100023"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-26-6-30-pm/19100023"
     }
    ],
-   "id": "ef446171b377",
+   "id": "bae31f527df1",
    "date": "2027-01-26"
   },
   {
@@ -53624,26 +53760,6 @@
    "date": "2027-01-27"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-01-27T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-27-6-30-pm/19100033",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-01-27-6-30-pm/19100033"
-    }
-   ],
-   "id": "39bfd6bd3916",
-   "date": "2027-01-27"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-01-27T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -53661,6 +53777,26 @@
     }
    ],
    "id": "99351fb59a07",
+   "date": "2027-01-27"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-01-27T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-27-6-30-pm/19100033",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-01-27-6-30-pm/19100033"
+    }
+   ],
+   "id": "9bfc56c8b842",
    "date": "2027-01-27"
   },
   {
@@ -55078,6 +55214,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-01-28-7-pm/18237793"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-01-28-7-pm/18237793"
     }
    ],
    "id": "e34fef2e1cbf",
@@ -55100,31 +55240,15 @@
      "url": "https://seatgeek.com/vegas-golden-knights-tickets/1-28-2027-las-vegas-nevada-t-mobile-arena/nhl/18378788"
     },
     {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/vegas-golden-knights-tickets/1-28-2027-las-vegas-nevada-t-mobile-arena/nhl/18378788"
+    },
+    {
      "name": "vegas4locals",
      "url": "https://vegas.vdvm.net/ZV4a40"
     }
    ],
    "id": "eeb03be1522c",
-   "date": "2027-01-28"
-  },
-  {
-   "title": "Colin Cloud",
-   "start": "2027-01-28T19:00:00-08:00",
-   "venue": "Harrahs Cabaret at Harrah's Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/colin-cloud-tickets/las-vegas-nevada-harrahs-cabaret-at-harrahs-las-vegas-2027-01-28-7-pm/concert/18685287",
-   "address": "3475 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/colin-cloud-tickets/las-vegas-nevada-harrahs-cabaret-at-harrahs-las-vegas-2027-01-28-7-pm/concert/18685287"
-    }
-   ],
-   "id": "fb01cbdb83f5",
    "date": "2027-01-28"
   },
   {
@@ -55169,26 +55293,6 @@
     }
    ],
    "id": "077e1ea958e9",
-   "date": "2027-01-28"
-  },
-  {
-   "title": "Delirious Comedy Club",
-   "start": "2027-01-28T19:00:00-08:00",
-   "venue": "Delirious Comedy Club - Silver Sevens Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-01-28-7-pm/18986859",
-   "address": "4100 Paradise Rd",
-   "postal_code": "89169",
-   "category": "Comedy",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-01-28-7-pm/18986859"
-    }
-   ],
-   "id": "5cb5cd71e73f",
    "date": "2027-01-28"
   },
   {
@@ -55296,26 +55400,6 @@
    "date": "2027-01-28"
   },
   {
-   "title": "Santana",
-   "start": "2027-01-28T19:00:00-08:00",
-   "venue": "House of Blues - Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/santana-tickets/las-vegas-nevada-house-of-blues-las-vegas-2027-01-28-7-pm/concert/18628824",
-   "address": "3950 South Las Vegas Boulevard",
-   "postal_code": "89119",
-   "category": "Concerts",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/santana-tickets/las-vegas-nevada-house-of-blues-las-vegas-2027-01-28-7-pm/concert/18628824"
-    }
-   ],
-   "id": "962efe323c36",
-   "date": "2027-01-28"
-  },
-  {
    "title": "Shin Lim - Las Vegas",
    "start": "2027-01-28T19:00:00-08:00",
    "venue": "Palazzo Theatre at The Venetian Resort",
@@ -55333,6 +55417,26 @@
     }
    ],
    "id": "f4c59b39e35e",
+   "date": "2027-01-28"
+  },
+  {
+   "title": "V - The Ultimate Variety Show - Las Vegas",
+   "start": "2027-01-28T19:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-01-28-7-pm/18200723",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-01-28-7-pm/18200723"
+    }
+   ],
+   "id": "b50d949afa54",
    "date": "2027-01-28"
   },
   {
@@ -56988,6 +57092,30 @@
    "date": "2027-01-29"
   },
   {
+   "title": "Magic Mike Live (18+)",
+   "start": "2027-01-29T19:30:00-08:00",
+   "venue": "SAHARA Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-29-7-30-pm/18684275",
+   "address": "2535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-29-7-30-pm/18684275"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-29-10-pm/18684277"
+    }
+   ],
+   "id": "1b6b49b66423",
+   "date": "2027-01-29"
+  },
+  {
    "title": "Merry Motown \u2013 All Motown",
    "start": "2027-01-29T19:30:00-08:00",
    "venue": "The Modern Showrooms at Alexis Park",
@@ -57099,10 +57227,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-01-29-7-30-pm/18657257"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-01-29-7-30-pm/18657257"
@@ -57625,26 +57749,6 @@
     }
    ],
    "id": "86c0021a81cb",
-   "date": "2027-01-29"
-  },
-  {
-   "title": "Magic Mike Live (18+)",
-   "start": "2027-01-29T22:00:00-08:00",
-   "venue": "SAHARA Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-29-10-pm/18684277",
-   "address": "2535 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-29-10-pm/18684277"
-    }
-   ],
-   "id": "1b6b49b66423",
    "date": "2027-01-29"
   },
   {
@@ -61600,30 +61704,6 @@
    "date": "2027-02-01"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-02-01T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-01-6-30-pm/19100045",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-01-6-30-pm/19100045"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-01-8-30-pm/18688145"
-    }
-   ],
-   "id": "fb9766ebfe13",
-   "date": "2027-02-01"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-02-01T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -61641,6 +61721,26 @@
     }
    ],
    "id": "8bde8f4ad5f2",
+   "date": "2027-02-01"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-02-01T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-01-6-30-pm/19100045",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-01-6-30-pm/19100045"
+    }
+   ],
+   "id": "2219ce91daa9",
    "date": "2027-02-01"
   },
   {
@@ -62172,6 +62272,26 @@
    "date": "2027-02-01"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-02-01T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-01-8-30-pm/18688145",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-01-8-30-pm/18688145"
+    }
+   ],
+   "id": "fb9766ebfe13",
+   "date": "2027-02-01"
+  },
+  {
    "title": "King of Diamonds - The Neil Diamond Tribute",
    "start": "2027-02-01T21:00:00-08:00",
    "venue": "Athena Showlounge - Alexis Park All Suite Resort",
@@ -62544,11 +62664,11 @@
    "date": "2027-02-02"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-02-02T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-02-6-30-pm/19100024",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-02-6-30-pm/19100024",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -62557,14 +62677,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-02-6-30-pm/19100024"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-02-8-30-pm/18688070"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-02-6-30-pm/19100024"
     }
    ],
-   "id": "76755fd28cb6",
+   "id": "d44031543fae",
    "date": "2027-02-02"
   },
   {
@@ -63120,6 +63236,26 @@
    "date": "2027-02-02"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-02-02T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-02-8-30-pm/18688070",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-02-8-30-pm/18688070"
+    }
+   ],
+   "id": "76755fd28cb6",
+   "date": "2027-02-02"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-02-02T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -63624,30 +63760,6 @@
    "date": "2027-02-03"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-02-03T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-03-6-30-pm/19100019",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-03-6-30-pm/19100019"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-03-8-30-pm/18688151"
-    }
-   ],
-   "id": "70ee799d34e4",
-   "date": "2027-02-03"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-02-03T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -63665,6 +63777,26 @@
     }
    ],
    "id": "04df298a8f70",
+   "date": "2027-02-03"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-02-03T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-03-6-30-pm/19100019",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-03-6-30-pm/19100019"
+    }
+   ],
+   "id": "4b377a655889",
    "date": "2027-02-03"
   },
   {
@@ -64275,6 +64407,10 @@
    "price": "$104",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/styx-tickets/las-vegas-nevada-venetian-theatre-at-the-venetian-resort-2027-02-03-8-30-pm/concert/18589666"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/styx-tickets/las-vegas-nevada-venetian-theatre-at-the-venetian-resort-2027-02-03-8-30-pm/concert/18589666"
@@ -67512,6 +67648,26 @@
    "date": "2027-02-05"
   },
   {
+   "title": "Rob Schneider",
+   "start": "2027-02-05T21:00:00-08:00",
+   "venue": "New York-New York Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rob-schneider-tickets/comedy/2027-02-05-9-pm/19113774",
+   "address": "3790 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rob-schneider-tickets/comedy/2027-02-05-9-pm/19113774"
+    }
+   ],
+   "id": "992b1e5d69ca",
+   "date": "2027-02-05"
+  },
+  {
    "title": "Sexxy The Show",
    "start": "2027-02-05T21:00:00-08:00",
    "venue": "Mandalay Bay",
@@ -68714,6 +68870,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-02-06-7-pm/18987224"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-02-06-9-pm/18986960"
     }
    ],
    "id": "df277e84f1a7",
@@ -69336,6 +69496,26 @@
    "date": "2027-02-06"
   },
   {
+   "title": "Theresa Caputo - Las Vegas",
+   "start": "2027-02-06T20:00:00-08:00",
+   "venue": "New York-New York Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/theresa-caputo-tickets/theater/2027-02-06-8-pm/19113777",
+   "address": "3790 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/theresa-caputo-tickets/theater/2027-02-06-8-pm/19113777"
+    }
+   ],
+   "id": "f3d85ad09666",
+   "date": "2027-02-06"
+  },
+  {
    "title": "Thunder From Down Under - Las Vegas",
    "start": "2027-02-06T20:00:00-08:00",
    "venue": "Excalibur Hotel and Casino",
@@ -69563,10 +69743,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-athena-showlounge-alexis-park-all-suite-resort-2027-02-06-9-pm/concert/18782866"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-athena-showlounge-alexis-park-all-suite-resort-2027-02-06-9-pm/concert/18782866"
@@ -71680,30 +71856,6 @@
    "date": "2027-02-08"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-02-08T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-08-6-30-pm/19100003",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-08-6-30-pm/19100003"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-08-8-30-pm/18688006"
-    }
-   ],
-   "id": "03932c12adde",
-   "date": "2027-02-08"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-02-08T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -71721,6 +71873,26 @@
     }
    ],
    "id": "053e656923d2",
+   "date": "2027-02-08"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-02-08T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-08-6-30-pm/19100003",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-08-6-30-pm/19100003"
+    }
+   ],
+   "id": "d354eabde294",
    "date": "2027-02-08"
   },
   {
@@ -72192,6 +72364,26 @@
    "date": "2027-02-08"
   },
   {
+   "title": "Laugh Factory",
+   "start": "2027-02-08T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-08-8-30-pm/18688006",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-08-8-30-pm/18688006"
+    }
+   ],
+   "id": "03932c12adde",
+   "date": "2027-02-08"
+  },
+  {
    "title": "King of Diamonds - The Neil Diamond Tribute",
    "start": "2027-02-08T21:00:00-08:00",
    "venue": "Athena Showlounge - Alexis Park All Suite Resort",
@@ -72628,11 +72820,11 @@
    "date": "2027-02-09"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-02-09T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-09-6-30-pm/19100037",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-09-6-30-pm/19100037",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -72641,10 +72833,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-09-6-30-pm/19100037"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-09-6-30-pm/19100037"
     }
    ],
-   "id": "fe11a27fc746",
+   "id": "30c38c5d7417",
    "date": "2027-02-09"
   },
   {
@@ -73620,26 +73812,6 @@
    "date": "2027-02-10"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-02-10T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-10-6-30-pm/19100039",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-10-6-30-pm/19100039"
-    }
-   ],
-   "id": "0827a96f48ca",
-   "date": "2027-02-10"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-02-10T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -73657,6 +73829,26 @@
     }
    ],
    "id": "c79957b0b1eb",
+   "date": "2027-02-10"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-02-10T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-10-6-30-pm/19100039",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-10-6-30-pm/19100039"
+    }
+   ],
+   "id": "4f8c722c4abe",
    "date": "2027-02-10"
   },
   {
@@ -74040,7 +74232,7 @@
    "start": "2027-02-10T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -74049,11 +74241,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
     }
    ],
    "id": "edaab9f41a13",
@@ -75134,13 +75326,29 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-11-7-pm/18362378"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-11-7-pm/18362378"
     }
    ],
    "id": "031e32f85982",
+   "date": "2027-02-11"
+  },
+  {
+   "title": "Motown Extreme",
+   "start": "2027-02-11T19:00:00-08:00",
+   "venue": "Motown Extreme Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-02-11-7-pm/concert/18977769",
+   "address": "9175 S Las Vegas Blvd suite 120",
+   "postal_code": "89123",
+   "category": "Shows",
+   "price": "",
+   "area": "Southwest",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-02-11-7-pm/concert/18977769"
+    }
+   ],
+   "id": "cb0d2b695c45",
    "date": "2027-02-11"
   },
   {
@@ -76024,6 +76232,26 @@
    "date": "2027-02-12"
   },
   {
+   "title": "Jamz All Stars",
+   "start": "2027-02-12T08:00:00-08:00",
+   "venue": "Orleans Arena",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/party-with-the-stars-tickets/sports/2027-02-12-8-am/19102681",
+   "address": "4500 West Tropicana Avenue",
+   "postal_code": "89103",
+   "category": "Sports",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/party-with-the-stars-tickets/sports/2027-02-12-8-am/19102681"
+    }
+   ],
+   "id": "9962215eb6f3",
+   "date": "2027-02-12"
+  },
+  {
    "title": "The Wizard of Oz at Sphere - Las Vegas",
    "start": "2027-02-12T11:00:00-08:00",
    "venue": "Sphere",
@@ -76592,30 +76820,6 @@
    "date": "2027-02-12"
   },
   {
-   "title": "Atomic Saloon Show (18+)",
-   "start": "2027-02-12T19:00:00-08:00",
-   "venue": "Atomic Saloon in the Grand Canal Shoppes",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-12-7-pm/18240983",
-   "address": "3377 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-12-7-pm/18240983"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-12-9-pm/18240985"
-    }
-   ],
-   "id": "3fac7820e3f6",
-   "date": "2027-02-12"
-  },
-  {
    "title": "Colin Cloud",
    "start": "2027-02-12T19:00:00-08:00",
    "venue": "Harrahs Cabaret at Harrah's Las Vegas",
@@ -76913,6 +77117,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-12-7-pm/18518715"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-02-12-9-30-pm/18518719"
     }
    ],
@@ -76971,10 +77179,6 @@
    "price": "",
    "area": "Henderson",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/las-vegas-desert-dogs-tickets/lacrosse/2027-02-12-7-30-pm/18611947"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/las-vegas-desert-dogs-tickets/lacrosse/2027-02-12-7-30-pm/18611947"
@@ -77045,6 +77249,26 @@
     }
    ],
    "id": "0ff4dbe9f92e",
+   "date": "2027-02-12"
+  },
+  {
+   "title": "Soul of Motown - Las Vegas",
+   "start": "2027-02-12T19:30:00-08:00",
+   "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-02-12-7-30-pm/18692854",
+   "address": "3000 Paradise",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-02-12-7-30-pm/18692854"
+    }
+   ],
+   "id": "f66526b4eda8",
    "date": "2027-02-12"
   },
   {
@@ -77473,6 +77697,26 @@
     }
    ],
    "id": "a22434243f2f",
+   "date": "2027-02-12"
+  },
+  {
+   "title": "Atomic Saloon Show (18+)",
+   "start": "2027-02-12T21:00:00-08:00",
+   "venue": "Atomic Saloon in the Grand Canal Shoppes",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-12-9-pm/18240985",
+   "address": "3377 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-12-9-pm/18240985"
+    }
+   ],
+   "id": "3fac7820e3f6",
    "date": "2027-02-12"
   },
   {
@@ -82556,11 +82800,11 @@
    "date": "2027-02-16"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-02-16T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-16-6-30-pm/19100021",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-16-6-30-pm/19100021",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -82569,10 +82813,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-16-6-30-pm/19100021"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-16-6-30-pm/19100021"
     }
    ],
-   "id": "0c75d79d6ad9",
+   "id": "ddf7f3978167",
    "date": "2027-02-16"
   },
   {
@@ -83636,26 +83880,6 @@
    "date": "2027-02-17"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-02-17T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-17-6-30-pm/19100044",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-17-6-30-pm/19100044"
-    }
-   ],
-   "id": "b6a0f1d58197",
-   "date": "2027-02-17"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-02-17T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -83673,6 +83897,26 @@
     }
    ],
    "id": "9ccd4952641d",
+   "date": "2027-02-17"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-02-17T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-17-6-30-pm/19100044",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-17-6-30-pm/19100044"
+    }
+   ],
+   "id": "8ffbb0c277a1",
    "date": "2027-02-17"
   },
   {
@@ -93804,30 +94048,6 @@
    "date": "2027-02-24"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-02-24T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-24-6-30-pm/19100029",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-24-6-30-pm/19100029"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-24-8-30-pm/18687991"
-    }
-   ],
-   "id": "5db80d8fccd1",
-   "date": "2027-02-24"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-02-24T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -93845,6 +94065,26 @@
     }
    ],
    "id": "542c04a8f6d0",
+   "date": "2027-02-24"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-02-24T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-24-6-30-pm/19100029",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-02-24-6-30-pm/19100029"
+    }
+   ],
+   "id": "f3c05373b5d8",
    "date": "2027-02-24"
   },
   {
@@ -94553,6 +94793,26 @@
     }
    ],
    "id": "ab465e805307",
+   "date": "2027-02-24"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-02-24T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-24-8-30-pm/18687991",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-24-8-30-pm/18687991"
+    }
+   ],
+   "id": "5db80d8fccd1",
    "date": "2027-02-24"
   },
   {
@@ -96965,6 +97225,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-02-26-6-30-pm/18635245"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-02-26-9-pm/18635244"
     }
    ],
@@ -96989,26 +97253,6 @@
     }
    ],
    "id": "1a260cdbebaa",
-   "date": "2027-02-26"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-26T18:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-26-6-30-pm/concert/18629959",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-26-6-30-pm/concert/18629959"
-    }
-   ],
-   "id": "268ea4e229b6",
    "date": "2027-02-26"
   },
   {
@@ -99686,6 +99930,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-02-27-7-30-pm/18781601"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-02-27-10-30-pm/18781605"
     }
    ],
    "id": "6f6201ad45e0",
@@ -100134,14 +100382,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-27-8-30-pm/18687976"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-27-10-30-pm/18687913"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-02-27-10-30-pm/18687913"
     }
    ],
    "id": "5d44abb10bdb",
@@ -100483,6 +100723,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/fantasy-tickets/dance/2027-02-27-10-30-pm/18583069"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/fantasy-tickets/dance/2027-02-27-10-30-pm/18583069"
@@ -101992,26 +102236,6 @@
    "date": "2027-03-01"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-03-01T06:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-01-6-30-am/19100000",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-01-6-30-am/19100000"
-    }
-   ],
-   "id": "eff46e8ed2cc",
-   "date": "2027-03-01"
-  },
-  {
    "title": "Eiffel Tower Experience - Las Vegas",
    "start": "2027-03-01T12:00:00-08:00",
    "venue": "Le Theatre Des Arts at Paris Las Vegas",
@@ -102361,6 +102585,26 @@
     }
    ],
    "id": "ad7499f99234",
+   "date": "2027-03-01"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-03-01T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-01-6-30-pm/19100000",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-01-6-30-pm/19100000"
+    }
+   ],
+   "id": "286f667bdf64",
    "date": "2027-03-01"
   },
   {
@@ -103332,11 +103576,11 @@
    "date": "2027-03-02"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-03-02T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-02-6-30-pm/19100038",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-02-6-30-pm/19100038",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -103345,10 +103589,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-02-6-30-pm/19100038"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-02-6-30-pm/19100038"
     }
    ],
-   "id": "7d184a0f47dd",
+   "id": "57e5c960cdec",
    "date": "2027-03-02"
   },
   {
@@ -104476,26 +104720,6 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-03-03T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-03-6-30-pm/19099999",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-03-6-30-pm/19099999"
-    }
-   ],
-   "id": "c1a6ac5db8b9",
-   "date": "2027-03-03"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-03-03T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -104513,6 +104737,26 @@
     }
    ],
    "id": "082276a23a7e",
+   "date": "2027-03-03"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-03-03T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-03-6-30-pm/19099999",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-03-6-30-pm/19099999"
+    }
+   ],
+   "id": "c788cee2b975",
    "date": "2027-03-03"
   },
   {
@@ -104768,11 +105012,11 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Buena Vista Social Club - The Musical - Las Vegas",
+   "title": "Buena Vista Social Club - Musical - Las Vegas",
    "start": "2027-03-03T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -104781,11 +105025,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
     }
    ],
    "id": "39134dbb2320",
@@ -105818,10 +106062,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-michael-jackson-one-tickets/cirque-du-soleil/2027-03-04-6-30-pm/18636346"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-michael-jackson-one-tickets/cirque-du-soleil/2027-03-04-9-pm/18636347"
     }
    ],
    "id": "75706de7c850",
@@ -105937,6 +106177,26 @@
     }
    ],
    "id": "c3f6a0a16f7e",
+   "date": "2027-03-04"
+  },
+  {
+   "title": "Arturo Vaca",
+   "start": "2027-03-04T19:00:00-08:00",
+   "venue": "Wiseguys Las Vegas Town Square",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/arturo-vaca-tickets/comedy/2027-03-04-7-pm/19117140",
+   "address": "6593 S Las Vegas Blvd Ste b 222",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/arturo-vaca-tickets/comedy/2027-03-04-7-pm/19117140"
+    }
+   ],
+   "id": "659a1afd0a04",
    "date": "2027-03-04"
   },
   {
@@ -106731,6 +106991,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-03-04-9-pm/18771039"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-03-04-9-pm/18771039"
@@ -108525,6 +108789,26 @@
     }
    ],
    "id": "4472923cb0c3",
+   "date": "2027-03-05"
+  },
+  {
+   "title": "Marlon Wayans",
+   "start": "2027-03-05T21:00:00-08:00",
+   "venue": "New York-New York Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/marlon-wayans-tickets/comedy/2027-03-05-9-pm/19113775",
+   "address": "3790 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/marlon-wayans-tickets/comedy/2027-03-05-9-pm/19113775"
+    }
+   ],
+   "id": "c41182f68065",
    "date": "2027-03-05"
   },
   {
@@ -110640,6 +110924,26 @@
    "date": "2027-03-06"
   },
   {
+   "title": "Marlon Wayans",
+   "start": "2027-03-06T21:00:00-08:00",
+   "venue": "New York-New York Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/marlon-wayans-tickets/comedy/2027-03-06-9-pm/19113773",
+   "address": "3790 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/marlon-wayans-tickets/comedy/2027-03-06-9-pm/19113773"
+    }
+   ],
+   "id": "534e01b10091",
+   "date": "2027-03-06"
+  },
+  {
    "title": "ROUGE - The Sexiest Show in Vegas! - Las Vegas",
    "start": "2027-03-06T21:00:00-08:00",
    "venue": "The Strat Theater at Stratosphere",
@@ -111844,30 +112148,6 @@
    "date": "2027-03-07"
   },
   {
-   "title": "Magic Mike Live (18+)",
-   "start": "2027-03-07T19:30:00-08:00",
-   "venue": "SAHARA Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-03-07-7-30-pm/18717046",
-   "address": "2535 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-03-07-7-30-pm/18717046"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-03-07-10-pm/18717045"
-    }
-   ],
-   "id": "0b91992d3a47",
-   "date": "2027-03-07"
-  },
-  {
    "title": "Merry Motown \u2013 All Motown",
    "start": "2027-03-07T19:30:00-08:00",
    "venue": "The Modern Showrooms at Alexis Park",
@@ -111939,6 +112219,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-03-07-7-30-pm/18657439"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-03-07-7-30-pm/18657439"
@@ -112249,6 +112533,26 @@
     }
    ],
    "id": "e66710f32f71",
+   "date": "2027-03-07"
+  },
+  {
+   "title": "Magic Mike Live (18+)",
+   "start": "2027-03-07T22:00:00-08:00",
+   "venue": "SAHARA Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-03-07-10-pm/18717045",
+   "address": "2535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-03-07-10-pm/18717045"
+    }
+   ],
+   "id": "0b91992d3a47",
    "date": "2027-03-07"
   },
   {
@@ -113864,11 +114168,11 @@
    "date": "2027-03-09"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-03-09T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-09-6-30-pm/19100012",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-09-6-30-pm/19100012",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -113877,14 +114181,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-09-6-30-pm/19100012"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-09-8-30-pm/18687806"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-09-6-30-pm/19100012"
     }
    ],
-   "id": "951c84228957",
+   "id": "aa1330d63ec3",
    "date": "2027-03-09"
   },
   {
@@ -113929,7 +114229,7 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-03-09-9-pm/18372526"
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-03-09-9-30-pm/18372526"
     }
    ],
    "id": "2cdb984e88c9",
@@ -114477,6 +114777,26 @@
     }
    ],
    "id": "774a6aefab0c",
+   "date": "2027-03-09"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-03-09T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-09-8-30-pm/18687806",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-09-8-30-pm/18687806"
+    }
+   ],
+   "id": "951c84228957",
    "date": "2027-03-09"
   },
   {
@@ -115100,30 +115420,6 @@
    "date": "2027-03-10"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-03-10T18:30:00-08:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-10-6-30-pm/19100017",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-10-6-30-pm/19100017"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-10-8-30-pm/18687835"
-    }
-   ],
-   "id": "5636f8c04501",
-   "date": "2027-03-10"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-03-10T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -115141,6 +115437,26 @@
     }
    ],
    "id": "ff4e733e981d",
+   "date": "2027-03-10"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-03-10T18:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-10-6-30-pm/19100017",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-10-6-30-pm/19100017"
+    }
+   ],
+   "id": "025623926881",
    "date": "2027-03-10"
   },
   {
@@ -115845,6 +116161,26 @@
     }
    ],
    "id": "e7738d8e14df",
+   "date": "2027-03-10"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-03-10T20:30:00-08:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-10-8-30-pm/18687835",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-10-8-30-pm/18687835"
+    }
+   ],
+   "id": "5636f8c04501",
    "date": "2027-03-10"
   },
   {
@@ -116741,6 +117077,26 @@
     }
    ],
    "id": "6e22ec50f1e5",
+   "date": "2027-03-11"
+  },
+  {
+   "title": "Mason James",
+   "start": "2027-03-11T19:00:00-08:00",
+   "venue": "Wiseguys Las Vegas Town Square",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/mason-james-tickets/comedy/2027-03-11-7-pm/19117139",
+   "address": "6593 S Las Vegas Blvd Ste b 222",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mason-james-tickets/comedy/2027-03-11-7-pm/19117139"
+    }
+   ],
+   "id": "f786d0ec8a9e",
    "date": "2027-03-11"
   },
   {
@@ -118174,10 +118530,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-03-12-6-30-pm/18635282"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-03-12-9-pm/18635286"
     }
    ],
    "id": "14293c2ffe00",
@@ -119203,6 +119555,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-03-12-9-pm/18771058"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/rouge-the-sexiest-show-in-vegas-tickets/theater/2027-03-12-9-pm/18771058"
@@ -123024,30 +123380,6 @@
    "date": "2027-03-15"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-03-15T18:30:00-07:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-15-6-30-pm/19100031",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-15-6-30-pm/19100031"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-15-8-30-pm/18688304"
-    }
-   ],
-   "id": "8ce8a240d6ee",
-   "date": "2027-03-15"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-03-15T18:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -123065,6 +123397,26 @@
     }
    ],
    "id": "2c474f718bd6",
+   "date": "2027-03-15"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-03-15T18:30:00-07:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-15-6-30-pm/19100031",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-15-6-30-pm/19100031"
+    }
+   ],
+   "id": "aea48d0d77d2",
    "date": "2027-03-15"
   },
   {
@@ -123557,6 +123909,26 @@
     }
    ],
    "id": "7847b35286c9",
+   "date": "2027-03-15"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-03-15T20:30:00-07:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-15-8-30-pm/18688304",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-15-8-30-pm/18688304"
+    }
+   ],
+   "id": "8ce8a240d6ee",
    "date": "2027-03-15"
   },
   {
@@ -124060,11 +124432,11 @@
    "date": "2027-03-16"
   },
   {
-   "title": "Laugh Factory",
+   "title": "Rich Little",
    "start": "2027-03-16T18:30:00-07:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-16-6-30-pm/19100016",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-16-6-30-pm/19100016",
    "address": "3645 Las Vegas Blvd S",
    "postal_code": "89109",
    "category": "Comedy",
@@ -124073,14 +124445,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-16-6-30-pm/19100016"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-16-8-30-pm/18687911"
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-16-6-30-pm/19100016"
     }
    ],
-   "id": "34b22ab2c52d",
+   "id": "ae45ef6e6bec",
    "date": "2027-03-16"
   },
   {
@@ -124597,6 +124965,26 @@
     }
    ],
    "id": "27f49fad8a48",
+   "date": "2027-03-16"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-03-16T20:30:00-07:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-16-8-30-pm/18687911",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-16-8-30-pm/18687911"
+    }
+   ],
+   "id": "34b22ab2c52d",
    "date": "2027-03-16"
   },
   {
@@ -125144,30 +125532,6 @@
    "date": "2027-03-17"
   },
   {
-   "title": "Laugh Factory",
-   "start": "2027-03-17T18:30:00-07:00",
-   "venue": "The Laugh Factory Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-17-6-30-pm/19100014",
-   "address": "3645 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-17-6-30-pm/19100014"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-17-8-30-pm/18687845"
-    }
-   ],
-   "id": "d74b18393789",
-   "date": "2027-03-17"
-  },
-  {
    "title": "Piano Man",
    "start": "2027-03-17T18:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -125185,6 +125549,26 @@
     }
    ],
    "id": "4af37902f2de",
+   "date": "2027-03-17"
+  },
+  {
+   "title": "Rich Little",
+   "start": "2027-03-17T18:30:00-07:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-17-6-30-pm/19100014",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/rich-little-tickets/comedy/2027-03-17-6-30-pm/19100014"
+    }
+   ],
+   "id": "5002d01790b3",
    "date": "2027-03-17"
   },
   {
@@ -125624,27 +126008,23 @@
    "date": "2027-03-17"
   },
   {
-   "title": "Foreigner",
+   "title": "Foreigner: 50 Years of Hits at The Venetian Theatre",
    "start": "2027-03-17T20:00:00-07:00",
-   "venue": "Venetian Theatre at the Venetian Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/foreigner-tickets/las-vegas-nevada-venetian-theatre-at-the-venetian-resort-2027-03-17-8-pm/concert/18724001",
-   "address": "3355 South Las Vegas Boulevard",
+   "venue": "The Venetian Resort Las Vegas",
+   "source": "vegas4locals",
+   "url": "https://vegas.vdvm.net/Qy76Ez",
+   "address": "3355 S Las Vegas Blvd, Las Vegas, NV 89109",
    "postal_code": "89109",
    "category": "Concerts",
    "price": "$129",
    "area": "The Strip",
    "sources": [
     {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/foreigner-tickets/las-vegas-nevada-venetian-theatre-at-the-venetian-resort-2027-03-17-8-pm/concert/18724001"
-    },
-    {
      "name": "vegas4locals",
      "url": "https://vegas.vdvm.net/Qy76Ez"
     }
    ],
-   "id": "c19c2664117a",
+   "id": "360d70f769b4",
    "date": "2027-03-17"
   },
   {
@@ -125699,6 +126079,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-17-8-pm/19043610"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/steve-falcon-tickets/comedy/2027-03-17-8-pm/19043610"
@@ -125805,6 +126189,26 @@
     }
    ],
    "id": "f4282a8e7ee6",
+   "date": "2027-03-17"
+  },
+  {
+   "title": "Laugh Factory",
+   "start": "2027-03-17T20:30:00-07:00",
+   "venue": "The Laugh Factory Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-17-8-30-pm/18687845",
+   "address": "3645 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-17-8-30-pm/18687845"
+    }
+   ],
+   "id": "d74b18393789",
    "date": "2027-03-17"
   },
   {
