@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:26:04+00:00",
+ "generated": "2026-12-23T13:18:01+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,7 +32,7 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 7221
+   "count": 7249
   },
   {
    "source": "vegas4locals",
@@ -7190,6 +7190,26 @@
    ],
    "id": "7aa4c71f893c",
    "date": "2026-12-26"
+  },
+  {
+   "title": "Distinct Motive",
+   "start": "2026-12-27T03:30:00-08:00",
+   "venue": "SUBSTANCE",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/distinct-motive-tickets/las-vegas-nevada-substance-2-1-2026-12-27-3-30-am/concert/19120760",
+   "address": "450 Fremont St #270",
+   "postal_code": "89101",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/distinct-motive-tickets/las-vegas-nevada-substance-2-1-2026-12-27-3-30-am/concert/19120760"
+    }
+   ],
+   "id": "4d100119ef9f",
+   "date": "2026-12-27"
   },
   {
    "title": "Enchant Las Vegas 2026",
@@ -17536,11 +17556,11 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Magic Mike Tour - Las Vegas",
+   "title": "Magic Mike Live (18+)",
    "start": "2027-01-01T19:30:00-08:00",
    "venue": "SAHARA Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223",
+   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231",
    "address": "2535 Las Vegas Blvd South",
    "postal_code": "89109",
    "category": "Shows",
@@ -17549,22 +17569,22 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-10-pm/19103225"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231"
     },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-10-pm/18618232"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-10-pm/19103225"
     }
    ],
-   "id": "185d1ef89651",
+   "id": "842b1fc2580b",
    "date": "2027-01-01"
   },
   {
@@ -18210,10 +18230,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/dom-dolla-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-01-10-30-pm/concert/18976722"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/dom-dolla-tickets/las-vegas-nevada-liv-nightclub-las-vegas-2027-01-01-10-30-pm/concert/18976722"
     }
    ],
    "id": "610a93f0016d",
@@ -18237,6 +18253,26 @@
     }
    ],
    "id": "0c4ef40d033d",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Fantasy - Las Vegas",
+   "start": "2027-01-01T22:30:00-08:00",
+   "venue": "Luxor Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/fantasy-tickets/dance/2027-01-01-10-30-pm/18582961",
+   "address": "3900 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/fantasy-tickets/dance/2027-01-01-10-30-pm/18582961"
+    }
+   ],
+   "id": "0c0b0fb915ff",
    "date": "2027-01-01"
   },
   {
@@ -18998,10 +19034,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-01-02-6-30-pm/18635086"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-01-02-9-pm/18635087"
     }
    ],
    "id": "1eb61c63a741",
@@ -19028,7 +19060,7 @@
    "date": "2027-01-02"
   },
   {
-   "title": "Piano Man - A Tribute to Billy Joel and Elton John",
+   "title": "Piano Man",
    "start": "2027-01-02T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
@@ -19044,7 +19076,7 @@
      "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-02-6-30-pm/concert/18572171"
     }
    ],
-   "id": "c54cb05cd996",
+   "id": "0aef7862bd8d",
    "date": "2027-01-02"
   },
   {
@@ -19522,6 +19554,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-02-10-pm/18618234"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-02-7-30-pm/19118884"
     }
    ],
    "id": "622e69028ef8",
@@ -20047,6 +20083,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/sexxy-the-show-tickets/las-vegas-nevada-mandalay-bay-2027-01-02-9-pm/concert/18931491"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/sexxy-the-show-tickets/las-vegas-nevada-mandalay-bay-2027-01-02-9-pm/concert/18931491"
@@ -20948,7 +20988,27 @@
    "date": "2027-01-03"
   },
   {
-   "title": "Piano Man - A Tribute to Billy Joel and Elton John",
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-03T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-03-6-30-pm/concert/19120819",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-03-6-30-pm/concert/19120819"
+    }
+   ],
+   "id": "58f3d6d8347b",
+   "date": "2027-01-03"
+  },
+  {
+   "title": "Piano Man",
    "start": "2027-01-03T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
@@ -20964,7 +21024,7 @@
      "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-03-6-30-pm/concert/18572172"
     }
    ],
-   "id": "925e6f2ef33b",
+   "id": "f3847c85883f",
    "date": "2027-01-03"
   },
   {
@@ -21909,6 +21969,26 @@
     }
    ],
    "id": "3fb00622a13f",
+   "date": "2027-01-04"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-04T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-04-6-30-pm/concert/19120805",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-04-6-30-pm/concert/19120805"
+    }
+   ],
+   "id": "6e595311a665",
    "date": "2027-01-04"
   },
   {
@@ -23601,26 +23681,6 @@
     }
    ],
    "id": "db5126f590bd",
-   "date": "2027-01-06"
-  },
-  {
-   "title": "Atomic Saloon Show (18+)",
-   "start": "2027-01-06T19:00:00-08:00",
-   "venue": "Atomic Saloon in the Grand Canal Shoppes",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-01-06-7-pm/18237727",
-   "address": "3377 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-01-06-7-pm/18237727"
-    }
-   ],
-   "id": "f82d1f763484",
    "date": "2027-01-06"
   },
   {
@@ -29112,6 +29172,26 @@
    "date": "2027-01-10"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-10T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-10-6-30-pm/concert/19120820",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-10-6-30-pm/concert/19120820"
+    }
+   ],
+   "id": "21acf4b077e1",
+   "date": "2027-01-10"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-01-10T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -29993,6 +30073,26 @@
     }
    ],
    "id": "40202cc19b59",
+   "date": "2027-01-11"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-11T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-11-6-30-pm/concert/19120809",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-11-6-30-pm/concert/19120809"
+    }
+   ],
+   "id": "53f8b78404c3",
    "date": "2027-01-11"
   },
   {
@@ -30920,6 +31020,26 @@
    "date": "2027-01-12"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-12T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-12-6-30-pm/concert/18572193",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-12-6-30-pm/concert/18572193"
+    }
+   ],
+   "id": "3086980030e8",
+   "date": "2027-01-12"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-01-12T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -31409,26 +31529,6 @@
     }
    ],
    "id": "4f54d0c643cf",
-   "date": "2027-01-12"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-01-12T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-12-8-30-pm/concert/18572193",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-12-8-30-pm/concert/18572193"
-    }
-   ],
-   "id": "3086980030e8",
    "date": "2027-01-12"
   },
   {
@@ -32156,7 +32256,7 @@
    "start": "2027-01-13T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -32165,11 +32265,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
     }
    ],
    "id": "6ab9ee86f243",
@@ -32976,6 +33076,26 @@
    "date": "2027-01-14"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-14T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-14-6-30-pm/concert/18572195",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-14-6-30-pm/concert/18572195"
+    }
+   ],
+   "id": "31101818b3b0",
+   "date": "2027-01-14"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-01-14T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -33368,7 +33488,7 @@
    "start": "2027-01-14T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-14-7-30-pm/concert/18706080",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-14-7-30-pm/concert/18706081",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -33377,11 +33497,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-14-7-30-pm/concert/18706080"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-14-7-30-pm/concert/18706081"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-14-7-30-pm/concert/18706081"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-14-7-30-pm/concert/18706080"
     }
    ],
    "id": "940f0dd450d2",
@@ -33712,26 +33832,6 @@
    "date": "2027-01-14"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-01-14T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-14-8-30-pm/concert/18572195",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-14-8-30-pm/concert/18572195"
-    }
-   ],
-   "id": "31101818b3b0",
-   "date": "2027-01-14"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-01-14T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -34040,7 +34140,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -34049,11 +34149,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     }
    ],
    "id": "e812ef098014",
@@ -34752,26 +34852,6 @@
    "date": "2027-01-15"
   },
   {
-   "title": "Queen Selena - A Tribute to Selena",
-   "start": "2027-01-15T19:00:00-08:00",
-   "venue": "Pegasus Showroom - Alexis Park All Suite Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-15-7-pm/concert/18311059",
-   "address": "375 E Harmon Ave",
-   "postal_code": "89169",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-15-7-pm/concert/18311059"
-    }
-   ],
-   "id": "5447cb66f4d9",
-   "date": "2027-01-15"
-  },
-  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-15T19:00:00-08:00",
    "venue": "Rio Hotel and Casino - Empire Strips Back Theater",
@@ -34783,6 +34863,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-15-7-pm/18518685"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-15-7-pm/18518685"
@@ -36492,6 +36576,26 @@
    "date": "2027-01-16"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-16T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-16-6-30-pm/concert/18572197",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-16-6-30-pm/concert/18572197"
+    }
+   ],
+   "id": "36245cf454f7",
+   "date": "2027-01-16"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-01-16T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -36692,26 +36796,6 @@
    "date": "2027-01-16"
   },
   {
-   "title": "Motown Extreme",
-   "start": "2027-01-16T19:00:00-08:00",
-   "venue": "Motown Extreme Theater",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-01-16-7-pm/concert/18977669",
-   "address": "9175 S Las Vegas Blvd suite 120",
-   "postal_code": "89123",
-   "category": "Shows",
-   "price": "",
-   "area": "Southwest",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-01-16-7-pm/concert/18977669"
-    }
-   ],
-   "id": "6507dce4fecf",
-   "date": "2027-01-16"
-  },
-  {
    "title": "Piff The Magic Dragon - Las Vegas",
    "start": "2027-01-16T19:00:00-08:00",
    "venue": "Flamingo Showroom at Flamingo Las Vegas",
@@ -36743,6 +36827,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-16-7-pm/concert/18311060"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-16-7-pm/concert/18311060"
@@ -37381,26 +37469,6 @@
     }
    ],
    "id": "5818a499d804",
-   "date": "2027-01-16"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-01-16T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-16-8-30-pm/concert/18572197",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-16-8-30-pm/concert/18572197"
-    }
-   ],
-   "id": "36245cf454f7",
    "date": "2027-01-16"
   },
   {
@@ -38397,6 +38465,26 @@
     }
    ],
    "id": "f67acba2c2ea",
+   "date": "2027-01-17"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-17T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-17-6-30-pm/concert/19120797",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-17-6-30-pm/concert/19120797"
+    }
+   ],
+   "id": "896142b2c26e",
    "date": "2027-01-17"
   },
   {
@@ -39616,6 +39704,26 @@
    "date": "2027-01-18"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-18T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-18-6-30-pm/concert/19120822",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-18-6-30-pm/concert/19120822"
+    }
+   ],
+   "id": "b6dcf85ba51a",
+   "date": "2027-01-18"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-01-18T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -40640,6 +40748,26 @@
    "date": "2027-01-19"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-19T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-19-6-30-pm/concert/18572201",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-19-6-30-pm/concert/18572201"
+    }
+   ],
+   "id": "60bdea73d712",
+   "date": "2027-01-19"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-01-19T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -41212,26 +41340,6 @@
    "date": "2027-01-19"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-01-19T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-19-8-30-pm/concert/18572201",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-19-8-30-pm/concert/18572201"
-    }
-   ],
-   "id": "60bdea73d712",
-   "date": "2027-01-19"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-01-19T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -41693,6 +41801,26 @@
     }
    ],
    "id": "5c0f2afa24da",
+   "date": "2027-01-20"
+  },
+  {
+   "title": "Gianmarco Soresi",
+   "start": "2027-01-20T18:30:00-08:00",
+   "venue": "Wiseguys Las Vegas Town Square",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/gianmarco-soresi-tickets/comedy/2027-01-20-6-30-pm/19117128",
+   "address": "6593 S Las Vegas Blvd Ste b 222",
+   "postal_code": "89119",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/gianmarco-soresi-tickets/comedy/2027-01-20-6-30-pm/19117128"
+    }
+   ],
+   "id": "7eb107bba2e8",
    "date": "2027-01-20"
   },
   {
@@ -43084,6 +43212,26 @@
    "date": "2027-01-21"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-21T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-21-6-30-pm/concert/18572203",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-21-6-30-pm/concert/18572203"
+    }
+   ],
+   "id": "6425d7341b0e",
+   "date": "2027-01-21"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-01-21T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -43432,26 +43580,6 @@
    "date": "2027-01-21"
   },
   {
-   "title": "Gordie Brown",
-   "start": "2027-01-21T19:30:00-08:00",
-   "venue": "The Showroom at the Golden Nugget Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-01-21-7-30-pm/18848712",
-   "address": "301 Fremont Street",
-   "postal_code": "89101",
-   "category": "Comedy",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-01-21-7-30-pm/18848712"
-    }
-   ],
-   "id": "662a01210088",
-   "date": "2027-01-21"
-  },
-  {
    "title": "John Caparulo (18+)",
    "start": "2027-01-21T19:30:00-08:00",
    "venue": "Jimmy Kimmel's Comedy Club at the Linq Promenade",
@@ -43536,7 +43664,7 @@
    "start": "2027-01-21T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706105",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706103",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -43545,11 +43673,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706105"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706103"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706103"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-21-7-30-pm/concert/18706105"
     }
    ],
    "id": "d78fd6635b01",
@@ -43897,26 +44025,6 @@
     }
    ],
    "id": "77208389d379",
-   "date": "2027-01-21"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-01-21T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-21-8-30-pm/concert/18572203",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-21-8-30-pm/concert/18572203"
-    }
-   ],
-   "id": "6425d7341b0e",
    "date": "2027-01-21"
   },
   {
@@ -46660,6 +46768,26 @@
    "date": "2027-01-23"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-23T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-23-6-30-pm/concert/18572183",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-23-6-30-pm/concert/18572183"
+    }
+   ],
+   "id": "acd98ba84cf9",
+   "date": "2027-01-23"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-01-23T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -47084,26 +47212,6 @@
    "date": "2027-01-23"
   },
   {
-   "title": "Gordie Brown",
-   "start": "2027-01-23T19:30:00-08:00",
-   "venue": "The Showroom at the Golden Nugget Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-01-23-7-30-pm/18848719",
-   "address": "301 Fremont Street",
-   "postal_code": "89101",
-   "category": "Comedy",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-01-23-7-30-pm/18848719"
-    }
-   ],
-   "id": "f9d6a9fa463a",
-   "date": "2027-01-23"
-  },
-  {
    "title": "Magic Mike Live (18+)",
    "start": "2027-01-23T19:30:00-08:00",
    "venue": "SAHARA Las Vegas",
@@ -47145,30 +47253,6 @@
     }
    ],
    "id": "74062dc6f0ac",
-   "date": "2027-01-23"
-  },
-  {
-   "title": "Nate Bargatze",
-   "start": "2027-01-23T19:30:00-08:00",
-   "venue": "Encore at Wynn Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-23-7-30-pm/18673418",
-   "address": "3131 Las Vegas Boulevard South",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-23-7-30-pm/18673418"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-23-10-30-pm/18673414"
-    }
-   ],
-   "id": "9f2e59cd8f51",
    "date": "2027-01-23"
   },
   {
@@ -47223,6 +47307,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-01-23-7-30-pm/18657477"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-01-23-7-30-pm/18657477"
@@ -47652,26 +47740,6 @@
    "date": "2027-01-23"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-01-23T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-23-8-30-pm/concert/18572183",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-23-8-30-pm/concert/18572183"
-    }
-   ],
-   "id": "acd98ba84cf9",
-   "date": "2027-01-23"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-01-23T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -48012,6 +48080,26 @@
    "date": "2027-01-23"
   },
   {
+   "title": "Nate Bargatze",
+   "start": "2027-01-23T22:30:00-08:00",
+   "venue": "Encore at Wynn Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-23-10-30-pm/18673414",
+   "address": "3131 Las Vegas Boulevard South",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-23-10-30-pm/18673414"
+    }
+   ],
+   "id": "9f2e59cd8f51",
+   "date": "2027-01-23"
+  },
+  {
    "title": "The Chainsmokers at XS Nightclub Las Vegas",
    "start": "2027-01-23T22:30:00-08:00",
    "venue": "Wynn Las Vegas Resort",
@@ -48232,7 +48320,7 @@
    "start": "2027-01-24T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706115",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706117",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -48241,11 +48329,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706115"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706117"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706117"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-24-2-pm/concert/18706115"
     }
    ],
    "id": "38d9e1900c21",
@@ -48701,6 +48789,26 @@
     }
    ],
    "id": "c8003d62e3fd",
+   "date": "2027-01-24"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-24T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-24-6-30-pm/concert/19120804",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-24-6-30-pm/concert/19120804"
+    }
+   ],
+   "id": "e7cb075c5b90",
    "date": "2027-01-24"
   },
   {
@@ -49928,6 +50036,26 @@
    "date": "2027-01-25"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-25T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-25-6-30-pm/concert/19120808",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-25-6-30-pm/concert/19120808"
+    }
+   ],
+   "id": "c901b50610bc",
+   "date": "2027-01-25"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-01-25T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -51008,6 +51136,26 @@
    "date": "2027-01-26"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-26T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-26-6-30-pm/concert/18588240",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-26-6-30-pm/concert/18588240"
+    }
+   ],
+   "id": "6ec631e4b1e1",
+   "date": "2027-01-26"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-01-26T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -51597,26 +51745,6 @@
     }
    ],
    "id": "2757aba1b764",
-   "date": "2027-01-26"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-01-26T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-26-8-30-pm/concert/18588240",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-26-8-30-pm/concert/18588240"
-    }
-   ],
-   "id": "6ec631e4b1e1",
    "date": "2027-01-26"
   },
   {
@@ -52556,7 +52684,7 @@
    "start": "2027-01-27T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-27-7-30-pm/concert/18706118",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-27-7-30-pm/concert/18706122",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -52565,11 +52693,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-27-7-30-pm/concert/18706118"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-27-7-30-pm/concert/18706122"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-27-7-30-pm/concert/18706122"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-27-7-30-pm/concert/18706118"
     }
    ],
    "id": "52e213905d08",
@@ -53492,6 +53620,26 @@
    "date": "2027-01-28"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-28T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-28-6-30-pm/concert/18590920",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-28-6-30-pm/concert/18590920"
+    }
+   ],
+   "id": "b66b73369ad4",
+   "date": "2027-01-28"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-01-28T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -54292,26 +54440,6 @@
    "date": "2027-01-28"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-01-28T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-28-8-30-pm/concert/18590920",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-28-8-30-pm/concert/18590920"
-    }
-   ],
-   "id": "b66b73369ad4",
-   "date": "2027-01-28"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-01-28T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -54556,6 +54684,26 @@
    "date": "2027-01-29"
   },
   {
+   "title": "Drag Your Sass to Brunch - Las Vegas",
+   "start": "2027-01-29T12:00:00-08:00",
+   "venue": "Hamburger Mary's - Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-29-12-pm/18965983",
+   "address": "1700 E Flamingo Rd",
+   "postal_code": "89119",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-29-12-pm/18965983"
+    }
+   ],
+   "id": "0ef84d9edbbc",
+   "date": "2027-01-29"
+  },
+  {
    "title": "Eiffel Tower Experience - Las Vegas",
    "start": "2027-01-29T12:00:00-08:00",
    "venue": "Le Theatre Des Arts at Paris Las Vegas",
@@ -54567,10 +54715,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/eiffel-tower-experience-tickets/family/2027-01-29-12-pm/18730339"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/eiffel-tower-experience-tickets/family/2027-01-29-12-pm/18730339"
@@ -56353,6 +56497,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-30-12-pm/18965979"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/drag-your-sass-to-brunch-tickets/entertainment/2027-01-30-2-30-pm/18965981"
     }
    ],
@@ -56377,26 +56525,6 @@
     }
    ],
    "id": "1d95a9bbde3b",
-   "date": "2027-01-30"
-  },
-  {
-   "title": "Ultimate Music Experience",
-   "start": "2027-01-30T12:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2027-01-30-12-pm/concert/18405578",
-   "address": "3850 Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2027-01-30-12-pm/concert/18405578"
-    }
-   ],
-   "id": "ad2cc97e3dcb",
    "date": "2027-01-30"
   },
   {
@@ -56936,6 +57064,26 @@
    "date": "2027-01-30"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-01-30T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-30-6-30-pm/concert/18590921",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-30-6-30-pm/concert/18590921"
+    }
+   ],
+   "id": "e9c004e50289",
+   "date": "2027-01-30"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-01-30T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -57062,10 +57210,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-30-7-pm/18759590"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-30-9-30-pm/18759504"
     }
    ],
    "id": "5559635dd7e7",
@@ -57964,26 +58108,6 @@
    "date": "2027-01-30"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-01-30T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-30-8-30-pm/concert/18590921",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-30-8-30-pm/concert/18590921"
-    }
-   ],
-   "id": "e9c004e50289",
-   "date": "2027-01-30"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-01-30T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -58163,6 +58287,10 @@
    "price": "",
    "area": "Downtown / Fremont",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-30-9-30-pm/19066818"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-30-9-30-pm/19066818"
@@ -58973,6 +59101,26 @@
     }
    ],
    "id": "b9719f71ab91",
+   "date": "2027-01-31"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-01-31T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-31-6-30-pm/concert/19120802",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-01-31-6-30-pm/concert/19120802"
+    }
+   ],
+   "id": "85c7f55284b4",
    "date": "2027-01-31"
   },
   {
@@ -60076,6 +60224,26 @@
    "date": "2027-02-01"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-01T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-01-6-30-pm/concert/19120806",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-01-6-30-pm/concert/19120806"
+    }
+   ],
+   "id": "f9e57378c63a",
+   "date": "2027-02-01"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-02-01T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -61036,6 +61204,26 @@
    "date": "2027-02-02"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-02T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-02-6-30-pm/concert/18607564",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-02-6-30-pm/concert/18607564"
+    }
+   ],
+   "id": "c9107944b92c",
+   "date": "2027-02-02"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-02-02T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -61625,26 +61813,6 @@
     }
    ],
    "id": "76755fd28cb6",
-   "date": "2027-02-02"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-02T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-02-8-30-pm/concert/18607564",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-02-8-30-pm/concert/18607564"
-    }
-   ],
-   "id": "c9107944b92c",
    "date": "2027-02-02"
   },
   {
@@ -62528,7 +62696,7 @@
    "start": "2027-02-03T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-03-7-30-pm/concert/18706142",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-03-7-30-pm/concert/18706140",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -62537,11 +62705,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-03-7-30-pm/concert/18706142"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-03-7-30-pm/concert/18706140"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-03-7-30-pm/concert/18706140"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-03-7-30-pm/concert/18706142"
     }
    ],
    "id": "552f37139440",
@@ -63508,6 +63676,26 @@
    "date": "2027-02-04"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-04T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-04-6-30-pm/concert/18607566",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-04-6-30-pm/concert/18607566"
+    }
+   ],
+   "id": "67254eba9fba",
+   "date": "2027-02-04"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-04T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -63904,7 +64092,7 @@
    "start": "2027-02-04T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -63913,11 +64101,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706143"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-04-7-30-pm/concert/18706141"
     }
    ],
    "id": "1cd9f5159cdf",
@@ -64225,26 +64413,6 @@
     }
    ],
    "id": "59396f9907d1",
-   "date": "2027-02-04"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-04T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-04-8-30-pm/concert/18607566",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-04-8-30-pm/concert/18607566"
-    }
-   ],
-   "id": "67254eba9fba",
    "date": "2027-02-04"
   },
   {
@@ -65614,6 +65782,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-02-05-7-30-pm/18692906"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-02-05-7-30-pm/18692906"
     }
    ],
    "id": "4b1b42f1ffcb",
@@ -65637,26 +65809,6 @@
     }
    ],
    "id": "3d94126db62b",
-   "date": "2027-02-05"
-  },
-  {
-   "title": "The Mentalist - Las Vegas",
-   "start": "2027-02-05T19:30:00-08:00",
-   "venue": "V2 Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-05-7-30-pm/18213601",
-   "address": "3363 Las Vegas Blvd. Sout",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-05-7-30-pm/18213601"
-    }
-   ],
-   "id": "9114c9dba990",
    "date": "2027-02-05"
   },
   {
@@ -66484,7 +66636,7 @@
    "start": "2027-02-06T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706153",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706152",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -66493,11 +66645,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706153"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706152"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706152"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-06-2-pm/concert/18706153"
     }
    ],
    "id": "3b87b1b5a2d0",
@@ -67105,6 +67257,26 @@
     }
    ],
    "id": "19ff3c901e48",
+   "date": "2027-02-06"
+  },
+  {
+   "title": "Piano Man",
+   "start": "2027-02-06T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-06-6-30-pm/concert/18609876",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-06-6-30-pm/concert/18609876"
+    }
+   ],
+   "id": "2894f74b7f32",
    "date": "2027-02-06"
   },
   {
@@ -68029,26 +68201,6 @@
     }
    ],
    "id": "faf1cd0e2362",
-   "date": "2027-02-06"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-06T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-06-8-30-pm/concert/18609876",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-06-8-30-pm/concert/18609876"
-    }
-   ],
-   "id": "2894f74b7f32",
    "date": "2027-02-06"
   },
   {
@@ -69053,6 +69205,26 @@
     }
    ],
    "id": "b3d7bd329603",
+   "date": "2027-02-07"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-07T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-07-6-30-pm/concert/19120798",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-07-6-30-pm/concert/19120798"
+    }
+   ],
+   "id": "c108faf0093e",
    "date": "2027-02-07"
   },
   {
@@ -70244,6 +70416,26 @@
    "date": "2027-02-08"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-08T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-08-6-30-pm/concert/19120807",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-08-6-30-pm/concert/19120807"
+    }
+   ],
+   "id": "c28538c26af6",
+   "date": "2027-02-08"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-02-08T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -71208,6 +71400,26 @@
    "date": "2027-02-09"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-09T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-09-6-30-pm/concert/18413240",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-09-6-30-pm/concert/18413240"
+    }
+   ],
+   "id": "12119163aeee",
+   "date": "2027-02-09"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-02-09T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -71737,26 +71949,6 @@
     }
    ],
    "id": "8d9b11a471b9",
-   "date": "2027-02-09"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-09T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-09-8-30-pm/concert/18413240",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-09-8-30-pm/concert/18413240"
-    }
-   ],
-   "id": "12119163aeee",
    "date": "2027-02-09"
   },
   {
@@ -72620,7 +72812,7 @@
    "start": "2027-02-10T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -72629,11 +72821,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
     }
    ],
    "id": "edaab9f41a13",
@@ -73508,6 +73700,26 @@
    "date": "2027-02-11"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-11T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-11-6-30-pm/concert/18413235",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-11-6-30-pm/concert/18413235"
+    }
+   ],
+   "id": "cc52e2f9337e",
+   "date": "2027-02-11"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-11T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -74293,26 +74505,6 @@
     }
    ],
    "id": "6711193cb05a",
-   "date": "2027-02-11"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-11T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-11-8-30-pm/concert/18413235",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-11-8-30-pm/concert/18413235"
-    }
-   ],
-   "id": "cc52e2f9337e",
    "date": "2027-02-11"
   },
   {
@@ -76004,6 +76196,26 @@
    "date": "2027-02-12"
   },
   {
+   "title": "Voz De Mando",
+   "start": "2027-02-12T20:00:00-08:00",
+   "venue": "Gold Spike",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/voz-de-mando-tickets/las-vegas-nevada-gold-spike-2027-02-12-8-pm/concert/19119760",
+   "address": "217 N. Las Vegas Blvd",
+   "postal_code": "89101",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/voz-de-mando-tickets/las-vegas-nevada-gold-spike-2027-02-12-8-pm/concert/19119760"
+    }
+   ],
+   "id": "4b7c7983f113",
+   "date": "2027-02-12"
+  },
+  {
    "title": "Zombie Burlesque - Las Vegas",
    "start": "2027-02-12T20:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -76509,6 +76721,26 @@
     }
    ],
    "id": "bb45c8081513",
+   "date": "2027-02-13"
+  },
+  {
+   "title": "JAMZ All Stars",
+   "start": "2027-02-13T08:00:00-08:00",
+   "venue": "Orleans Arena",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/party-with-the-stars-tickets/sports/2027-02-13-8-am/19102686",
+   "address": "4500 West Tropicana Avenue",
+   "postal_code": "89103",
+   "category": "Sports",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/party-with-the-stars-tickets/sports/2027-02-13-8-am/19102686"
+    }
+   ],
+   "id": "884897bb54a5",
    "date": "2027-02-13"
   },
   {
@@ -77240,6 +77472,26 @@
    "date": "2027-02-13"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-13T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-13-6-30-pm/concert/18413278",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-13-6-30-pm/concert/18413278"
+    }
+   ],
+   "id": "5d737293a49d",
+   "date": "2027-02-13"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-13T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -77302,6 +77554,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-13-7-pm/18240992"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-13-9-pm/18240993"
     }
    ],
    "id": "c41fa941d7a0",
@@ -78200,26 +78456,6 @@
    "date": "2027-02-13"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-02-13T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-13-8-30-pm/concert/18413278",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-13-8-30-pm/concert/18413278"
-    }
-   ],
-   "id": "5d737293a49d",
-   "date": "2027-02-13"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-02-13T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -78335,10 +78571,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/sexxy-the-show-tickets/las-vegas-nevada-mandalay-bay-2027-02-13-9-pm/concert/18931445"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/sexxy-the-show-tickets/las-vegas-nevada-mandalay-bay-2027-02-13-9-pm/concert/18931445"
@@ -79077,6 +79309,26 @@
     }
    ],
    "id": "680a41c2de08",
+   "date": "2027-02-14"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-14T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-14-6-30-pm/concert/19120814",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-14-6-30-pm/concert/19120814"
+    }
+   ],
+   "id": "4a9702c43615",
    "date": "2027-02-14"
   },
   {
@@ -80085,6 +80337,26 @@
     }
    ],
    "id": "d43f71e07b7e",
+   "date": "2027-02-15"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-15T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-15-6-30-pm/concert/19120811",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-15-6-30-pm/concert/19120811"
+    }
+   ],
+   "id": "8c47e877f23f",
    "date": "2027-02-15"
   },
   {
@@ -81188,6 +81460,26 @@
    "date": "2027-02-16"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-16T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-16-6-30-pm/concert/18413212",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-16-6-30-pm/concert/18413212"
+    }
+   ],
+   "id": "f131b8fe595a",
+   "date": "2027-02-16"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-02-16T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -81737,26 +82029,6 @@
     }
    ],
    "id": "409e90f45300",
-   "date": "2027-02-16"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-16T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-16-8-30-pm/concert/18413212",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-16-8-30-pm/concert/18413212"
-    }
-   ],
-   "id": "f131b8fe595a",
    "date": "2027-02-16"
   },
   {
@@ -83680,6 +83952,26 @@
    "date": "2027-02-18"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-18T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-18-6-30-pm/concert/18413238",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-18-6-30-pm/concert/18413238"
+    }
+   ],
+   "id": "c7d06aa3f0a5",
+   "date": "2027-02-18"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-18T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -84545,26 +84837,6 @@
     }
    ],
    "id": "50c3d545ae88",
-   "date": "2027-02-18"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-18T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-18-8-30-pm/concert/18413238",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-18-8-30-pm/concert/18413238"
-    }
-   ],
-   "id": "c7d06aa3f0a5",
    "date": "2027-02-18"
   },
   {
@@ -87264,6 +87536,26 @@
    "date": "2027-02-20"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-20T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-20-6-30-pm/concert/18413221",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-20-6-30-pm/concert/18413221"
+    }
+   ],
+   "id": "0a3e6a139fe3",
+   "date": "2027-02-20"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-20T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -87309,30 +87601,6 @@
     }
    ],
    "id": "ce3a6b5a7f85",
-   "date": "2027-02-20"
-  },
-  {
-   "title": "Atomic Saloon Show (18+)",
-   "start": "2027-02-20T19:00:00-08:00",
-   "venue": "Atomic Saloon in the Grand Canal Shoppes",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-7-pm/18240997",
-   "address": "3377 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-7-pm/18240997"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-9-pm/18240996"
-    }
-   ],
-   "id": "390531bf869e",
    "date": "2027-02-20"
   },
   {
@@ -87471,6 +87739,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-20-7-pm/19002272"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-02-20-7-pm/19002272"
@@ -88192,26 +88464,6 @@
    "date": "2027-02-20"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-02-20T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-20-8-30-pm/concert/18413221",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-20-8-30-pm/concert/18413221"
-    }
-   ],
-   "id": "0a3e6a139fe3",
-   "date": "2027-02-20"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-02-20T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -88229,6 +88481,26 @@
     }
    ],
    "id": "3bdb2f218f12",
+   "date": "2027-02-20"
+  },
+  {
+   "title": "Atomic Saloon Show (18+)",
+   "start": "2027-02-20T21:00:00-08:00",
+   "venue": "Atomic Saloon in the Grand Canal Shoppes",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-9-pm/18240996",
+   "address": "3377 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/atomic-saloon-show-tickets/theater/2027-02-20-9-pm/18240996"
+    }
+   ],
+   "id": "390531bf869e",
    "date": "2027-02-20"
   },
   {
@@ -89092,6 +89364,26 @@
    "date": "2027-02-21"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-21T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-21-6-30-pm/concert/19120801",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-21-6-30-pm/concert/19120801"
+    }
+   ],
+   "id": "d645960bed98",
+   "date": "2027-02-21"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-02-21T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -89284,26 +89576,6 @@
    "date": "2027-02-21"
   },
   {
-   "title": "Piff The Magic Dragon - Las Vegas",
-   "start": "2027-02-21T19:00:00-08:00",
-   "venue": "Flamingo Showroom at Flamingo Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2027-02-21-7-pm/18350500",
-   "address": "3555 Las Vegas Boulevard South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2027-02-21-7-pm/18350500"
-    }
-   ],
-   "id": "964af131bfc1",
-   "date": "2027-02-21"
-  },
-  {
    "title": "Queen Selena - A Tribute to Selena",
    "start": "2027-02-21T19:00:00-08:00",
    "venue": "Pegasus Showroom - Alexis Park All Suite Resort",
@@ -89395,6 +89667,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-21-7-pm/18200773"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-21-7-pm/18200773"
@@ -90237,6 +90513,26 @@
     }
    ],
    "id": "eb249c91e889",
+   "date": "2027-02-22"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-22T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-22-6-30-pm/concert/19120803",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-22-6-30-pm/concert/19120803"
+    }
+   ],
+   "id": "99f3015a27fc",
    "date": "2027-02-22"
   },
   {
@@ -91256,6 +91552,26 @@
    "date": "2027-02-23"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-23T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-23-6-30-pm/concert/18413337",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-23-6-30-pm/concert/18413337"
+    }
+   ],
+   "id": "c6a783e646cb",
+   "date": "2027-02-23"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-23T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -91848,26 +92164,6 @@
    "date": "2027-02-23"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-02-23T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-23-8-30-pm/concert/18413337",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-23-8-30-pm/concert/18413337"
-    }
-   ],
-   "id": "c6a783e646cb",
-   "date": "2027-02-23"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-02-23T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -92142,10 +92438,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2027-02-24-5-pm/18543884"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2027-02-24-8-pm/18543773"
     },
     {
      "name": "seatgeek",
@@ -92953,6 +93245,26 @@
     }
    ],
    "id": "267110923b0f",
+   "date": "2027-02-24"
+  },
+  {
+   "title": "Brad Garrett",
+   "start": "2027-02-24T20:00:00-08:00",
+   "venue": "Brad Garrett Comedy Club at MGM Grand Hotel and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/brad-garrett-tickets/comedy/2027-02-24-8-pm/18701244",
+   "address": "3799 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/brad-garrett-tickets/comedy/2027-02-24-8-pm/18701244"
+    }
+   ],
+   "id": "eff0ee535cd4",
    "date": "2027-02-24"
   },
   {
@@ -93880,6 +94192,26 @@
    "date": "2027-02-25"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-25T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-25-6-30-pm/concert/18413250",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-25-6-30-pm/concert/18413250"
+    }
+   ],
+   "id": "0e7af89af440",
+   "date": "2027-02-25"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-25T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -94713,26 +95045,6 @@
     }
    ],
    "id": "4d3d411993fd",
-   "date": "2027-02-25"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-02-25T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-25-8-30-pm/concert/18413250",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-25-8-30-pm/concert/18413250"
-    }
-   ],
-   "id": "0e7af89af440",
    "date": "2027-02-25"
   },
   {
@@ -95665,6 +95977,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-26-9-pm/18212624"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-26-11-pm/18535582"
     }
    ],
@@ -95778,10 +96094,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-02-26-7-pm/18987427"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-02-26-9-pm/18987443"
     }
    ],
    "id": "05251d5bbbe9",
@@ -97784,6 +98096,26 @@
    "date": "2027-02-27"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-02-27T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-27-6-30-pm/concert/18413216",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-27-6-30-pm/concert/18413216"
+    }
+   ],
+   "id": "9c99b8b8d496",
+   "date": "2027-02-27"
+  },
+  {
    "title": "Absinthe - Las Vegas",
    "start": "2027-02-27T19:00:00-08:00",
    "venue": "Spiegeltent at Caesars Palace",
@@ -98800,26 +99132,6 @@
    "date": "2027-02-27"
   },
   {
-   "title": "Piano Man",
-   "start": "2027-02-27T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-27-8-30-pm/concert/18413216",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-02-27-8-30-pm/concert/18413216"
-    }
-   ],
-   "id": "9c99b8b8d496",
-   "date": "2027-02-27"
-  },
-  {
    "title": "Purple Reign - The Prince Tribute Show",
    "start": "2027-02-27T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -98837,6 +99149,26 @@
     }
    ],
    "id": "a9ca4637443a",
+   "date": "2027-02-27"
+  },
+  {
+   "title": "Alex Ubago",
+   "start": "2027-02-27T21:00:00-08:00",
+   "venue": "Backstage Bar & Billiards",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/alex-ubago-tickets/las-vegas-nevada-backstage-bar-billiards-2027-02-27-9-pm/concert/19119708",
+   "address": "601 Fremont St",
+   "postal_code": "89101",
+   "category": "Concerts",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/alex-ubago-tickets/las-vegas-nevada-backstage-bar-billiards-2027-02-27-9-pm/concert/19119708"
+    }
+   ],
+   "id": "032bb5e20e4a",
    "date": "2027-02-27"
   },
   {
@@ -99805,6 +100137,26 @@
     }
    ],
    "id": "7a4f28153f35",
+   "date": "2027-02-28"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-02-28T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-28-6-30-pm/concert/19120815",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-02-28-6-30-pm/concert/19120815"
+    }
+   ],
+   "id": "380cf0e41589",
    "date": "2027-02-28"
   },
   {
@@ -100956,6 +101308,26 @@
    "date": "2027-03-01"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-03-01T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-01-6-30-pm/concert/19120799",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-01-6-30-pm/concert/19120799"
+    }
+   ],
+   "id": "fba38f37077a",
+   "date": "2027-03-01"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-03-01T18:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -101964,6 +102336,26 @@
    "date": "2027-03-02"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-03-02T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-02-6-30-pm/concert/18775107",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-02-6-30-pm/concert/18775107"
+    }
+   ],
+   "id": "eac03b5aa8b4",
+   "date": "2027-03-02"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-03-02T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -102557,26 +102949,6 @@
     }
    ],
    "id": "03ade6a16ba9",
-   "date": "2027-03-02"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-03-02T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-02-8-30-pm/concert/18775107",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-02-8-30-pm/concert/18775107"
-    }
-   ],
-   "id": "eac03b5aa8b4",
    "date": "2027-03-02"
   },
   {
@@ -103400,11 +103772,11 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Buena Vista Social Club - The Musical - Las Vegas",
+   "title": "Buena Vista Social Club - Musical - Las Vegas",
    "start": "2027-03-03T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -103413,11 +103785,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
     }
    ],
    "id": "39134dbb2320",
@@ -104616,6 +104988,26 @@
    "date": "2027-03-04"
   },
   {
+   "title": "Colin Cloud",
+   "start": "2027-03-04T19:00:00-08:00",
+   "venue": "Harrahs Cabaret at Harrah's Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/colin-cloud-tickets/las-vegas-nevada-harrahs-cabaret-at-harrahs-las-vegas-2027-03-04-7-pm/concert/18685240",
+   "address": "3475 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/colin-cloud-tickets/las-vegas-nevada-harrahs-cabaret-at-harrahs-las-vegas-2027-03-04-7-pm/concert/18685240"
+    }
+   ],
+   "id": "de169f146d97",
+   "date": "2027-03-04"
+  },
+  {
    "title": "Comedy Cellar",
    "start": "2027-03-04T19:00:00-08:00",
    "venue": "Comedy Cellar at Rio Las Vegas",
@@ -104671,10 +105063,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mj-live-tickets/theater/2027-03-04-7-pm/18405753"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mj-live-tickets/theater/2027-03-04-7-pm/18405753"
@@ -104808,11 +105196,11 @@
    "date": "2027-03-04"
   },
   {
-   "title": "Buena Vista Social Club - Musical - Las Vegas",
+   "title": "Buena Vista Social Club - The Musical - Las Vegas",
    "start": "2027-03-04T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18220837",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18861242",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -104821,11 +105209,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18220837"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18861242"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18861242"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18220837"
     }
    ],
    "id": "11e99086561b",
@@ -106592,11 +106980,11 @@
    "date": "2027-03-05"
   },
   {
-   "title": "Buena Vista Social Club - Musical - Las Vegas",
+   "title": "Buena Vista Social Club - The Musical - Las Vegas",
    "start": "2027-03-05T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18220840",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18861240",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -106605,11 +106993,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18220840"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18861240"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18861240"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-05-7-30-pm/18220840"
     }
    ],
    "id": "7d3bf84bd96a",
@@ -107536,11 +107924,11 @@
    "date": "2027-03-06"
   },
   {
-   "title": "Buena Vista Social Club - Musical - Las Vegas",
+   "title": "Buena Vista Social Club - The Musical - Las Vegas",
    "start": "2027-03-06T14:00:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-2-pm/18220841",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-2-pm/18861241",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -107549,11 +107937,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-2-pm/18220841"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-2-pm/18861241"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-2-pm/18861241"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-06-2-pm/18220841"
     },
     {
      "name": "seatgeek",
@@ -109136,20 +109524,20 @@
    "start": "2027-03-06T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111",
+   "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
+     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
     }
    ],
    "id": "152ddd4db27b",
@@ -109812,11 +110200,11 @@
    "date": "2027-03-07"
   },
   {
-   "title": "Buena Vista Social Club - The Musical - Las Vegas",
+   "title": "Buena Vista Social Club - Musical - Las Vegas",
    "start": "2027-03-07T14:00:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-07-2-pm/18861250",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-07-2-pm/18220846",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -109825,11 +110213,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-07-2-pm/18861250"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-07-2-pm/18220846"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-07-2-pm/18220846"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-07-2-pm/18861250"
     },
     {
      "name": "seatgeek",
@@ -110185,6 +110573,26 @@
     }
    ],
    "id": "c73a7c0ef7be",
+   "date": "2027-03-07"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-03-07T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-07-6-30-pm/concert/19120810",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-07-6-30-pm/concert/19120810"
+    }
+   ],
+   "id": "89fe5d8dda18",
    "date": "2027-03-07"
   },
   {
@@ -111404,6 +111812,26 @@
    "date": "2027-03-08"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-03-08T18:30:00-08:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-08-6-30-pm/concert/19120796",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-08-6-30-pm/concert/19120796"
+    }
+   ],
+   "id": "e042fc2d0b11",
+   "date": "2027-03-08"
+  },
+  {
    "title": "Laugh Factory",
    "start": "2027-03-08T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -112540,6 +112968,26 @@
    "date": "2027-03-09"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-03-09T18:30:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-09-6-30-pm/concert/18775114",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-09-6-30-pm/concert/18775114"
+    }
+   ],
+   "id": "bdec4465a59e",
+   "date": "2027-03-09"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-03-09T18:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -113169,26 +113617,6 @@
     }
    ],
    "id": "951c84228957",
-   "date": "2027-03-09"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-03-09T20:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-09-8-30-pm/concert/18775114",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-09-8-30-pm/concert/18775114"
-    }
-   ],
-   "id": "bdec4465a59e",
    "date": "2027-03-09"
   },
   {
@@ -115318,6 +115746,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2027-03-11-7-pm/18722019"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/an-r-rated-magic-show-tickets/comedy/2027-03-11-7-pm/18722019"
     }
    ],
    "id": "696bff9bf277",
@@ -115617,26 +116049,6 @@
     }
    ],
    "id": "bfb750006230",
-   "date": "2027-03-11"
-  },
-  {
-   "title": "V - The Ultimate Variety Show - Las Vegas",
-   "start": "2027-03-11T19:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-11-7-pm/19059699",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-03-11-7-pm/19059699"
-    }
-   ],
-   "id": "7ab22339abcc",
    "date": "2027-03-11"
   },
   {
@@ -116642,10 +117054,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-12-7-pm/18787250"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-12-7-pm/18787250"
     }
    ],
    "id": "aa9e520a471f",
@@ -116936,6 +117344,34 @@
    "date": "2027-03-12"
   },
   {
+   "title": "Absinthe - Las Vegas",
+   "start": "2027-03-12T19:00:00-08:00",
+   "venue": "Spiegeltent at Caesars Palace",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-7-pm/18399609",
+   "address": "3570 Las Vegas Boulevard South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-7-pm/18399609"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-9-pm/18399590"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-11-pm/18399625"
+    }
+   ],
+   "id": "fb3212c7b0b0",
+   "date": "2027-03-12"
+  },
+  {
    "title": "Atomic Saloon Show - Las Vegas",
    "start": "2027-03-12T19:00:00-08:00",
    "venue": "Atomic Saloon in the Grand Canal Shoppes",
@@ -117048,30 +117484,6 @@
    "date": "2027-03-12"
   },
   {
-   "title": "Hank Williams Tribute",
-   "start": "2027-03-12T19:00:00-08:00",
-   "venue": "Wiseguys Las Vegas Town Square",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-7-pm/music-festival/18994038",
-   "address": "6593 S Las Vegas Blvd Ste b 222",
-   "postal_code": "89119",
-   "category": "Concerts",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-7-pm/music-festival/18994038"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-9-30-pm/music-festival/18994039"
-    }
-   ],
-   "id": "2436a4827b1f",
-   "date": "2027-03-12"
-  },
-  {
    "title": "Janis Siegel",
    "start": "2027-03-12T19:00:00-08:00",
    "venue": "Myron's at The Smith Center - Las Vegas",
@@ -117163,6 +117575,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-12-7-pm/19002054"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-12-7-pm/19002054"
@@ -117876,30 +118292,6 @@
    "date": "2027-03-12"
   },
   {
-   "title": "Absinthe - Las Vegas",
-   "start": "2027-03-12T21:00:00-08:00",
-   "venue": "Spiegeltent at Caesars Palace",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-9-pm/18399590",
-   "address": "3570 Las Vegas Boulevard South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-9-pm/18399590"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-03-12-11-pm/18399625"
-    }
-   ],
-   "id": "fb3212c7b0b0",
-   "date": "2027-03-12"
-  },
-  {
    "title": "Las Vegas Live Comedy Club",
    "start": "2027-03-12T21:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -117977,6 +118369,26 @@
     }
    ],
    "id": "298a4e527313",
+   "date": "2027-03-12"
+  },
+  {
+   "title": "Hank Williams Tribute",
+   "start": "2027-03-12T21:30:00-08:00",
+   "venue": "Wiseguys Las Vegas Town Square",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-9-30-pm/music-festival/18994039",
+   "address": "6593 S Las Vegas Blvd Ste b 222",
+   "postal_code": "89119",
+   "category": "Concerts",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-9-30-pm/music-festival/18994039"
+    }
+   ],
+   "id": "2436a4827b1f",
    "date": "2027-03-12"
   },
   {
@@ -119184,6 +119596,26 @@
    "date": "2027-03-13"
   },
   {
+   "title": "Piff The Magic Dragon - Las Vegas",
+   "start": "2027-03-13T19:00:00-08:00",
+   "venue": "Flamingo Showroom at Flamingo Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2027-03-13-7-pm/18350440",
+   "address": "3555 Las Vegas Boulevard South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2027-03-13-7-pm/18350440"
+    }
+   ],
+   "id": "b9885ec68781",
+   "date": "2027-03-13"
+  },
+  {
    "title": "Queen Selena - A Tribute to Selena",
    "start": "2027-03-13T19:00:00-08:00",
    "venue": "Pegasus Showroom - Alexis Park All Suite Resort",
@@ -119195,10 +119627,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-03-13-7-pm/concert/18311109"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-03-13-7-pm/concert/18311109"
@@ -119269,6 +119697,26 @@
     }
    ],
    "id": "afecbf054a7c",
+   "date": "2027-03-13"
+  },
+  {
+   "title": "Tuff Hedeman Bull Riding",
+   "start": "2027-03-13T19:00:00-08:00",
+   "venue": "South Point Arena",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/tuff-hedeman-bull-riding-tickets/sports/2027-03-13-7-pm/19120566",
+   "address": "9777 Las Vegas Blvd South",
+   "postal_code": "89183",
+   "category": "Sports",
+   "price": "",
+   "area": "Southwest",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/tuff-hedeman-bull-riding-tickets/sports/2027-03-13-7-pm/19120566"
+    }
+   ],
+   "id": "fd6859463c19",
    "date": "2027-03-13"
   },
   {
@@ -120585,6 +121033,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-michael-jackson-one-tickets/cirque-du-soleil/2027-03-14-6-30-pm/18636379"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-michael-jackson-one-tickets/cirque-du-soleil/2027-03-14-9-pm/18636382"
     }
    ],
@@ -120636,23 +121088,23 @@
    "date": "2027-03-14"
   },
   {
-   "title": "Piano Man",
+   "title": "Juan Fernando Velasco",
    "start": "2027-03-14T18:30:00-07:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "venue": "The Magicians Room",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-14-6-30-pm/concert/18756910",
-   "address": "3667 Las Vegas Blvd S",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-14-6-30-pm/concert/19120800",
+   "address": "3535 Las Vegas Blvd South",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Concerts",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-14-6-30-pm/concert/18756910"
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-14-6-30-pm/concert/19120800"
     }
    ],
-   "id": "d5d3be16916a",
+   "id": "8e6a6e11a150",
    "date": "2027-03-14"
   },
   {
@@ -121736,6 +122188,26 @@
    "date": "2027-03-15"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-03-15T18:30:00-07:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-15-6-30-pm/concert/19120813",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-15-6-30-pm/concert/19120813"
+    }
+   ],
+   "id": "4a27a0857df8",
+   "date": "2027-03-15"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-03-15T18:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -122788,6 +123260,26 @@
    "date": "2027-03-16"
   },
   {
+   "title": "Piano Man",
+   "start": "2027-03-16T18:30:00-07:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-16-6-30-pm/concert/18756904",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-16-6-30-pm/concert/18756904"
+    }
+   ],
+   "id": "afd66902ce51",
+   "date": "2027-03-16"
+  },
+  {
    "title": "Rich Little",
    "start": "2027-03-16T18:30:00-07:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -123341,26 +123833,6 @@
     }
    ],
    "id": "34b22ab2c52d",
-   "date": "2027-03-16"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-03-16T20:30:00-07:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-16-8-30-pm/concert/18756904",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-16-8-30-pm/concert/18756904"
-    }
-   ],
-   "id": "afd66902ce51",
    "date": "2027-03-16"
   },
   {
@@ -129152,6 +129624,26 @@
    "date": "2027-03-20"
   },
   {
+   "title": "Gordie Brown",
+   "start": "2027-03-20T19:30:00-07:00",
+   "venue": "The Showroom at the Golden Nugget Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-03-20-7-30-pm/18848727",
+   "address": "301 Fremont Street",
+   "postal_code": "89101",
+   "category": "Comedy",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-03-20-7-30-pm/18848727"
+    }
+   ],
+   "id": "66537ca51f8d",
+   "date": "2027-03-20"
+  },
+  {
    "title": "Merry Motown \u2013 All Motown",
    "start": "2027-03-20T19:30:00-07:00",
    "venue": "The Modern Showrooms at Alexis Park",
@@ -129183,10 +129675,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-03-20-7-30-pm/concert/18307270"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-03-20-7-30-pm/concert/18307270"
@@ -130488,6 +130976,26 @@
    "date": "2027-03-21"
   },
   {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-03-21T18:30:00-07:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-21-6-30-pm/concert/19120812",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-21-6-30-pm/concert/19120812"
+    }
+   ],
+   "id": "2a2a08536fd4",
+   "date": "2027-03-21"
+  },
+  {
    "title": "Piano Man",
    "start": "2027-03-21T18:30:00-07:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -130908,26 +131416,6 @@
    "date": "2027-03-21"
   },
   {
-   "title": "Sinatra Live!",
-   "start": "2027-03-21T19:30:00-07:00",
-   "venue": "Alexis Garden Showroom at Alexis Park All Suite Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-03-21-7-30-pm/concert/18307272",
-   "address": "375 E Harmon Ave",
-   "postal_code": "89169",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/sinatra-live-tickets/las-vegas-nevada-alexis-garden-showroom-at-alexis-park-all-suite-resort-2027-03-21-7-30-pm/concert/18307272"
-    }
-   ],
-   "id": "67fe52239967",
-   "date": "2027-03-21"
-  },
-  {
    "title": "Soul of Motown - Las Vegas",
    "start": "2027-03-21T19:30:00-07:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
@@ -130939,6 +131427,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-03-21-7-30-pm/18692799"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/soul-of-motown-tickets/theater/2027-03-21-7-30-pm/18692799"
@@ -131597,6 +132089,26 @@
     }
    ],
    "id": "16fe4c049433",
+   "date": "2027-03-22"
+  },
+  {
+   "title": "Juan Fernando Velasco",
+   "start": "2027-03-22T18:30:00-07:00",
+   "venue": "The Magicians Room",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-22-6-30-pm/concert/19120818",
+   "address": "3535 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Concerts",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/juan-fernando-velasco-tickets/las-vegas-nevada-the-magicians-room-2027-03-22-6-30-pm/concert/19120818"
+    }
+   ],
+   "id": "115286385ab2",
    "date": "2027-03-22"
   },
   {
