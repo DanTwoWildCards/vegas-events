@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:14:06+00:00",
+ "generated": "2026-12-30T23:22:33+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,12 +32,12 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 7121
+   "count": 7112
   },
   {
    "source": "vegas4locals",
    "ok": true,
-   "count": 604
+   "count": 606
   },
   {
    "source": "lees-family-forum",
@@ -69,182 +69,6 @@
     }
    ],
    "id": "a486b1fdf7de",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "The Wizard of Oz at Sphere - Las Vegas",
-   "start": "2026-12-30T10:00:00-08:00",
-   "venue": "Sphere",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-10-am/19050850",
-   "address": "255 Sands Avenue",
-   "postal_code": "89169",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-10-am/19050850"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-1-pm/17898911"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-4-pm/18365918"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-7-pm/18365907"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-10-pm/17898965"
-    }
-   ],
-   "id": "fc08c10e6b9e",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Real Bodies - Las Vegas",
-   "start": "2026-12-30T11:00:00-08:00",
-   "venue": "Horseshoe Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/real-bodies-tickets/theater/2026-12-30-11-am/17874624",
-   "address": "3645 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/real-bodies-tickets/theater/2026-12-30-11-am/17874624"
-    }
-   ],
-   "id": "ef3282bd8879",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Ultimate Music Experience",
-   "start": "2026-12-30T12:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2026-12-30-12-pm/concert/18384729",
-   "address": "3850 Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/ultimate-music-experience-tickets/las-vegas-nevada-excalibur-hotel-and-casino-2026-12-30-12-pm/concert/18384729"
-    }
-   ],
-   "id": "a2987ff0c38d",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Mac King",
-   "start": "2026-12-30T13:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/mac-king-tickets/comedy/2026-12-30-1-pm/18126825",
-   "address": "3850 Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mac-king-tickets/comedy/2026-12-30-1-pm/18126825"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/mac-king-tickets/comedy/2026-12-30-3-pm/18126758"
-    }
-   ],
-   "id": "b4f83f6fbdb6",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Jabbawockeez - Las Vegas",
-   "start": "2026-12-30T14:00:00-08:00",
-   "venue": "JABBA Theatre at Luxor Hotel and Casino Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-2-pm/17664795",
-   "address": "3799 S Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-2-pm/17664795"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-5-30-pm/17664793"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-8-pm/17664794"
-    }
-   ],
-   "id": "9fef8dadd3fd",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Nathan Burton Comedy Magic",
-   "start": "2026-12-30T14:00:00-08:00",
-   "venue": "Nathan Burton Magic Show",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-30-2-pm/18979697",
-   "address": "3771 S Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-30-2-pm/18979697"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-30-4-pm/18978878"
-    }
-   ],
-   "id": "b1c8ed9f9e3a",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Popovich Comedy Pet Theater",
-   "start": "2026-12-30T14:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2026-12-30-2-30-pm/18255065",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2026-12-30-2-30-pm/18255065"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2026-12-30-4-pm/18255074"
-    }
-   ],
-   "id": "09fc267290f9",
    "date": "2026-12-30"
   },
   {
@@ -285,6 +109,26 @@
     }
    ],
    "id": "02c9d3f5a014",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Nathan Burton Comedy Magic",
+   "start": "2026-12-30T16:00:00-08:00",
+   "venue": "Nathan Burton Magic Show",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-30-4-pm/18978878",
+   "address": "3771 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/nathan-burton-comedy-magic-tickets/comedy/2026-12-30-4-pm/18978878"
+    }
+   ],
+   "id": "b1c8ed9f9e3a",
    "date": "2026-12-30"
   },
   {
@@ -333,6 +177,54 @@
     }
    ],
    "id": "ac1583612c40",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Popovich Comedy Pet Theater",
+   "start": "2026-12-30T16:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2026-12-30-4-pm/18255074",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Comedy",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/popovich-comedy-pet-theater-tickets/comedy/2026-12-30-4-pm/18255074"
+    }
+   ],
+   "id": "09fc267290f9",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The Wizard of Oz at Sphere - Las Vegas",
+   "start": "2026-12-30T16:00:00-08:00",
+   "venue": "Sphere",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-4-pm/18365918",
+   "address": "255 Sands Avenue",
+   "postal_code": "89169",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-4-pm/18365918"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-7-pm/18365907"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2026-12-30-10-pm/17898965"
+    }
+   ],
+   "id": "fc08c10e6b9e",
    "date": "2026-12-30"
   },
   {
@@ -492,6 +384,30 @@
    "date": "2026-12-30"
   },
   {
+   "title": "Jabbawockeez - Las Vegas",
+   "start": "2026-12-30T17:30:00-08:00",
+   "venue": "JABBA Theatre at Luxor Hotel and Casino Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-5-30-pm/17664793",
+   "address": "3799 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-5-30-pm/17664793"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2026-12-30-8-pm/17664794"
+    }
+   ],
+   "id": "9fef8dadd3fd",
+   "date": "2026-12-30"
+  },
+  {
    "title": "Vegas! The Show - Las Vegas",
    "start": "2026-12-30T17:30:00-08:00",
    "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
@@ -646,10 +562,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2026-12-30T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2026-12-30-6-pm/18115509",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -660,7 +576,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2026-12-30-6-pm/18115509"
     }
    ],
-   "id": "3fa09b831711",
+   "id": "bec2a3d9f9d4",
    "date": "2026-12-30"
   },
   {
@@ -4538,10 +4454,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-01T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-01-6-pm/19054740",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -4552,7 +4468,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-01-6-pm/19054740"
     }
    ],
-   "id": "3526f356748d",
+   "id": "366947c1fda6",
    "date": "2027-01-01"
   },
   {
@@ -6434,10 +6350,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-02T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-02-6-pm/19054736",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -6448,7 +6364,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-02-6-pm/19054736"
     }
    ],
-   "id": "ab68116e873c",
+   "id": "e318638de295",
    "date": "2027-01-02"
   },
   {
@@ -7282,6 +7198,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/chippendales-tickets/dance/2027-01-02-10-pm/18641677"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/chippendales-tickets/dance/2027-01-02-10-pm/18641677"
     }
    ],
    "id": "04645a4dbe31",
@@ -7689,26 +7609,6 @@
     }
    ],
    "id": "0c19f6c093d1",
-   "date": "2027-01-02"
-  },
-  {
-   "title": "Butch Bradley",
-   "start": "2027-01-02T22:00:00-08:00",
-   "venue": "LA Comedy Club",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2027-01-02-10-pm/18223484",
-   "address": "2000 South Las Vegas Boulevard",
-   "postal_code": "89104",
-   "category": "Comedy",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/butch-bradley-tickets/comedy/2027-01-02-10-pm/18223484"
-    }
-   ],
-   "id": "e3cd9c4e1ca2",
    "date": "2027-01-02"
   },
   {
@@ -8406,10 +8306,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-03T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-03-6-pm/19054735",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -8420,7 +8320,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-03-6-pm/19054735"
     }
    ],
-   "id": "a874e4f6fe03",
+   "id": "c112f53eaa23",
    "date": "2027-01-03"
   },
   {
@@ -9458,10 +9358,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-04T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-04-6-pm/19054741",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -9472,7 +9372,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-04-6-pm/19054741"
     }
    ],
-   "id": "ced5ccb10ed7",
+   "id": "2800286681df",
    "date": "2027-01-04"
   },
   {
@@ -10326,10 +10226,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-05T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-05-6-pm/18517963",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -10340,7 +10240,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-05-6-pm/18517963"
     }
    ],
-   "id": "8c0a6f27e358",
+   "id": "9e4bf8ffd175",
    "date": "2027-01-05"
   },
   {
@@ -12244,7 +12144,7 @@
    "address": "3780 Las Vegas Boulevard",
    "postal_code": "89158",
    "category": "Sports",
-   "price": "$103",
+   "price": "$48",
    "area": "The Strip",
    "sources": [
     {
@@ -14120,12 +14020,16 @@
    "address": "3131 Las Vegas Boulevard South",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "",
+   "price": "$192",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/lionel-richie-tickets/las-vegas-nevada-encore-at-wynn-las-vegas-2027-01-08-8-pm/concert/18405682"
+    },
+    {
+     "name": "vegas4locals",
+     "url": "https://vegas.vdvm.net/Jz0xg7"
     }
    ],
    "id": "01c22ff17639",
@@ -15178,10 +15082,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-09T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-09-6-pm/18518001",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -15192,7 +15096,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-09-6-pm/18518001"
     }
    ],
-   "id": "3e99171b398e",
+   "id": "181f125afead",
    "date": "2027-01-09"
   },
   {
@@ -15800,12 +15704,16 @@
    "address": "3131 Las Vegas Boulevard South",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "",
+   "price": "$192",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/lionel-richie-tickets/las-vegas-nevada-encore-at-wynn-las-vegas-2027-01-09-8-pm/concert/18405681"
+    },
+    {
+     "name": "vegas4locals",
+     "url": "https://vegas.vdvm.net/Jz0xg7"
     }
    ],
    "id": "79aa0b721e7a",
@@ -16782,10 +16690,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-10T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-10-6-pm/18517967",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -16796,7 +16704,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-10-6-pm/18517967"
     }
    ],
-   "id": "289d0f12f3f5",
+   "id": "41fc71038f32",
    "date": "2027-01-10"
   },
   {
@@ -17730,10 +17638,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-11T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-11-6-pm/18517957",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -17744,7 +17652,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-11-6-pm/18517957"
     }
    ],
-   "id": "40202cc19b59",
+   "id": "87dd64e6579a",
    "date": "2027-01-11"
   },
   {
@@ -18654,10 +18562,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-12T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-12-6-pm/18517947",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -18668,7 +18576,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-12-6-pm/18517947"
     }
    ],
-   "id": "cc6e9ddbb76f",
+   "id": "4a7abb5c2a24",
    "date": "2027-01-12"
   },
   {
@@ -19538,10 +19446,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-13T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-13-6-pm/18517969",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -19552,7 +19460,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-13-6-pm/18517969"
     }
    ],
-   "id": "d06ab095bb0a",
+   "id": "48eb006add57",
    "date": "2027-01-13"
   },
   {
@@ -19932,7 +19840,7 @@
    "start": "2027-01-13T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -19941,11 +19849,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706083"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-13-7-30-pm/concert/18706085"
     }
    ],
    "id": "6ab9ee86f243",
@@ -20670,10 +20578,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-14T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-14-6-pm/19054739",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -20684,7 +20592,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-14-6-pm/19054739"
     }
    ],
-   "id": "bd67fc485525",
+   "id": "ddef40dc44cd",
    "date": "2027-01-14"
   },
   {
@@ -21820,7 +21728,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -21829,11 +21737,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     }
    ],
    "id": "e812ef098014",
@@ -24058,10 +23966,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-16T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-16-6-pm/19054742",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -24072,7 +23980,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-16-6-pm/19054742"
     }
    ],
-   "id": "2a949a2c878f",
+   "id": "39c3d5dfb12a",
    "date": "2027-01-16"
   },
   {
@@ -24260,7 +24168,7 @@
    "address": "4455 Paradise Road",
    "postal_code": "89169",
    "category": "Concerts",
-   "price": "$67",
+   "price": "$61",
    "area": "Off-Strip / Paradise",
    "sources": [
     {
@@ -25724,7 +25632,7 @@
    "start": "2027-01-17T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -25733,11 +25641,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706093"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-17-2-pm/concert/18706095"
     }
    ],
    "id": "903eaad7b46a",
@@ -25974,10 +25882,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-01-17-5-30-pm/18295725"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-01-17-8-pm/18295690"
     }
    ],
    "id": "eadddc402992",
@@ -26094,10 +25998,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-17T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-17-6-pm/19054743",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -26108,7 +26012,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-17-6-pm/19054743"
     }
    ],
-   "id": "3c7138797c34",
+   "id": "b6b0f2ca5b91",
    "date": "2027-01-17"
   },
   {
@@ -26208,7 +26112,7 @@
    "address": "4455 Paradise Road",
    "postal_code": "89169",
    "category": "Concerts",
-   "price": "$67",
+   "price": "$61",
    "area": "Off-Strip / Paradise",
    "sources": [
     {
@@ -26779,6 +26683,10 @@
    "price": "$107",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/chris-tucker-tickets/comedy/2027-01-17-8-pm/18687698"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/chris-tucker-tickets/comedy/2027-01-17-8-pm/18687698"
@@ -27378,10 +27286,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-18T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-18-6-pm/19054744",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -27392,7 +27300,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-18-6-pm/19054744"
     }
    ],
-   "id": "773c51a1283c",
+   "id": "60206847521d",
    "date": "2027-01-18"
   },
   {
@@ -28398,10 +28306,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-19T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-19-6-pm/18518022",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -28412,7 +28320,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-19-6-pm/18518022"
     }
    ],
-   "id": "596806c6ef06",
+   "id": "1a3fbce14e8e",
    "date": "2027-01-19"
   },
   {
@@ -29478,10 +29386,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-20T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-20-6-pm/18517878",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -29492,7 +29400,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-20-6-pm/18517878"
     }
    ],
-   "id": "28ab9db207c4",
+   "id": "560d635b6426",
    "date": "2027-01-20"
   },
   {
@@ -30846,10 +30754,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-21T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-21-6-pm/19054745",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -30860,7 +30768,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-21-6-pm/19054745"
     }
    ],
-   "id": "48a80fece854",
+   "id": "63c7cbe1ea01",
    "date": "2027-01-21"
   },
   {
@@ -33996,7 +33904,7 @@
    "address": "6650 El Camino Road",
    "postal_code": "89118",
    "category": "Sports",
-   "price": "$482",
+   "price": "$417",
    "area": "Off-Strip / Paradise",
    "sources": [
     {
@@ -34454,10 +34362,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-23T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-23-6-pm/19054746",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -34468,7 +34376,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-23-6-pm/19054746"
     }
    ],
-   "id": "96904fc30c8d",
+   "id": "3eb0f669a425",
    "date": "2027-01-23"
   },
   {
@@ -36498,10 +36406,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-24T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-24-6-pm/19054747",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -36512,7 +36420,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-24-6-pm/19054747"
     }
    ],
-   "id": "7d38972092b2",
+   "id": "01b0ee4d9a62",
    "date": "2027-01-24"
   },
   {
@@ -37664,7 +37572,7 @@
    "address": "3333 Al Davis Way",
    "postal_code": "89118",
    "category": "Sports",
-   "price": "$4121",
+   "price": "$3620",
    "area": "The Strip",
    "sources": [
     {
@@ -37810,10 +37718,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-25T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-25-6-pm/19054748",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -37824,7 +37732,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-25-6-pm/19054748"
     }
    ],
-   "id": "a1ded36f72dc",
+   "id": "815c11046643",
    "date": "2027-01-25"
   },
   {
@@ -38910,10 +38818,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-26T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-26-6-pm/18517939",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -38924,7 +38832,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-26-6-pm/18517939"
     }
    ],
-   "id": "32c448eedbd5",
+   "id": "fbb7f3f53093",
    "date": "2027-01-26"
   },
   {
@@ -39998,10 +39906,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-27T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-27-6-pm/18517955",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -40012,7 +39920,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-27-6-pm/18517955"
     }
    ],
-   "id": "11b1903a1d3d",
+   "id": "96b6be39b6d5",
    "date": "2027-01-27"
   },
   {
@@ -41362,10 +41270,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-28T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-28-6-pm/19054749",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -41376,7 +41284,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-28-6-pm/19054749"
     }
    ],
-   "id": "6cd48b5cc93a",
+   "id": "ebb0f1cd71e3",
    "date": "2027-01-28"
   },
   {
@@ -43012,7 +42920,7 @@
    "address": "3799 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "$411",
+   "price": "$400",
    "area": "The Strip",
    "sources": [
     {
@@ -43964,7 +43872,7 @@
    "address": "3355 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "$104",
+   "price": "$84",
    "area": "The Strip",
    "sources": [
     {
@@ -44826,10 +44734,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-30T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-30-6-pm/19054752",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -44840,7 +44748,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-30-6-pm/19054752"
     }
    ],
-   "id": "3db9ed81b4b3",
+   "id": "7af9904eda9d",
    "date": "2027-01-30"
   },
   {
@@ -46032,7 +45940,7 @@
    "address": "3355 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "$104",
+   "price": "$84",
    "area": "The Strip",
    "sources": [
     {
@@ -46866,10 +46774,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-01-31T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-31-6-pm/19054750",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -46880,7 +46788,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-31-6-pm/19054750"
     }
    ],
-   "id": "3b9a036eaad1",
+   "id": "b8cd708cbc6a",
    "date": "2027-01-31"
   },
   {
@@ -47047,10 +46955,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-31-7-pm/18212503"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-01-31-7-pm/18212503"
@@ -47289,6 +47193,26 @@
     }
    ],
    "id": "a54e1208ac82",
+   "date": "2027-01-31"
+  },
+  {
+   "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
+   "start": "2027-01-31T19:00:00-08:00",
+   "venue": "Rio Hotel and Casino - Empire Strips Back Theater",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-31-7-pm/18518707",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-31-7-pm/18518707"
+    }
+   ],
+   "id": "bc45238119a1",
    "date": "2027-01-31"
   },
   {
@@ -48034,10 +47958,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-01T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-01-6-pm/19054751",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -48048,7 +47972,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-01-6-pm/19054751"
     }
    ],
-   "id": "8aa0e91d4ac5",
+   "id": "bd86718d6bcf",
    "date": "2027-02-01"
   },
   {
@@ -49018,10 +48942,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-02T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-02-6-pm/18517977",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -49032,7 +48956,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-02-6-pm/18517977"
     }
    ],
-   "id": "e4416c83daa4",
+   "id": "92cf73bfa3fc",
    "date": "2027-02-02"
   },
   {
@@ -50110,10 +50034,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-03T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-03-6-pm/18517935",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -50124,7 +50048,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-03-6-pm/18517935"
     }
    ],
-   "id": "dfc17e87d639",
+   "id": "c440bc125277",
    "date": "2027-02-03"
   },
   {
@@ -50860,7 +50784,7 @@
    "address": "3355 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "$104",
+   "price": "$84",
    "area": "The Strip",
    "sources": [
     {
@@ -51458,10 +51382,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-04T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-04-6-pm/19054753",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -51472,7 +51396,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-04-6-pm/19054753"
     }
    ],
-   "id": "917ab200759f",
+   "id": "0115a800042e",
    "date": "2027-02-04"
   },
   {
@@ -54068,7 +53992,7 @@
    "address": "3355 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "$104",
+   "price": "$84",
    "area": "The Strip",
    "sources": [
     {
@@ -54532,7 +54456,7 @@
    "address": "3799 Las Vegas Boulevard South",
    "postal_code": "89109",
    "category": "Sports",
-   "price": "$268",
+   "price": "$242",
    "area": "The Strip",
    "sources": [
     {
@@ -55030,10 +54954,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-06T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-06-6-pm/19054755",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -55044,7 +54968,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-06-6-pm/19054755"
     }
    ],
-   "id": "8c3ec8c6450b",
+   "id": "ee36665938f9",
    "date": "2027-02-06"
   },
   {
@@ -55254,6 +55178,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-06-7-pm/18212532"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-06-9-pm/18212535"
     },
     {
      "name": "seatgeek",
@@ -56196,7 +56124,7 @@
    "address": "3355 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Concerts",
-   "price": "$104",
+   "price": "$84",
    "area": "The Strip",
    "sources": [
     {
@@ -56209,26 +56137,6 @@
     }
    ],
    "id": "5cf0eb6c6712",
-   "date": "2027-02-06"
-  },
-  {
-   "title": "King of Diamonds - The Neil Diamond Tribute",
-   "start": "2027-02-06T21:00:00-08:00",
-   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-athena-showlounge-alexis-park-all-suite-resort-2027-02-06-9-pm/concert/18782866",
-   "address": "375 East Harmon Avenue",
-   "postal_code": "89169",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/king-of-diamonds-the-neil-diamond-tribute-tickets/las-vegas-nevada-athena-showlounge-alexis-park-all-suite-resort-2027-02-06-9-pm/concert/18782866"
-    }
-   ],
-   "id": "f37dbc76dd51",
    "date": "2027-02-06"
   },
   {
@@ -57038,10 +56946,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-07T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-07-6-pm/19054757",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -57052,7 +56960,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-07-6-pm/19054757"
     }
    ],
-   "id": "623798d388c7",
+   "id": "2c51abdd84e3",
    "date": "2027-02-07"
   },
   {
@@ -58266,10 +58174,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-08T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-08-6-pm/19054760",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -58280,7 +58188,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-08-6-pm/19054760"
     }
    ],
-   "id": "110fa630e9f1",
+   "id": "fd5b0e58c9cb",
    "date": "2027-02-08"
   },
   {
@@ -59278,10 +59186,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-09T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-09-6-pm/18517916",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -59292,7 +59200,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-09-6-pm/18517916"
     }
    ],
-   "id": "3b59a3d63d7c",
+   "id": "c40483009f33",
    "date": "2027-02-09"
   },
   {
@@ -60266,10 +60174,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-10T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-10-6-pm/18518007",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -60280,7 +60188,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-10-6-pm/18518007"
     }
    ],
-   "id": "9e1cd8e900d3",
+   "id": "b04309a5bce6",
    "date": "2027-02-10"
   },
   {
@@ -60772,7 +60680,7 @@
    "start": "2027-02-10T19:30:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -60781,11 +60689,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706159"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-10-7-30-pm/concert/18706162"
     }
    ],
    "id": "edaab9f41a13",
@@ -61506,10 +61414,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-11T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-11-6-pm/19054764",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -61520,7 +61428,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-11-6-pm/19054764"
     }
    ],
-   "id": "50c41a2ef14f",
+   "id": "1ebfbd276f88",
    "date": "2027-02-11"
   },
   {
@@ -65242,10 +65150,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-13T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-13-6-pm/19054767",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -65256,7 +65164,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-13-6-pm/19054767"
     }
    ],
-   "id": "f791b7e781a4",
+   "id": "7d0ac14b2297",
    "date": "2027-02-13"
   },
   {
@@ -67270,10 +67178,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-14T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-14-6-pm/18517929",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -67284,7 +67192,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-14-6-pm/18517929"
     }
    ],
-   "id": "b71fe981aa7d",
+   "id": "ef15eefacd6a",
    "date": "2027-02-14"
   },
   {
@@ -68254,10 +68162,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-15T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-15-6-pm/19054769",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -68268,7 +68176,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-15-6-pm/19054769"
     }
    ],
-   "id": "b243d59cf863",
+   "id": "9840735ebdd2",
    "date": "2027-02-15"
   },
   {
@@ -69398,10 +69306,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-16T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-16-6-pm/18517921",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -69412,7 +69320,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-16-6-pm/18517921"
     }
    ],
-   "id": "3cf939cbb298",
+   "id": "fc1105899a9e",
    "date": "2027-02-16"
   },
   {
@@ -70474,10 +70382,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-17T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-17-6-pm/18517885",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -70488,7 +70396,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-17-6-pm/18517885"
     }
    ],
-   "id": "65ddb953b306",
+   "id": "0be3472198b6",
    "date": "2027-02-17"
   },
   {
@@ -71858,10 +71766,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-18T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-18-6-pm/19054770",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -71872,7 +71780,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-18-6-pm/19054770"
     }
    ],
-   "id": "5af81ac80984",
+   "id": "6915ce5029e7",
    "date": "2027-02-18"
   },
   {
@@ -75442,10 +75350,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-20T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-20-6-pm/19054773",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -75456,7 +75364,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-20-6-pm/19054773"
     }
    ],
-   "id": "78381e7e048a",
+   "id": "bf5b9372b8af",
    "date": "2027-02-20"
   },
   {
@@ -77294,10 +77202,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-21T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-21-6-pm/19054775",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -77308,7 +77216,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-21-6-pm/19054775"
     }
    ],
-   "id": "ccd4301dce7c",
+   "id": "4f6112446ffe",
    "date": "2027-02-21"
   },
   {
@@ -78526,10 +78434,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-22T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-22-6-pm/19054777",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -78540,7 +78448,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-22-6-pm/19054777"
     }
    ],
-   "id": "48ae09d07232",
+   "id": "6b76cc6e973c",
    "date": "2027-02-22"
   },
   {
@@ -79542,10 +79450,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-23T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-23-6-pm/18517966",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -79556,7 +79464,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-23-6-pm/18517966"
     }
    ],
-   "id": "d6afc70b96f3",
+   "id": "7dcbfff47a48",
    "date": "2027-02-23"
   },
   {
@@ -80702,10 +80610,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-24T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-24-6-pm/18517912",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -80716,7 +80624,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-24-6-pm/18517912"
     }
    ],
-   "id": "5b2e017f5ed9",
+   "id": "a4453f7ff938",
    "date": "2027-02-24"
   },
   {
@@ -82142,10 +82050,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-25T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-25-6-pm/19054779",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -82156,7 +82064,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-25-6-pm/19054779"
     }
    ],
-   "id": "5b8e2906458e",
+   "id": "df8e8f311ec1",
    "date": "2027-02-25"
   },
   {
@@ -84258,6 +84166,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-02-26-7-pm/concert/18977305"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/motown-extreme-tickets/las-vegas-nevada-motown-extreme-theater-2027-02-26-7-pm/concert/18977305"
     }
    ],
    "id": "528076988a0f",
@@ -84389,26 +84301,6 @@
     }
    ],
    "id": "9a7fcb4a66b2",
-   "date": "2027-02-26"
-  },
-  {
-   "title": "WOW - The Vegas Spectacular - Las Vegas",
-   "start": "2027-02-26T19:00:00-08:00",
-   "venue": "Rio Showroom at Rio Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-02-26-7-pm/18762721",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-02-26-7-pm/18762721"
-    }
-   ],
-   "id": "527a2bfc9310",
    "date": "2027-02-26"
   },
   {
@@ -85768,7 +85660,7 @@
    "address": "3333 Al Davis Way",
    "postal_code": "89118",
    "category": "Sports",
-   "price": "$59",
+   "price": "$48",
    "area": "The Strip",
    "sources": [
     {
@@ -86070,10 +85962,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-27T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-27-6-pm/19054781",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -86084,7 +85976,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-27-6-pm/19054781"
     }
    ],
-   "id": "46b8825b538e",
+   "id": "87adba24eec1",
    "date": "2027-02-27"
   },
   {
@@ -87668,7 +87560,7 @@
    "address": "3780 South Las Vegas Boulevard",
    "postal_code": "89109",
    "category": "Other",
-   "price": "$119",
+   "price": "$97",
    "area": "The Strip",
    "sources": [
     {
@@ -88114,10 +88006,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-02-28T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-28-6-pm/19054783",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -88128,7 +88020,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-02-28-6-pm/19054783"
     }
    ],
-   "id": "73408d31c9c1",
+   "id": "9331c14128c1",
    "date": "2027-02-28"
   },
   {
@@ -89326,10 +89218,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-01T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-01-6-pm/19054784",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -89340,7 +89232,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-01-6-pm/19054784"
     }
    ],
-   "id": "78a8e28d92af",
+   "id": "ba88b27145f0",
    "date": "2027-03-01"
   },
   {
@@ -90358,10 +90250,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-02T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-02-6-pm/18517897",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -90372,7 +90264,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-02-6-pm/18517897"
     }
    ],
-   "id": "bb0536b1413e",
+   "id": "d46aa0485e5d",
    "date": "2027-03-02"
   },
   {
@@ -91478,10 +91370,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-03T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-03-6-pm/19054786",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -91492,7 +91384,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-03-6-pm/19054786"
     }
    ],
-   "id": "3895e3195d61",
+   "id": "e3c99ed634cd",
    "date": "2027-03-03"
   },
   {
@@ -91876,11 +91768,11 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Buena Vista Social Club - The Musical - Las Vegas",
+   "title": "Buena Vista Social Club - Musical - Las Vegas",
    "start": "2027-03-03T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -91889,11 +91781,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
     }
    ],
    "id": "39134dbb2320",
@@ -92850,10 +92742,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-04T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-04-6-pm/19054789",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -92864,7 +92756,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-04-6-pm/19054789"
     }
    ],
-   "id": "7e0b7e400cbc",
+   "id": "2650ee45a38d",
    "date": "2027-03-04"
   },
   {
@@ -93320,11 +93212,11 @@
    "date": "2027-03-04"
   },
   {
-   "title": "Buena Vista Social Club - The Musical - Las Vegas",
+   "title": "Buena Vista Social Club - Musical - Las Vegas",
    "start": "2027-03-04T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18861242",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18220837",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -93333,11 +93225,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18861242"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18220837"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18220837"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-04-7-30-pm/18861242"
     }
    ],
    "id": "11e99086561b",
@@ -96646,10 +96538,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-06T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-06-6-pm/19054791",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -96660,7 +96552,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-06-6-pm/19054791"
     }
    ],
-   "id": "24e0c5613063",
+   "id": "3681656337a6",
    "date": "2027-03-06"
   },
   {
@@ -98698,10 +98590,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-07T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-07-6-pm/19054794",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -98712,7 +98604,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-07-6-pm/19054794"
     }
    ],
-   "id": "8a020fdb5869",
+   "id": "e7115ddc3ea3",
    "date": "2027-03-07"
   },
   {
@@ -99978,10 +99870,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-08T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-08-6-pm/19054800",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -99992,7 +99884,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-08-6-pm/19054800"
     }
    ],
-   "id": "767358228e77",
+   "id": "4b04f987064a",
    "date": "2027-03-08"
   },
   {
@@ -101198,10 +101090,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-09T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-09-6-pm/18518021",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -101212,7 +101104,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-09-6-pm/18518021"
     }
    ],
-   "id": "f67e0e6874c8",
+   "id": "e535d8847aa1",
    "date": "2027-03-09"
   },
   {
@@ -102406,10 +102298,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-10T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-10-6-pm/19054802",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -102420,7 +102312,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-10-6-pm/19054802"
     }
    ],
-   "id": "4af337843b04",
+   "id": "7406a67d0d34",
    "date": "2027-03-10"
   },
   {
@@ -103850,10 +103742,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-11T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-11-6-pm/19054798",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -103864,7 +103756,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-11-6-pm/19054798"
     }
    ],
-   "id": "19f5ea477e94",
+   "id": "b0a3036cb351",
    "date": "2027-03-11"
   },
   {
@@ -105800,6 +105692,30 @@
    "date": "2027-03-12"
   },
   {
+   "title": "Hank Williams Tribute",
+   "start": "2027-03-12T19:00:00-08:00",
+   "venue": "Wiseguys Las Vegas Town Square",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-7-pm/music-festival/18994038",
+   "address": "6593 S Las Vegas Blvd Ste b 222",
+   "postal_code": "89119",
+   "category": "Concerts",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-7-pm/music-festival/18994038"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-9-30-pm/music-festival/18994039"
+    }
+   ],
+   "id": "2436a4827b1f",
+   "date": "2027-03-12"
+  },
+  {
    "title": "Janis Siegel",
    "start": "2027-03-12T19:00:00-08:00",
    "venue": "Myron's at The Smith Center - Las Vegas",
@@ -105811,10 +105727,6 @@
    "price": "",
    "area": "Downtown / Fremont",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/janis-siegel-tickets/las-vegas-nevada-myrons-at-the-smith-center-las-vegas-2027-03-12-7-pm/concert/18650193"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/janis-siegel-tickets/las-vegas-nevada-myrons-at-the-smith-center-las-vegas-2027-03-12-7-pm/concert/18650193"
@@ -106688,26 +106600,6 @@
    "date": "2027-03-12"
   },
   {
-   "title": "Hank Williams Tribute",
-   "start": "2027-03-12T21:30:00-08:00",
-   "venue": "Wiseguys Las Vegas Town Square",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-9-30-pm/music-festival/18994039",
-   "address": "6593 S Las Vegas Blvd Ste b 222",
-   "postal_code": "89119",
-   "category": "Concerts",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/hank-williams-tribute-tickets/las-vegas-nevada-wiseguys-las-vegas-town-square-2027-03-12-9-30-pm/music-festival/18994039"
-    }
-   ],
-   "id": "2436a4827b1f",
-   "date": "2027-03-12"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-03-12T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -107418,10 +107310,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-13-6-pm/18306290"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-13-6-pm/18306290"
     }
    ],
    "id": "0c507916a016",
@@ -107493,6 +107381,26 @@
     }
    ],
    "id": "a4d72c381622",
+   "date": "2027-03-13"
+  },
+  {
+   "title": "The Australian Bee Gees Show - Las Vegas",
+   "start": "2027-03-13T18:00:00-08:00",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-13-6-pm/19054803",
+   "address": "3850 S Las Vegas Blvd",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-13-6-pm/19054803"
+    }
+   ],
+   "id": "0d078a14282b",
    "date": "2027-03-13"
   },
   {
@@ -109274,10 +109182,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-14T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-14-6-pm/19054806",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -109288,7 +109196,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-14-6-pm/19054806"
     }
    ],
-   "id": "79295b363596",
+   "id": "f6ff67fb4d29",
    "date": "2027-03-14"
   },
   {
@@ -110462,10 +110370,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-15T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-15-6-pm/19054808",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -110476,7 +110384,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-15-6-pm/19054808"
     }
    ],
-   "id": "c693c817cbb1",
+   "id": "f1c42f79b8a3",
    "date": "2027-03-15"
   },
   {
@@ -111538,10 +111446,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-16T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-16-6-pm/18517905",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -111552,7 +111460,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-16-6-pm/18517905"
     }
    ],
-   "id": "5f598d00330d",
+   "id": "7a90fa46774b",
    "date": "2027-03-16"
   },
   {
@@ -112590,10 +112498,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-17T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-17-6-pm/19054810",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -112604,7 +112512,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-17-6-pm/19054810"
     }
    ],
-   "id": "1f6493b1f4e2",
+   "id": "b834108c4763",
    "date": "2027-03-17"
   },
   {
@@ -113946,10 +113854,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-18T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-18-6-pm/19054813",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -113960,7 +113868,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-18-6-pm/19054813"
     }
    ],
-   "id": "6c7172107beb",
+   "id": "c0a444129077",
    "date": "2027-03-18"
   },
   {
@@ -117498,10 +117406,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-20T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-20-6-pm/19054816",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -117512,7 +117420,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-20-6-pm/19054816"
     }
    ],
-   "id": "0c2a4990828a",
+   "id": "48f4e315b356",
    "date": "2027-03-20"
   },
   {
@@ -119274,10 +119182,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-21T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-21-6-pm/19054820",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -119288,7 +119196,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-21-6-pm/19054820"
     }
    ],
-   "id": "5e95de58f524",
+   "id": "bf165ef5bf1a",
    "date": "2027-03-21"
   },
   {
@@ -120450,10 +120358,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-22T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-22-6-pm/19054817",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -120464,7 +120372,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-22-6-pm/19054817"
     }
    ],
-   "id": "937688f4caff",
+   "id": "38f59fe360a5",
    "date": "2027-03-22"
   },
   {
@@ -121562,10 +121470,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-23T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-23-6-pm/18517927",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -121576,7 +121484,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-23-6-pm/18517927"
     }
    ],
-   "id": "217560fc0c81",
+   "id": "1a894663e154",
    "date": "2027-03-23"
   },
   {
@@ -122662,10 +122570,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-24T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-24-6-pm/19054823",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -122676,7 +122584,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-24-6-pm/19054823"
     }
    ],
-   "id": "e5bfe76a0fb1",
+   "id": "d6e659e77042",
    "date": "2027-03-24"
   },
   {
@@ -124006,10 +123914,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-25T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-25-6-pm/19054826",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -124020,7 +123928,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-25-6-pm/19054826"
     }
    ],
-   "id": "0861d22e38c5",
+   "id": "5fc33e4e0194",
    "date": "2027-03-25"
   },
   {
@@ -124288,30 +124196,6 @@
    "date": "2027-03-25"
   },
   {
-   "title": "Comedy Cellar",
-   "start": "2027-03-25T19:00:00-07:00",
-   "venue": "Comedy Cellar at Rio Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-25-7-pm/18759773",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Comedy",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-25-7-pm/18759773"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-25-9-30-pm/18759662"
-    }
-   ],
-   "id": "1c60debb42fa",
-   "date": "2027-03-25"
-  },
-  {
    "title": "Delirious Comedy Club",
    "start": "2027-03-25T19:00:00-07:00",
    "venue": "Delirious Comedy Club - Silver Sevens Hotel and Casino",
@@ -124403,6 +124287,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-25-7-pm/19002005"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-25-7-pm/19002005"
@@ -124957,6 +124845,26 @@
     }
    ],
    "id": "b13551c259af",
+   "date": "2027-03-25"
+  },
+  {
+   "title": "Comedy Cellar",
+   "start": "2027-03-25T21:30:00-07:00",
+   "venue": "Comedy Cellar at Rio Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-25-9-30-pm/18759662",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-25-9-30-pm/18759662"
+    }
+   ],
+   "id": "1c60debb42fa",
    "date": "2027-03-25"
   },
   {
@@ -127318,10 +127226,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-27T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-27-6-pm/19054828",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -127332,7 +127240,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-27-6-pm/19054828"
     }
    ],
-   "id": "5f5435598a38",
+   "id": "d316eb59fa54",
    "date": "2027-03-27"
   },
   {
@@ -129134,10 +129042,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-28T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-28-6-pm/19054829",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -129148,7 +129056,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-28-6-pm/19054829"
     }
    ],
-   "id": "1293ab3e8c38",
+   "id": "9c40a601802a",
    "date": "2027-03-28"
   },
   {
@@ -129516,26 +129424,6 @@
    "date": "2027-03-28"
   },
   {
-   "title": "Josh Wolf (18+)",
-   "start": "2027-03-28T19:30:00-07:00",
-   "venue": "Jimmy Kimmel's Comedy Club at the Linq Promenade",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/josh-wolf-tickets/comedy/2027-03-28-7-30-pm/19090713",
-   "address": "3535 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/josh-wolf-tickets/comedy/2027-03-28-7-30-pm/19090713"
-    }
-   ],
-   "id": "f28c6f2fc386",
-   "date": "2027-03-28"
-  },
-  {
    "title": "Magic Mike Live (18+)",
    "start": "2027-03-28T19:30:00-07:00",
    "venue": "SAHARA Las Vegas",
@@ -129671,6 +129559,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-03-28-7-30-pm/19059886"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-03-28-7-30-pm/19059886"
@@ -130242,10 +130134,10 @@
   {
    "title": "The Australian Bee Gees Show - Las Vegas",
    "start": "2027-03-29T18:00:00-07:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-29-6-pm/19054832",
-   "address": "3850 Las Vegas Blvd",
+   "address": "3850 S Las Vegas Blvd",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -130256,7 +130148,7 @@
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-29-6-pm/19054832"
     }
    ],
-   "id": "191d1a9a10b7",
+   "id": "ad5dfe42d63d",
    "date": "2027-03-29"
   },
   {
