@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:17:05+00:00",
+ "generated": "2026-12-31T07:29:28+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -37,7 +37,7 @@
   {
    "source": "vegas4locals",
    "ok": true,
-   "count": 599
+   "count": 604
   },
   {
    "source": "lees-family-forum",
@@ -3300,11 +3300,11 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Magic Mike Live (18+)",
+   "title": "Magic Mike Tour - Las Vegas",
    "start": "2027-01-01T19:30:00-08:00",
    "venue": "SAHARA Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231",
+   "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223",
    "address": "2535 Las Vegas Blvd South",
    "postal_code": "89109",
    "category": "Shows",
@@ -3313,22 +3313,22 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-10-pm/18618232"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223"
     },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-10-pm/19103225"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-10-pm/18618232"
     }
    ],
-   "id": "842b1fc2580b",
+   "id": "185d1ef89651",
    "date": "2027-01-01"
   },
   {
@@ -15234,10 +15234,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-10-7-pm/concert/18311051"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-10-7-pm/concert/18311051"
     }
    ],
    "id": "b84b64671d19",
@@ -15261,6 +15257,26 @@
     }
    ],
    "id": "68a096ec8f49",
+   "date": "2027-01-10"
+  },
+  {
+   "title": "V - The Ultimate Variety Show - Las Vegas",
+   "start": "2027-01-10T19:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-01-10-7-pm/18200688",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-01-10-7-pm/18200688"
+    }
+   ],
+   "id": "e33b2d394d0a",
    "date": "2027-01-10"
   },
   {
@@ -20008,7 +20024,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -20017,11 +20033,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     }
    ],
    "id": "e812ef098014",
@@ -20612,6 +20628,30 @@
    "date": "2027-01-15"
   },
   {
+   "title": "Comedy Cellar",
+   "start": "2027-01-15T19:00:00-08:00",
+   "venue": "Comedy Cellar at Rio Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-15-7-pm/18759486",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-15-7-pm/18759486"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-15-9-30-pm/18759518"
+    }
+   ],
+   "id": "00be5439beea",
+   "date": "2027-01-15"
+  },
+  {
    "title": "Criss Angel - Las Vegas",
    "start": "2027-01-15T19:00:00-08:00",
    "venue": "Criss Angel Theater at Planet Hollywood",
@@ -20707,10 +20747,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-15-7-pm/concert/18311059"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/queen-selena-a-tribute-to-selena-tickets/las-vegas-nevada-pegasus-showroom-alexis-park-all-suite-resort-2027-01-15-7-pm/concert/18311059"
@@ -21469,26 +21505,6 @@
     }
    ],
    "id": "71dd8b427814",
-   "date": "2027-01-15"
-  },
-  {
-   "title": "Comedy Cellar",
-   "start": "2027-01-15T21:30:00-08:00",
-   "venue": "Comedy Cellar at Rio Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-15-9-30-pm/18759518",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Comedy",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-01-15-9-30-pm/18759518"
-    }
-   ],
-   "id": "00be5439beea",
    "date": "2027-01-15"
   },
   {
@@ -25466,10 +25482,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-01-18-5-30-pm/18295676"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-01-18-8-pm/18295681"
     }
    ],
    "id": "219c6f6b6324",
@@ -26003,6 +26015,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/brad-garrett-tickets/comedy/2027-01-18-8-pm/18701085"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/brad-garrett-tickets/comedy/2027-01-18-8-pm/18701085"
@@ -29774,6 +29790,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/dita-von-teese-tickets/theater/2027-01-21-8-pm/18705653"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/dita-von-teese-tickets/theater/2027-01-21-8-pm/18705653"
     }
    ],
    "id": "10cedafff318",
@@ -29797,26 +29817,6 @@
     }
    ],
    "id": "317188ddca36",
-   "date": "2027-01-21"
-  },
-  {
-   "title": "Nate Bargatze",
-   "start": "2027-01-21T20:00:00-08:00",
-   "venue": "Encore at Wynn Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-21-8-pm/18673417",
-   "address": "3131 Las Vegas Boulevard South",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/nate-bargatze-tickets/comedy/2027-01-21-8-pm/18673417"
-    }
-   ],
-   "id": "38177db910b5",
    "date": "2027-01-21"
   },
   {
@@ -32132,7 +32132,7 @@
    "start": "2027-01-23T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-23-2-pm/concert/18706111",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-23-2-pm/concert/18706112",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -32141,11 +32141,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-23-2-pm/concert/18706111"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-23-2-pm/concert/18706112"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-23-2-pm/concert/18706112"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-23-2-pm/concert/18706111"
     }
    ],
    "id": "115dfa3ce4b6",
@@ -33720,26 +33720,6 @@
    "date": "2027-01-23"
   },
   {
-   "title": "Eddie Griffin (18+)",
-   "start": "2027-01-23T20:30:00-08:00",
-   "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/eddie-griffin-tickets/comedy/2027-01-23-8-30-pm/18516391",
-   "address": "3663 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/eddie-griffin-tickets/comedy/2027-01-23-8-30-pm/18516391"
-    }
-   ],
-   "id": "7e4d490489d3",
-   "date": "2027-01-23"
-  },
-  {
    "title": "Laugh Factory",
    "start": "2027-01-23T20:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -33775,6 +33755,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/purple-reign-prince-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-23-8-30-pm/concert/19058810"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/purple-reign-prince-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-01-23-8-30-pm/concert/19058810"
@@ -40796,7 +40780,7 @@
    "start": "2027-01-29T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -40805,11 +40789,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128"
     }
    ],
    "id": "092a6a65e513",
@@ -44764,7 +44748,7 @@
    "start": "2027-01-31T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -44773,11 +44757,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135"
     }
    ],
    "id": "2cee5434af3b",
@@ -50440,26 +50424,6 @@
    "date": "2027-02-04"
   },
   {
-   "title": "Thunder From Down Under - Las Vegas",
-   "start": "2027-02-04T20:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-02-04-8-pm/18498807",
-   "address": "3850 Las Vegas Blvd",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-02-04-8-pm/18498807"
-    }
-   ],
-   "id": "df77a847ac03",
-   "date": "2027-02-04"
-  },
-  {
    "title": "Zombie Burlesque - Las Vegas",
    "start": "2027-02-04T20:00:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
@@ -50471,6 +50435,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-02-04-8-pm/18775134"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-02-04-8-pm/18775134"
@@ -55424,6 +55392,26 @@
    "date": "2027-02-07"
   },
   {
+   "title": "Delirious Comedy Club",
+   "start": "2027-02-07T19:00:00-08:00",
+   "venue": "Delirious Comedy Club - Silver Sevens Hotel and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-02-07-7-pm/18987729",
+   "address": "4100 Paradise Rd",
+   "postal_code": "89169",
+   "category": "Comedy",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-02-07-7-pm/18987729"
+    }
+   ],
+   "id": "7452605208f2",
+   "date": "2027-02-07"
+  },
+  {
    "title": "MJ Live - Las Vegas",
    "start": "2027-02-07T19:00:00-08:00",
    "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
@@ -55495,10 +55483,6 @@
    "price": "",
    "area": "Southwest",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/phat-cat-swinger-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-07-7-pm/concert/18774694"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/phat-cat-swinger-tickets/las-vegas-nevada-south-point-hotel-casino-2027-02-07-7-pm/concert/18774694"
@@ -55588,6 +55572,26 @@
    "date": "2027-02-07"
   },
   {
+   "title": "V - The Ultimate Variety Show - Las Vegas",
+   "start": "2027-02-07T19:00:00-08:00",
+   "venue": "V Theater at Planet Hollywood Resort and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-07-7-pm/18200745",
+   "address": "3667 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-07-7-pm/18200745"
+    }
+   ],
+   "id": "02f833107b80",
+   "date": "2027-02-07"
+  },
+  {
    "title": "WOW - The Vegas Spectacular - Las Vegas",
    "start": "2027-02-07T19:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -55599,10 +55603,6 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-02-07-7-pm/18762771"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/wow-the-vegas-spectacular-tickets/theater/2027-02-07-7-pm/18762771"
@@ -61308,30 +61308,6 @@
    "date": "2027-02-12"
   },
   {
-   "title": "Cirque du Soleil: Ka - Las Vegas",
-   "start": "2027-02-12T18:00:00-08:00",
-   "venue": "Ka Theatre at MGM Grand Hotel",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-02-12-6-pm/18635736",
-   "address": "3799 S. Las Vegas Blvd.",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-02-12-6-pm/18635736"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-02-12-8-30-pm/18635737"
-    }
-   ],
-   "id": "41ff341e3342",
-   "date": "2027-02-12"
-  },
-  {
    "title": "Ghost Stories",
    "start": "2027-02-12T18:00:00-08:00",
    "venue": "Mandalay Bay Beach",
@@ -61363,6 +61339,10 @@
    "price": "",
    "area": "Downtown / Fremont",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-02-12-6-pm/18957922"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-02-12-6-pm/18957922"
@@ -62369,6 +62349,26 @@
     }
    ],
    "id": "44ee02048291",
+   "date": "2027-02-12"
+  },
+  {
+   "title": "Cirque du Soleil: Ka - Las Vegas",
+   "start": "2027-02-12T20:30:00-08:00",
+   "venue": "Ka Theatre at MGM Grand Hotel",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-02-12-8-30-pm/18635737",
+   "address": "3799 S. Las Vegas Blvd.",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-02-12-8-30-pm/18635737"
+    }
+   ],
+   "id": "41ff341e3342",
    "date": "2027-02-12"
   },
   {
@@ -64302,6 +64302,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/chippendales-tickets/dance/2027-02-13-8-pm/18641559"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/chippendales-tickets/dance/2027-02-13-10-pm/18641501"
     }
    ],
    "id": "6cd2d3ce18c7",
@@ -64490,10 +64494,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-02-13-8-pm/18498969"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-02-13-10-pm/18498902"
     },
     {
      "name": "seatgeek",
@@ -64898,13 +64898,29 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/x-burlesque-tickets/theater/2027-02-13-10-pm/18638372"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/x-burlesque-tickets/theater/2027-02-13-10-pm/18638372"
     }
    ],
    "id": "2d9597333db9",
+   "date": "2027-02-13"
+  },
+  {
+   "title": "X Country - Las Vegas",
+   "start": "2027-02-13T22:00:00-08:00",
+   "venue": "Harrahs Cabaret at Harrah's Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/x-country-tickets/dance/2027-02-13-10-pm/18638557",
+   "address": "3475 Las Vegas Blvd S",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/x-country-tickets/dance/2027-02-13-10-pm/18638557"
+    }
+   ],
+   "id": "eb1a4ee94156",
    "date": "2027-02-13"
   },
   {
@@ -70586,6 +70602,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-02-18-7-30-pm/18848713"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/gordie-brown-tickets/comedy/2027-02-18-7-30-pm/18848713"
     }
    ],
    "id": "e830f14cdf80",
@@ -70669,26 +70689,6 @@
     }
    ],
    "id": "9fb8a0341a8a",
-   "date": "2027-02-18"
-  },
-  {
-   "title": "Tape Face",
-   "start": "2027-02-18T19:30:00-08:00",
-   "venue": "Underground Theater at MGM Grand",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-02-18-7-30-pm/18657521",
-   "address": "3799 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tape-face-tickets/comedy/2027-02-18-7-30-pm/18657521"
-    }
-   ],
-   "id": "2700652afa40",
    "date": "2027-02-18"
   },
   {
@@ -83724,7 +83724,7 @@
    "address": "200 S Green Valley Pkwy",
    "postal_code": "89012",
    "category": "Sports",
-   "price": "",
+   "price": "$142",
    "area": "Henderson",
    "sources": [
     {
@@ -83734,6 +83734,10 @@
     {
      "name": "lees-family-forum",
      "url": "https://leesfamilyforum.com/events-filter/"
+    },
+    {
+     "name": "vegas4locals",
+     "url": "https://vivid-seats.pxf.io/5k9Lx1"
     }
    ],
    "id": "bc82c5a4f97c",
@@ -85814,6 +85818,10 @@
     {
      "name": "vegas4locals",
      "url": "https://vivid-seats.pxf.io/DW6oEd"
+    },
+    {
+     "name": "vegas4locals",
+     "url": "https://vivid-seats.pxf.io/qWbNGN"
     }
    ],
    "id": "cbca8c05e8fb",
@@ -90016,11 +90024,11 @@
    "date": "2027-03-03"
   },
   {
-   "title": "Buena Vista Social Club - Musical - Las Vegas",
+   "title": "Buena Vista Social Club - The Musical - Las Vegas",
    "start": "2027-03-03T19:30:00-08:00",
    "venue": "The Smith Center for the Performing Arts",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836",
+   "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239",
    "address": "361 Symphony Park Ave",
    "postal_code": "89106",
    "category": "Shows",
@@ -90029,11 +90037,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18861239"
+     "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2027-03-03-7-30-pm/18220836"
     }
    ],
    "id": "39134dbb2320",
@@ -92396,6 +92404,26 @@
    "date": "2027-03-05"
   },
   {
+   "title": "Live Like Lou Las Vegas College Baseball Classic",
+   "start": "2027-03-05T14:00:00-08:00",
+   "venue": "Las Vegas Ballpark",
+   "source": "vegas4locals",
+   "url": "https://vivid-seats.pxf.io/jRo2j6",
+   "address": "1650 S Pavilion Center Dr",
+   "postal_code": "89135",
+   "category": "Sports",
+   "price": "$43",
+   "area": "Summerlin",
+   "sources": [
+    {
+     "name": "vegas4locals",
+     "url": "https://vivid-seats.pxf.io/jRo2j6"
+    }
+   ],
+   "id": "3ee8bc437db8",
+   "date": "2027-03-05"
+  },
+  {
    "title": "The King Comes Home - Elvis Presley Tribute - Las Vegas",
    "start": "2027-03-05T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
@@ -94328,6 +94356,26 @@
    "date": "2027-03-06"
   },
   {
+   "title": "Live Like Lou Las Vegas College Baseball Classic",
+   "start": "2027-03-06T14:00:00-08:00",
+   "venue": "Las Vegas Ballpark",
+   "source": "vegas4locals",
+   "url": "https://vivid-seats.pxf.io/jRo2j6",
+   "address": "1650 S Pavilion Center Dr",
+   "postal_code": "89135",
+   "category": "Sports",
+   "price": "$43",
+   "area": "Summerlin",
+   "sources": [
+    {
+     "name": "vegas4locals",
+     "url": "https://vivid-seats.pxf.io/jRo2j6"
+    }
+   ],
+   "id": "371233226573",
+   "date": "2027-03-06"
+  },
+  {
    "title": "The King Comes Home - Elvis Presley Tribute - Las Vegas",
    "start": "2027-03-06T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
@@ -94468,12 +94516,12 @@
    "date": "2027-03-06"
   },
   {
-   "title": "Cirque du Soleil: Mystere - Las Vegas",
+   "title": "Cirque du Soleil: Ka - Las Vegas",
    "start": "2027-03-06T16:30:00-08:00",
-   "venue": "Treasure Island - Mystere Theatre",
+   "venue": "Ka Theatre at MGM Grand Hotel",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-06-4-30-pm/18787233",
-   "address": "3300 S. Las Vegas Blvd.",
+   "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-06-4-30-pm/18635795",
+   "address": "3799 S. Las Vegas Blvd.",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -94481,18 +94529,18 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-06-4-30-pm/18787233"
+     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-06-4-30-pm/18635795"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-06-4-30-pm/18787233"
+     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-06-4-30-pm/18635795"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-06-7-pm/18787234"
+     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-06-7-pm/18635797"
     }
    ],
-   "id": "c509680ccced",
+   "id": "8b513fdee912",
    "date": "2027-03-06"
   },
   {
@@ -94968,12 +95016,12 @@
    "date": "2027-03-06"
   },
   {
-   "title": "Cirque du Soleil: Ka - Las Vegas",
+   "title": "Cirque du Soleil: Mystere - Las Vegas",
    "start": "2027-03-06T19:00:00-08:00",
-   "venue": "Ka Theatre at MGM Grand Hotel",
+   "venue": "Treasure Island - Mystere Theatre",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-06-7-pm/18635797",
-   "address": "3799 S. Las Vegas Blvd.",
+   "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-06-7-pm/18787234",
+   "address": "3300 S. Las Vegas Blvd.",
    "postal_code": "89109",
    "category": "Shows",
    "price": "",
@@ -94981,10 +95029,10 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-06-7-pm/18635797"
+     "url": "https://seatgeek.com/cirque-du-soleil-mystere-tickets/cirque-du-soleil/2027-03-06-7-pm/18787234"
     }
    ],
-   "id": "8b513fdee912",
+   "id": "c509680ccced",
    "date": "2027-03-06"
   },
   {
@@ -95876,20 +95924,20 @@
    "start": "2027-03-06T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625",
+   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Comedy",
+   "category": "Shows",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
+     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
     }
    ],
    "id": "152ddd4db27b",
@@ -96509,6 +96557,26 @@
     }
    ],
    "id": "a86f2c039ffc",
+   "date": "2027-03-07"
+  },
+  {
+   "title": "Live Like Lou Las Vegas College Baseball Classic",
+   "start": "2027-03-07T13:00:00-08:00",
+   "venue": "Las Vegas Ballpark",
+   "source": "vegas4locals",
+   "url": "https://vivid-seats.pxf.io/jRo2j6",
+   "address": "1650 S Pavilion Center Dr",
+   "postal_code": "89135",
+   "category": "Sports",
+   "price": "$43",
+   "area": "Summerlin",
+   "sources": [
+    {
+     "name": "vegas4locals",
+     "url": "https://vivid-seats.pxf.io/jRo2j6"
+    }
+   ],
+   "id": "cd5866bc0a25",
    "date": "2027-03-07"
   },
   {
@@ -110654,10 +110722,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-17-6-pm/18306300"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-17-6-pm/18306300"
     }
    ],
    "id": "e24322c0138b",
@@ -110681,6 +110745,26 @@
     }
    ],
    "id": "4157bf2b1e46",
+   "date": "2027-03-17"
+  },
+  {
+   "title": "BattleBots - Las Vegas",
+   "start": "2027-03-17T18:00:00-07:00",
+   "venue": "BattleBots Arena Behind Horseshoe Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/battlebots-tickets/theater/2027-03-17-6-pm/18651358",
+   "address": "4165 Koval Lane",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/battlebots-tickets/theater/2027-03-17-6-pm/18651358"
+    }
+   ],
+   "id": "3b407b4d2ed0",
    "date": "2027-03-17"
   },
   {
@@ -128346,6 +128430,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-29-6-pm/18635864"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-29-8-30-pm/18635865"
     }
    ],
    "id": "8e5daed1ccd6",
@@ -128963,10 +129051,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-29-8-30-pm/19059893"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-29-8-30-pm/19059893"
