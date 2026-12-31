@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:12:02+00:00",
+ "generated": "2026-12-31T19:00:24+00:00",
  "areas": [
   "The Strip",
   "Downtown / Fremont",
@@ -32,7 +32,7 @@
   {
    "source": "seatgeek",
    "ok": true,
-   "count": 7075
+   "count": 7014
   },
   {
    "source": "vegas4locals",
@@ -47,30 +47,10 @@
   {
    "source": "circa",
    "ok": true,
-   "count": 5
+   "count": 4
   }
  ],
  "events": [
-  {
-   "title": "Las Vegas Pregame",
-   "start": "2026-12-30T00:00:00-08:00",
-   "venue": "Circa / Downtown",
-   "source": "circa",
-   "url": "https://www.circalasvegas.com/las-vegas-pregame/",
-   "address": "8 Fremont St",
-   "postal_code": "89101",
-   "category": "Other",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "circa",
-     "url": "https://www.circalasvegas.com/las-vegas-pregame/"
-    }
-   ],
-   "id": "a486b1fdf7de",
-   "date": "2026-12-30"
-  },
   {
    "title": "Countdown In the Clouds",
    "start": "2026-12-31T00:00:00-08:00",
@@ -1936,26 +1916,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Micro Mania Midget Wrestling",
-   "start": "2026-12-31T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2026-12-31-9-30-pm/19050269",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2026-12-31-9-30-pm/19050269"
-    }
-   ],
-   "id": "1a0788b45376",
-   "date": "2026-12-31"
-  },
-  {
    "title": "RuPaul's Drag Race - Las Vegas",
    "start": "2026-12-31T21:30:00-08:00",
    "venue": "Flamingo Showroom at Flamingo Las Vegas",
@@ -3296,11 +3256,11 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Magic Mike Live (18+)",
+   "title": "Magic Mike Tour - Las Vegas",
    "start": "2027-01-01T19:30:00-08:00",
    "venue": "SAHARA Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231",
+   "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223",
    "address": "2535 Las Vegas Blvd South",
    "postal_code": "89109",
    "category": "Shows",
@@ -3309,22 +3269,22 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-10-pm/18618232"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-7-30-pm/19103223"
     },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/magic-mike-tour-tickets/dance/2027-01-01-10-pm/19103225"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-7-30-pm/18618231"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/magic-mike-las-vegas-tickets/dance/2027-01-01-10-pm/18618232"
     }
    ],
-   "id": "842b1fc2580b",
+   "id": "185d1ef89651",
    "date": "2027-01-01"
   },
   {
@@ -3873,26 +3833,6 @@
     }
    ],
    "id": "503de4154128",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Micro Mania Midget Wrestling",
-   "start": "2027-01-01T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-01-9-30-pm/19066842",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-01-9-30-pm/19066842"
-    }
-   ],
-   "id": "f140c73a666d",
    "date": "2027-01-01"
   },
   {
@@ -5840,26 +5780,6 @@
    "date": "2027-01-02"
   },
   {
-   "title": "Micro Mania Midget Wrestling",
-   "start": "2027-01-02T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-02-9-30-pm/19066841",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-02-9-30-pm/19066841"
-    }
-   ],
-   "id": "e1b41f86d6a1",
-   "date": "2027-01-02"
-  },
-  {
    "title": "Usama Siddiquee",
    "start": "2027-01-02T21:30:00-08:00",
    "venue": "Palazzo Theatre at The Venetian Resort",
@@ -7348,26 +7268,6 @@
    "date": "2027-01-03"
   },
   {
-   "title": "Micro Mania Midget Wrestling",
-   "start": "2027-01-03T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-03-9-30-pm/19066840",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-03-9-30-pm/19066840"
-    }
-   ],
-   "id": "fdf2cd9f9209",
-   "date": "2027-01-03"
-  },
-  {
    "title": "Fantasy - Las Vegas",
    "start": "2027-01-03T22:30:00-08:00",
    "venue": "Luxor Theater",
@@ -8284,26 +8184,6 @@
    "date": "2027-01-04"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-04T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-04-9-30-pm/19104183",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-04-9-30-pm/19104183"
-    }
-   ],
-   "id": "5072990ce93a",
-   "date": "2027-01-04"
-  },
-  {
    "title": "Butch Bradley",
    "start": "2027-01-04T22:00:00-08:00",
    "venue": "LA Comedy Club",
@@ -9112,26 +8992,6 @@
    "date": "2027-01-05"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-05T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-05-9-30-pm/19066839",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-05-9-30-pm/19066839"
-    }
-   ],
-   "id": "5fad479b41a1",
-   "date": "2027-01-05"
-  },
-  {
    "title": "Willie Barcena",
    "start": "2027-01-05T22:00:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -9488,6 +9348,26 @@
    "date": "2027-01-06"
   },
   {
+   "title": "MJ Live - Las Vegas",
+   "start": "2027-01-06T19:00:00-08:00",
+   "venue": "Saxe Theater - Miracle Mile Shops at Planet Hollywood",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/mj-live-tickets/theater/2027-01-06-7-pm/18916486",
+   "address": "3663 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mj-live-tickets/theater/2027-01-06-7-pm/18916486"
+    }
+   ],
+   "id": "71686996f0a5",
+   "date": "2027-01-06"
+  },
+  {
    "title": "Ontario Reign at Henderson Silver Knights",
    "start": "2027-01-06T19:00:00-08:00",
    "venue": "Lee's Family Forum",
@@ -9539,10 +9419,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-01-06-7-pm/18200682"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-01-06-7-pm/18200682"
@@ -9973,26 +9849,6 @@
     }
    ],
    "id": "06550e297044",
-   "date": "2027-01-06"
-  },
-  {
-   "title": "Micro Mania Midget Wrestling",
-   "start": "2027-01-06T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-06-9-30-pm/19066838",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-06-9-30-pm/19066838"
-    }
-   ],
-   "id": "b7a8e565f8d5",
    "date": "2027-01-06"
   },
   {
@@ -11165,26 +11021,6 @@
     }
    ],
    "id": "ee02967086fb",
-   "date": "2027-01-07"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-07T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-07-9-30-pm/19066837",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-07-9-30-pm/19066837"
-    }
-   ],
-   "id": "2c32d90a975e",
    "date": "2027-01-07"
   },
   {
@@ -12577,26 +12413,6 @@
     }
    ],
    "id": "07306453ae93",
-   "date": "2027-01-08"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-08T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-08-9-30-pm/19066836",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-08-9-30-pm/19066836"
-    }
-   ],
-   "id": "b082f68de934",
    "date": "2027-01-08"
   },
   {
@@ -14268,26 +14084,6 @@
    "date": "2027-01-09"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-09T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-09-9-30-pm/19066835",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-09-9-30-pm/19066835"
-    }
-   ],
-   "id": "9b304785b9e4",
-   "date": "2027-01-09"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-09T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -15588,26 +15384,6 @@
    "date": "2027-01-10"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-10T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-10-9-30-pm/19066834",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-10-9-30-pm/19066834"
-    }
-   ],
-   "id": "2da7c6ffde1f",
-   "date": "2027-01-10"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-10T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -16484,26 +16260,6 @@
    "date": "2027-01-11"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
-   "start": "2027-01-11T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-11-9-30-pm/19104182",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-11-9-30-pm/19104182"
-    }
-   ],
-   "id": "459b8a679e66",
-   "date": "2027-01-11"
-  },
-  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-11T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -17184,26 +16940,6 @@
    "date": "2027-01-12"
   },
   {
-   "title": "Carrot Top",
-   "start": "2027-01-12T20:00:00-08:00",
-   "venue": "Luxor Theater",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/carrot-top-tickets/comedy/2027-01-12-8-pm/18517773",
-   "address": "3900 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Comedy",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/carrot-top-tickets/comedy/2027-01-12-8-pm/18517773"
-    }
-   ],
-   "id": "52dbf6de2b9f",
-   "date": "2027-01-12"
-  },
-  {
    "title": "Chippendales - Las Vegas",
    "start": "2027-01-12T20:00:00-08:00",
    "venue": "Chippendales Theater at Planet Hollywood",
@@ -17295,6 +17031,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-12-8-pm/18105905"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-12-8-pm/18105905"
@@ -17429,26 +17169,6 @@
     }
    ],
    "id": "30f614748f1b",
-   "date": "2027-01-12"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-12T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-12-9-30-pm/19066833",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-12-9-30-pm/19066833"
-    }
-   ],
-   "id": "793a00eef30c",
    "date": "2027-01-12"
   },
   {
@@ -18404,26 +18124,6 @@
    "date": "2027-01-13"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
-   "start": "2027-01-13T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-13-9-30-pm/19066832",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-13-9-30-pm/19066832"
-    }
-   ],
-   "id": "c8c01bba74db",
-   "date": "2027-01-13"
-  },
-  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-13T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -18606,10 +18306,10 @@
   {
    "title": "Mac King",
    "start": "2027-01-14T15:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/mac-king-tickets/comedy/2027-01-14-3-pm/18539479",
-   "address": "3850 Las Vegas Blvd South",
+   "address": "3805 Las Vegas Boulevard South",
    "postal_code": "89109",
    "category": "Comedy",
    "price": "",
@@ -18620,7 +18320,7 @@
      "url": "https://seatgeek.com/mac-king-tickets/comedy/2027-01-14-3-pm/18539479"
     }
    ],
-   "id": "24dddb9ca3bb",
+   "id": "9ff151c4cad4",
    "date": "2027-01-14"
   },
   {
@@ -19756,26 +19456,6 @@
    "date": "2027-01-14"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-14T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-14-9-30-pm/19066831",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-14-9-30-pm/19066831"
-    }
-   ],
-   "id": "4c3866e62e44",
-   "date": "2027-01-14"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-14T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -20004,7 +19684,7 @@
    "start": "2027-01-15T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -20013,11 +19693,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706082"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-15-2-pm/concert/18706084"
     }
    ],
    "id": "e812ef098014",
@@ -20588,26 +20268,6 @@
    "date": "2027-01-15"
   },
   {
-   "title": "Colin Cloud",
-   "start": "2027-01-15T19:00:00-08:00",
-   "venue": "Harrahs Cabaret at Harrah's Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/colin-cloud-tickets/las-vegas-nevada-harrahs-cabaret-at-harrahs-las-vegas-2027-01-15-7-pm/concert/18685451",
-   "address": "3475 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/colin-cloud-tickets/las-vegas-nevada-harrahs-cabaret-at-harrahs-las-vegas-2027-01-15-7-pm/concert/18685451"
-    }
-   ],
-   "id": "724970bb6575",
-   "date": "2027-01-15"
-  },
-  {
    "title": "Comedy Cellar",
    "start": "2027-01-15T19:00:00-08:00",
    "venue": "Comedy Cellar at Rio Las Vegas",
@@ -20747,6 +20407,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-15-7-pm/18518685"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-empire-strips-back-a-burlesque-parody-tickets/theater/2027-01-15-7-pm/18518685"
@@ -21461,26 +21125,6 @@
     }
    ],
    "id": "71dd8b427814",
-   "date": "2027-01-15"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-15T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-15-9-30-pm/19066830",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-15-9-30-pm/19066830"
-    }
-   ],
-   "id": "6e08502ffaf5",
    "date": "2027-01-15"
   },
   {
@@ -23448,26 +23092,6 @@
    "date": "2027-01-16"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-16T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-16-9-30-pm/19066829",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-16-9-30-pm/19066829"
-    }
-   ],
-   "id": "eaac5f74bcfd",
-   "date": "2027-01-16"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-16T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -24164,26 +23788,6 @@
    "date": "2027-01-17"
   },
   {
-   "title": "All Shook Up - Las Vegas",
-   "start": "2027-01-17T18:00:00-08:00",
-   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-01-17-6-pm/18306180",
-   "address": "375 East Harmon Avenue",
-   "postal_code": "89169",
-   "category": "Shows",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-01-17-6-pm/18306180"
-    }
-   ],
-   "id": "214e266bd631",
-   "date": "2027-01-17"
-  },
-  {
    "title": "An Elvis Christmas \u2013 All Shook Up",
    "start": "2027-01-17T18:00:00-08:00",
    "venue": "The Modern Showrooms at Alexis Park",
@@ -24263,6 +23867,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-17-6-pm/19054743"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-01-17-6-pm/19054743"
@@ -25196,26 +24804,6 @@
    "date": "2027-01-17"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-17T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-17-9-30-pm/19066828",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-17-9-30-pm/19066828"
-    }
-   ],
-   "id": "b05ed95774b3",
-   "date": "2027-01-17"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-17T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -26024,6 +25612,26 @@
    "date": "2027-01-18"
   },
   {
+   "title": "Mind2Mind - Las Vegas",
+   "start": "2027-01-18T20:00:00-08:00",
+   "venue": "Azul Lounge at Fontainebleau Las Vegas",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-18-8-pm/18599883",
+   "address": "111 N. Seventh St",
+   "postal_code": "89101",
+   "category": "Shows",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mind2mind-tickets/entertainment/2027-01-18-8-pm/18599883"
+    }
+   ],
+   "id": "e8389cc44b16",
+   "date": "2027-01-18"
+  },
+  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-18T20:00:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -26055,10 +25663,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-01-18-8-pm/18498774"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-01-18-8-pm/18498774"
@@ -26145,26 +25749,6 @@
     }
    ],
    "id": "099cb2b840f9",
-   "date": "2027-01-18"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
-   "start": "2027-01-18T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-18-9-30-pm/19104181",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-18-9-30-pm/19104181"
-    }
-   ],
-   "id": "4818a99a1004",
    "date": "2027-01-18"
   },
   {
@@ -27257,26 +26841,6 @@
     }
    ],
    "id": "5e380b898b32",
-   "date": "2027-01-19"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-19T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-19-9-30-pm/19066827",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-19-9-30-pm/19066827"
-    }
-   ],
-   "id": "a2fbc36ebee2",
    "date": "2027-01-19"
   },
   {
@@ -28465,26 +28029,6 @@
     }
    ],
    "id": "d42e95869bae",
-   "date": "2027-01-20"
-  },
-  {
-   "title": "Micro Mania Midget Wrestling",
-   "start": "2027-01-20T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-20-9-30-pm/19066826",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-20-9-30-pm/19066826"
-    }
-   ],
-   "id": "eb7bb0bb4ee5",
    "date": "2027-01-20"
   },
   {
@@ -29997,26 +29541,6 @@
     }
    ],
    "id": "1f75ff79fab2",
-   "date": "2027-01-21"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-21T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-21-9-30-pm/19066825",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-21-9-30-pm/19066825"
-    }
-   ],
-   "id": "4dc1d55da5ee",
    "date": "2027-01-21"
   },
   {
@@ -31673,26 +31197,6 @@
     }
    ],
    "id": "109c9943f709",
-   "date": "2027-01-22"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-22T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-22-9-30-pm/19066824",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-22-9-30-pm/19066824"
-    }
-   ],
-   "id": "4a4ad421c99c",
    "date": "2027-01-22"
   },
   {
@@ -33820,26 +33324,6 @@
    "date": "2027-01-23"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-23T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-23-9-30-pm/19066823",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-23-9-30-pm/19066823"
-    }
-   ],
-   "id": "700c69cf9e1a",
-   "date": "2027-01-23"
-  },
-  {
    "title": "The Empire Strips Back - A Burlesque Parody - Las Vegas",
    "start": "2027-01-23T21:30:00-08:00",
    "venue": "Rio Showroom at Rio Las Vegas",
@@ -35552,26 +35036,6 @@
    "date": "2027-01-24"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-24T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-24-9-30-pm/19066822",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-24-9-30-pm/19066822"
-    }
-   ],
-   "id": "cee50e2b2bbd",
-   "date": "2027-01-24"
-  },
-  {
    "title": "David Guetta",
    "start": "2027-01-24T22:30:00-08:00",
    "venue": "XS Nightclub at Encore",
@@ -36704,26 +36168,6 @@
    "date": "2027-01-25"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-25T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-25-9-30-pm/19104180",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-25-9-30-pm/19104180"
-    }
-   ],
-   "id": "065888be2119",
-   "date": "2027-01-25"
-  },
-  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-01-25T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -36822,26 +36266,6 @@
    ],
    "id": "b9e13706326e",
    "date": "2027-01-25"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-26T03:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-26-3-30-am/19066816",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-26-3-30-am/19066816"
-    }
-   ],
-   "id": "bb036edf060d",
-   "date": "2027-01-26"
   },
   {
    "title": "Real Bodies - Las Vegas",
@@ -39008,26 +38432,6 @@
    "date": "2027-01-27"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-27T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-27-9-30-pm/19066821",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-27-9-30-pm/19066821"
-    }
-   ],
-   "id": "d2637bb2bfde",
-   "date": "2027-01-27"
-  },
-  {
    "title": "Willie Barcena",
    "start": "2027-01-27T22:00:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -40520,26 +39924,6 @@
    "date": "2027-01-28"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-28T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-28-9-30-pm/19066820",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-28-9-30-pm/19066820"
-    }
-   ],
-   "id": "860c1ed5b456",
-   "date": "2027-01-28"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-28T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -40768,7 +40152,7 @@
    "start": "2027-01-29T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -40777,11 +40161,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706127"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-29-2-pm/concert/18706128"
     }
    ],
    "id": "092a6a65e513",
@@ -41054,6 +40438,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-01-29-6-pm/18306205"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-01-29-6-pm/18306205"
     }
    ],
    "id": "9ecd99db0c9b",
@@ -41121,30 +40509,6 @@
     }
    ],
    "id": "5663413449e0",
-   "date": "2027-01-29"
-  },
-  {
-   "title": "Tournament of Kings - Las Vegas",
-   "start": "2027-01-29T18:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-01-29-6-pm/18650639",
-   "address": "3850 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-01-29-6-pm/18650639"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-01-29-8-30-pm/18650641"
-    }
-   ],
-   "id": "99218f26d273",
    "date": "2027-01-29"
   },
   {
@@ -42124,6 +41488,26 @@
    "date": "2027-01-29"
   },
   {
+   "title": "Tournament of Kings - Las Vegas",
+   "start": "2027-01-29T20:30:00-08:00",
+   "venue": "Excalibur Hotel and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-01-29-8-30-pm/18650641",
+   "address": "3850 Las Vegas Blvd South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/tournament-of-kings-tickets/theater/2027-01-29-8-30-pm/18650641"
+    }
+   ],
+   "id": "99218f26d273",
+   "date": "2027-01-29"
+  },
+  {
    "title": "Trixx",
    "start": "2027-01-29T20:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -42225,26 +41609,6 @@
     }
    ],
    "id": "f3902e58ef5c",
-   "date": "2027-01-29"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-29T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-29-9-30-pm/19066819",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-29-9-30-pm/19066819"
-    }
-   ],
-   "id": "6f720d27fb64",
    "date": "2027-01-29"
   },
   {
@@ -44316,26 +43680,6 @@
    "date": "2027-01-30"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-30T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-30-9-30-pm/19066818",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-30-9-30-pm/19066818"
-    }
-   ],
-   "id": "426e809ed6af",
-   "date": "2027-01-30"
-  },
-  {
    "title": "Ms. Pat",
    "start": "2027-01-30T21:30:00-08:00",
    "venue": "Palazzo Theatre at The Venetian Resort",
@@ -44736,7 +44080,7 @@
    "start": "2027-01-31T14:00:00-08:00",
    "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138",
+   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135",
    "address": "3000 Paradise",
    "postal_code": "89109",
    "category": "Shows",
@@ -44745,11 +44089,11 @@
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706135"
+     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-01-31-2-pm/concert/18706138"
     }
    ],
    "id": "2cee5434af3b",
@@ -45900,26 +45244,6 @@
    "date": "2027-01-31"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-01-31T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-31-9-30-pm/19066817",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-01-31-9-30-pm/19066817"
-    }
-   ],
-   "id": "cc4f680a12b4",
-   "date": "2027-01-31"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-01-31T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -46885,26 +46209,6 @@
     }
    ],
    "id": "f5a7576c7f52",
-   "date": "2027-02-01"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-01T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-01-9-30-pm/19104178",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-01-9-30-pm/19104178"
-    }
-   ],
-   "id": "4b124f307e34",
    "date": "2027-02-01"
   },
   {
@@ -47889,26 +47193,6 @@
     }
    ],
    "id": "89db30cba684",
-   "date": "2027-02-02"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling (21+ Event)",
-   "start": "2027-02-02T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-02-9-30-pm/19104176",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-02-9-30-pm/19104176"
-    }
-   ],
-   "id": "d26a7a3ef36e",
    "date": "2027-02-02"
   },
   {
@@ -49093,26 +48377,6 @@
     }
    ],
    "id": "40890c02eb44",
-   "date": "2027-02-03"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-03T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-03-9-30-pm/19104175",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-03-9-30-pm/19104175"
-    }
-   ],
-   "id": "e05ee2fb515e",
    "date": "2027-02-03"
   },
   {
@@ -50556,26 +49820,6 @@
    "date": "2027-02-04"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-04T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-04-9-30-pm/19104174",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-04-9-30-pm/19104174"
-    }
-   ],
-   "id": "a3a49a9920c5",
-   "date": "2027-02-04"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-02-04T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -50990,6 +50234,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/blue-man-group-tickets/theater/2027-02-05-5-pm/18610524"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/blue-man-group-tickets/theater/2027-02-05-8-pm/18610424"
     }
    ],
    "id": "292b25b851d4",
@@ -52146,10 +51394,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-02-05-8-pm/18775135"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/zombie-burlesque-tickets/dance/2027-02-05-8-pm/18775135"
     }
    ],
    "id": "0d8cde522944",
@@ -52341,26 +51585,6 @@
     }
    ],
    "id": "160e56021135",
-   "date": "2027-02-05"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-05T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-05-9-30-pm/19104173",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-05-9-30-pm/19104173"
-    }
-   ],
-   "id": "020bb768ce17",
    "date": "2027-02-05"
   },
   {
@@ -54452,26 +53676,6 @@
    "date": "2027-02-06"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-06T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-06-9-30-pm/19104172",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-06-9-30-pm/19104172"
-    }
-   ],
-   "id": "5ed2b3efc0c1",
-   "date": "2027-02-06"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-02-06T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -56088,26 +55292,6 @@
    "date": "2027-02-07"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-07T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-07-9-30-pm/19104171",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-07-9-30-pm/19104171"
-    }
-   ],
-   "id": "b051d0315f9c",
-   "date": "2027-02-07"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-02-07T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -57124,26 +56308,6 @@
    "date": "2027-02-08"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-08T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-08-9-30-pm/19104170",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-08-9-30-pm/19104170"
-    }
-   ],
-   "id": "3b44b1a0d8f5",
-   "date": "2027-02-08"
-  },
-  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-08T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -58112,26 +57276,6 @@
    "date": "2027-02-09"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-09T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-09-9-30-pm/19104169",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-09-9-30-pm/19104169"
-    }
-   ],
-   "id": "72008ec52393",
-   "date": "2027-02-09"
-  },
-  {
    "title": "Laugh Factory",
    "start": "2027-02-09T22:00:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -58234,10 +57378,10 @@
   {
    "title": "Mac King",
    "start": "2027-02-10T15:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
    "source": "seatgeek",
    "url": "https://seatgeek.com/mac-king-tickets/comedy/2027-02-10-3-pm/18539427",
-   "address": "3850 Las Vegas Blvd South",
+   "address": "3805 Las Vegas Boulevard South",
    "postal_code": "89109",
    "category": "Comedy",
    "price": "",
@@ -58248,7 +57392,7 @@
      "url": "https://seatgeek.com/mac-king-tickets/comedy/2027-02-10-3-pm/18539427"
     }
    ],
-   "id": "5f4d8531276c",
+   "id": "6c2ea914430e",
    "date": "2027-02-10"
   },
   {
@@ -58486,10 +57630,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-02-10-9-pm/18635201"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/cirque-du-soleil-o-tickets/cirque-du-soleil/2027-02-10-9-pm/18635201"
     }
    ],
    "id": "a5c09ecec00b",
@@ -58570,6 +57710,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-10-7-pm/18212548"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/absinthe-tickets/theater/2027-02-10-9-pm/18212550"
     }
    ],
    "id": "3316c9f6c62d",
@@ -59233,26 +58377,6 @@
     }
    ],
    "id": "c03f8ca6bd2d",
-   "date": "2027-02-10"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-10T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-10-9-30-pm/19104168",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-10-9-30-pm/19104168"
-    }
-   ],
-   "id": "237f3d333b53",
    "date": "2027-02-10"
   },
   {
@@ -60728,26 +59852,6 @@
    "date": "2027-02-11"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-11T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-11-9-30-pm/19104167",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-11-9-30-pm/19104167"
-    }
-   ],
-   "id": "37fa3ed85583",
-   "date": "2027-02-11"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-02-11T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -60889,26 +59993,6 @@
     }
    ],
    "id": "4a97f95d5875",
-   "date": "2027-02-12"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-12T03:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-12-3-30-am/19104149",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-12-3-30-am/19104149"
-    }
-   ],
-   "id": "0452af134020",
    "date": "2027-02-12"
   },
   {
@@ -62781,26 +61865,6 @@
     }
    ],
    "id": "734f4923b339",
-   "date": "2027-02-13"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-13T03:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-13-3-30-am/19104151",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-13-3-30-am/19104151"
-    }
-   ],
-   "id": "7f6096bff8a6",
    "date": "2027-02-13"
   },
   {
@@ -65980,26 +65044,6 @@
    "date": "2027-02-14"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-14T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-14-9-30-pm/19104166",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-14-9-30-pm/19104166"
-    }
-   ],
-   "id": "773cac3c21fa",
-   "date": "2027-02-14"
-  },
-  {
    "title": "ROUGE - The Sexiest Show in Vegas! - Las Vegas",
    "start": "2027-02-14T22:00:00-08:00",
    "venue": "The Strat Theater at Stratosphere",
@@ -67132,26 +66176,6 @@
    "date": "2027-02-15"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-15T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-15-9-30-pm/19104165",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-15-9-30-pm/19104165"
-    }
-   ],
-   "id": "554499a228de",
-   "date": "2027-02-15"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-02-15T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -68249,26 +67273,6 @@
     }
    ],
    "id": "5e931cf30312",
-   "date": "2027-02-16"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-16T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-16-9-30-pm/19104164",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-16-9-30-pm/19104164"
-    }
-   ],
-   "id": "86103df3968d",
    "date": "2027-02-16"
   },
   {
@@ -69556,26 +68560,6 @@
    "date": "2027-02-17"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-17T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-17-9-30-pm/19104163",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-17-9-30-pm/19104163"
-    }
-   ],
-   "id": "d98feec4abf0",
-   "date": "2027-02-17"
-  },
-  {
    "title": "Laugh Factory",
    "start": "2027-02-17T22:00:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -70712,26 +69696,6 @@
    "date": "2027-02-18"
   },
   {
-   "title": "The King Comes Home - Elvis Presley Tribute - Las Vegas",
-   "start": "2027-02-18T19:30:00-08:00",
-   "venue": "Westgate Cabaret at Westgate Las Vegas Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-18-7-30-pm/concert/18706171",
-   "address": "3000 Paradise",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-king-comes-home-elvis-presley-tribute-tickets/las-vegas-nevada-westgate-cabaret-at-westgate-las-vegas-resort-and-casino-2027-02-18-7-30-pm/concert/18706171"
-    }
-   ],
-   "id": "392321e6addc",
-   "date": "2027-02-18"
-  },
-  {
    "title": "The Mentalist - Las Vegas",
    "start": "2027-02-18T19:30:00-08:00",
    "venue": "V2 Theater at Planet Hollywood Resort and Casino",
@@ -70743,6 +69707,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-18-7-30-pm/18213623"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-mentalist-tickets/theater/2027-02-18-7-30-pm/18213623"
@@ -71117,26 +70085,6 @@
     }
    ],
    "id": "cbf928bed931",
-   "date": "2027-02-18"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-18T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-18-9-30-pm/19104162",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-18-9-30-pm/19104162"
-    }
-   ],
-   "id": "b15db54554f3",
    "date": "2027-02-18"
   },
   {
@@ -71570,6 +70518,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-02-19-5-30-pm/18295647"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/jabbawockeez-tickets/dance/2027-02-19-8-pm/18295639"
     }
    ],
    "id": "72e16bb21175",
@@ -71714,10 +70666,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-02-19-6-pm/18957976"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-02-19-8-pm/18958178"
     },
     {
      "name": "seatgeek",
@@ -72917,26 +71865,6 @@
     }
    ],
    "id": "84cfd51f63b1",
-   "date": "2027-02-19"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-19T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-19-9-30-pm/19104161",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-19-9-30-pm/19104161"
-    }
-   ],
-   "id": "5be6eb851cd5",
    "date": "2027-02-19"
   },
   {
@@ -74804,26 +73732,6 @@
    "date": "2027-02-20"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-20T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-20-9-30-pm/19104160",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-20-9-30-pm/19104160"
-    }
-   ],
-   "id": "a68524ed2587",
-   "date": "2027-02-20"
-  },
-  {
    "title": "X Rocks - Las Vegas",
    "start": "2027-02-20T21:30:00-08:00",
    "venue": "X Rocks Theater at Horseshoe Las Vegas",
@@ -76364,26 +75272,6 @@
    "date": "2027-02-21"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-21T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-21-9-30-pm/19104159",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-21-9-30-pm/19104159"
-    }
-   ],
-   "id": "6758d5e916fb",
-   "date": "2027-02-21"
-  },
-  {
    "title": "Laugh Factory with Jerry Garcia (Comedian)",
    "start": "2027-02-21T22:30:00-08:00",
    "venue": "The Laugh Factory Horseshoe Las Vegas",
@@ -77364,26 +76252,6 @@
    "date": "2027-02-22"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-22T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-22-9-30-pm/19104158",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-22-9-30-pm/19104158"
-    }
-   ],
-   "id": "1ada4af6bc69",
-   "date": "2027-02-22"
-  },
-  {
    "title": "X Burlesque - Las Vegas",
    "start": "2027-02-22T22:00:00-08:00",
    "venue": "Bugsy's Cabaret at Flamingo",
@@ -77880,30 +76748,6 @@
    "date": "2027-02-23"
   },
   {
-   "title": "Comedy Cellar",
-   "start": "2027-02-23T19:00:00-08:00",
-   "venue": "Comedy Cellar at Rio Las Vegas",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-02-23-7-pm/18760138",
-   "address": "3700 W Flamingo Rd",
-   "postal_code": "89103",
-   "category": "Comedy",
-   "price": "",
-   "area": "Off-Strip / Paradise",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-02-23-7-pm/18760138"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-02-23-9-30-pm/18759767"
-    }
-   ],
-   "id": "9c0392883e2f",
-   "date": "2027-02-23"
-  },
-  {
    "title": "Frankie Moreno",
    "start": "2027-02-23T19:00:00-08:00",
    "venue": "Myron's at The Smith Center - Las Vegas",
@@ -77955,6 +76799,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-23-7-pm/18362387"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/mat-franco-tickets/entertainment/2027-02-23-7-pm/18362387"
@@ -78018,6 +76866,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2027-02-23-7-pm/18350515"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/piff-the-magic-dragon-tickets/theater/2027-02-23-7-pm/18350515"
     }
    ],
    "id": "2a4c86a346e7",
@@ -78041,26 +76893,6 @@
     }
    ],
    "id": "a67a8ea347e2",
-   "date": "2027-02-23"
-  },
-  {
-   "title": "V - The Ultimate Variety Show - Las Vegas",
-   "start": "2027-02-23T19:00:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-23-7-pm/18200777",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/v-the-ultimate-variety-show-tickets/theater/2027-02-23-7-pm/18200777"
-    }
-   ],
-   "id": "52e541c5dfc0",
    "date": "2027-02-23"
   },
   {
@@ -78464,23 +77296,23 @@
    "date": "2027-02-23"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
+   "title": "Comedy Cellar",
    "start": "2027-02-23T21:30:00-08:00",
-   "venue": "The Nerd",
+   "venue": "Comedy Cellar at Rio Las Vegas",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-23-9-30-pm/19104157",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
+   "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-02-23-9-30-pm/18759767",
+   "address": "3700 W Flamingo Rd",
+   "postal_code": "89103",
+   "category": "Comedy",
    "price": "",
-   "area": "Downtown / Fremont",
+   "area": "Off-Strip / Paradise",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-23-9-30-pm/19104157"
+     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-02-23-9-30-pm/18759767"
     }
    ],
-   "id": "e2613d2102d8",
+   "id": "9c0392883e2f",
    "date": "2027-02-23"
   },
   {
@@ -79801,26 +78633,6 @@
     }
    ],
    "id": "684c72e3088b",
-   "date": "2027-02-24"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-24T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-24-9-30-pm/19104156",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-24-9-30-pm/19104156"
-    }
-   ],
-   "id": "3e3033a50902",
    "date": "2027-02-24"
   },
   {
@@ -81369,26 +80181,6 @@
     }
    ],
    "id": "3f0a4b6d5da1",
-   "date": "2027-02-25"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-25T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-25-9-30-pm/19104155",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-25-9-30-pm/19104155"
-    }
-   ],
-   "id": "a5871497f79c",
    "date": "2027-02-25"
   },
   {
@@ -83285,26 +82077,6 @@
     }
    ],
    "id": "2660fada5f1b",
-   "date": "2027-02-26"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-26T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-26-9-30-pm/19104154",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-26-9-30-pm/19104154"
-    }
-   ],
-   "id": "42dbe3be9c62",
    "date": "2027-02-26"
   },
   {
@@ -85524,26 +84296,6 @@
    "date": "2027-02-27"
   },
   {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-27T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-27-9-30-pm/19104153",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-27-9-30-pm/19104153"
-    }
-   ],
-   "id": "02ab667683ed",
-   "date": "2027-02-27"
-  },
-  {
    "title": "Steve Falcon",
    "start": "2027-02-27T21:30:00-08:00",
    "venue": "Underground Theater at MGM Grand",
@@ -87165,26 +85917,6 @@
     }
    ],
    "id": "737e85541069",
-   "date": "2027-02-28"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-02-28T21:30:00-08:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-28-9-30-pm/19104152",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-02-28-9-30-pm/19104152"
-    }
-   ],
-   "id": "1d91ce83f917",
    "date": "2027-02-28"
   },
   {
@@ -90932,6 +89664,26 @@
    "date": "2027-03-04"
   },
   {
+   "title": "All Shook Up - Las Vegas",
+   "start": "2027-03-04T18:00:00-08:00",
+   "venue": "Athena Showlounge - Alexis Park All Suite Resort",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-04-6-pm/18306274",
+   "address": "375 East Harmon Avenue",
+   "postal_code": "89169",
+   "category": "Shows",
+   "price": "",
+   "area": "Off-Strip / Paradise",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-04-6-pm/18306274"
+    }
+   ],
+   "id": "4593b03c1963",
+   "date": "2027-03-04"
+  },
+  {
    "title": "An Elvis Christmas \u2013 All Shook Up",
    "start": "2027-03-04T18:00:00-08:00",
    "venue": "The Modern Showrooms at Alexis Park",
@@ -91007,10 +89759,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-04-6-pm/19054789"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-04-6-pm/19054789"
@@ -92877,6 +91625,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-michael-jackson-one-tickets/cirque-du-soleil/2027-03-05-6-30-pm/18636352"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-michael-jackson-one-tickets/cirque-du-soleil/2027-03-05-9-pm/18636354"
     }
    ],
@@ -92925,26 +91677,6 @@
     }
    ],
    "id": "5e4e772b727e",
-   "date": "2027-03-05"
-  },
-  {
-   "title": "Piano Man",
-   "start": "2027-03-05T18:30:00-08:00",
-   "venue": "V Theater at Planet Hollywood Resort and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-05-6-30-pm/concert/18775110",
-   "address": "3667 Las Vegas Blvd S",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-05-6-30-pm/concert/18775110"
-    }
-   ],
-   "id": "f7080ad18735",
    "date": "2027-03-05"
   },
   {
@@ -95894,6 +94626,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-03-06-8-pm/18498739"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-03-06-10-pm/18498749"
     }
    ],
    "id": "6db1a8fe2e55",
@@ -95924,20 +94660,20 @@
    "start": "2027-03-06T20:30:00-08:00",
    "venue": "V Theater at Planet Hollywood Resort and Casino",
    "source": "seatgeek",
-   "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111",
+   "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625",
    "address": "3667 Las Vegas Blvd S",
    "postal_code": "89109",
-   "category": "Shows",
+   "category": "Comedy",
    "price": "",
    "area": "The Strip",
    "sources": [
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
+     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-06-8-30-pm/19059625"
+     "url": "https://seatgeek.com/piano-man-elton-john-and-billy-joel-tribute-tickets/las-vegas-nevada-v-theater-at-planet-hollywood-resort-and-casino-2027-03-06-8-30-pm/concert/18775111"
     }
    ],
    "id": "152ddd4db27b",
@@ -96241,26 +94977,6 @@
     }
    ],
    "id": "d4681a60aefb",
-   "date": "2027-03-06"
-  },
-  {
-   "title": "Thunder From Down Under - Las Vegas",
-   "start": "2027-03-06T22:00:00-08:00",
-   "venue": "Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-03-06-10-pm/18498749",
-   "address": "3850 Las Vegas Blvd South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-03-06-10-pm/18498749"
-    }
-   ],
-   "id": "4badbd45a38b",
    "date": "2027-03-06"
   },
   {
@@ -99270,10 +97986,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2027-03-09-8-pm/18543901"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-wizard-of-oz-at-sphere-tickets/film/2027-03-09-8-pm/18543901"
     }
    ],
    "id": "4a0ca3081004",
@@ -100061,6 +98773,26 @@
     }
    ],
    "id": "476ce556a426",
+   "date": "2027-03-09"
+  },
+  {
+   "title": "Thunder From Down Under - Las Vegas",
+   "start": "2027-03-09T20:00:00-08:00",
+   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-03-09-8-pm/18498942",
+   "address": "3805 Las Vegas Boulevard South",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/thunder-from-down-under-tickets/theater/2027-03-09-8-pm/18498942"
+    }
+   ],
+   "id": "ad1fa14d44c5",
    "date": "2027-03-09"
   },
   {
@@ -105694,10 +104426,6 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-13-8-pm/18958232"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-13-10-pm/18957944"
     }
    ],
    "id": "a4d72c381622",
@@ -106999,6 +105727,10 @@
    "price": "",
    "area": "The Strip",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/x-burlesque-tickets/theater/2027-03-13-10-pm/18638172"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/x-burlesque-tickets/theater/2027-03-13-10-pm/18638172"
@@ -110726,6 +109458,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-17-6-pm/18306300"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/all-shook-up-tickets/theater/2027-03-17-6-pm/18306300"
     }
    ],
    "id": "e24322c0138b",
@@ -110793,46 +109529,6 @@
     }
    ],
    "id": "e0b97f4a0d90",
-   "date": "2027-03-17"
-  },
-  {
-   "title": "Micro Mania Tour Midget Wrestling",
-   "start": "2027-03-17T18:00:00-07:00",
-   "venue": "The Nerd",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-03-17-6-pm/19107479",
-   "address": "450 Fremont Street",
-   "postal_code": "89101",
-   "category": "Sports",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/micromania-midget-wrestling-tickets/sports/2027-03-17-6-pm/19107479"
-    }
-   ],
-   "id": "d4ee198d47e0",
-   "date": "2027-03-17"
-  },
-  {
-   "title": "The Australian Bee Gees Show - Las Vegas",
-   "start": "2027-03-17T18:00:00-07:00",
-   "venue": "Thunderland Showroom at Excalibur Hotel and Casino",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-17-6-pm/19054810",
-   "address": "3805 Las Vegas Boulevard South",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/the-australian-bee-gees-show-tickets/theater/2027-03-17-6-pm/19054810"
-    }
-   ],
-   "id": "b834108c4763",
    "date": "2027-03-17"
   },
   {
@@ -115693,10 +114389,6 @@
     },
     {
      "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-20-8-pm/18957743"
-    },
-    {
-     "name": "seatgeek",
      "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-20-10-pm/18957595"
     }
    ],
@@ -116479,6 +115171,10 @@
    "price": "",
    "area": "Off-Strip / Paradise",
    "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-03-20-8-pm/18986831"
+    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/delirious-comedy-club-tickets/comedy/2027-03-20-8-pm/18986831"
@@ -119977,6 +118673,10 @@
     },
     {
      "name": "seatgeek",
+     "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-23-7-pm/18759581"
+    },
+    {
+     "name": "seatgeek",
      "url": "https://seatgeek.com/comedy-cellar-tickets/comedy/2027-03-23-9-30-pm/18759704"
     }
    ],
@@ -120041,30 +118741,6 @@
     }
    ],
    "id": "cd817f1608b4",
-   "date": "2027-03-23"
-  },
-  {
-   "title": "Now You See Me Live - Las Vegas",
-   "start": "2027-03-23T19:00:00-07:00",
-   "venue": "David Copperfield Theater at MGM Grand",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-23-7-pm/19002322",
-   "address": "3799 South Las Vegas Boulevard",
-   "postal_code": "89109",
-   "category": "Shows",
-   "price": "",
-   "area": "The Strip",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-23-7-pm/19002322"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-23-9-30-pm/19002294"
-    }
-   ],
-   "id": "c7c63bffee82",
    "date": "2027-03-23"
   },
   {
@@ -120509,6 +119185,26 @@
     }
    ],
    "id": "b267b4801ada",
+   "date": "2027-03-23"
+  },
+  {
+   "title": "Now You See Me Live - Las Vegas",
+   "start": "2027-03-23T21:30:00-07:00",
+   "venue": "David Copperfield Theater at MGM Grand",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-23-9-30-pm/19002294",
+   "address": "3799 South Las Vegas Boulevard",
+   "postal_code": "89109",
+   "category": "Shows",
+   "price": "",
+   "area": "The Strip",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/now-you-see-me-live-tickets/entertainment/2027-03-23-9-30-pm/19002294"
+    }
+   ],
+   "id": "c7c63bffee82",
    "date": "2027-03-23"
   },
   {
@@ -121706,6 +120402,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-24-8-30-pm/18688188"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/laugh-factory-tickets/comedy/2027-03-24-10-pm/19122589"
     }
    ],
    "id": "31d4024e44e0",
@@ -121803,10 +120503,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/x-country-tickets/dance/2027-03-24-10-pm/18638585"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/x-country-tickets/dance/2027-03-24-10-pm/18638585"
@@ -123702,6 +122398,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/battlebots-tickets/theater/2027-03-26-6-pm/18651372"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/battlebots-tickets/theater/2027-03-26-6-pm/18651372"
     }
    ],
    "id": "996dc2509ced",
@@ -123749,30 +122449,6 @@
     }
    ],
    "id": "500bbbb39cc0",
-   "date": "2027-03-26"
-  },
-  {
-   "title": "LA Comedy Club",
-   "start": "2027-03-26T18:00:00-07:00",
-   "venue": "LA Comedy Club",
-   "source": "seatgeek",
-   "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-26-6-pm/18957960",
-   "address": "2000 South Las Vegas Boulevard",
-   "postal_code": "89104",
-   "category": "Comedy",
-   "price": "",
-   "area": "Downtown / Fremont",
-   "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-26-6-pm/18957960"
-    },
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-26-10-pm/18957657"
-    }
-   ],
-   "id": "57be0893a35c",
    "date": "2027-03-26"
   },
   {
@@ -124833,6 +123509,26 @@
     }
    ],
    "id": "6cb0290d8009",
+   "date": "2027-03-26"
+  },
+  {
+   "title": "LA Comedy Club",
+   "start": "2027-03-26T22:00:00-07:00",
+   "venue": "LA Comedy Club",
+   "source": "seatgeek",
+   "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-26-10-pm/18957657",
+   "address": "2000 South Las Vegas Boulevard",
+   "postal_code": "89104",
+   "category": "Comedy",
+   "price": "",
+   "area": "Downtown / Fremont",
+   "sources": [
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/borgata-comedy-club-tickets/comedy/2027-03-26-10-pm/18957657"
+    }
+   ],
+   "id": "57be0893a35c",
    "date": "2027-03-26"
   },
   {
@@ -128434,6 +127130,10 @@
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-29-6-pm/18635864"
+    },
+    {
+     "name": "seatgeek",
+     "url": "https://seatgeek.com/cirque-du-soleil-ka-tickets/cirque-du-soleil/2027-03-29-8-30-pm/18635865"
     }
    ],
    "id": "8e5daed1ccd6",
@@ -129051,10 +127751,6 @@
    "price": "",
    "area": "The Strip",
    "sources": [
-    {
-     "name": "seatgeek",
-     "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-29-8-30-pm/19059893"
-    },
     {
      "name": "seatgeek",
      "url": "https://seatgeek.com/big-black-comedy-show-tickets/comedy/2027-03-29-8-30-pm/19059893"
